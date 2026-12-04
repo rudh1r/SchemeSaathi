@@ -11,7 +11,7 @@
   "Assistance to Disabled Persons Scheme (ADIP)": {
     "reviewed": true,
     "conditions": [
-      { "attr": "income", "op": "lte", "value": 360000, "label": "Monthly family income up to ₹30,000" },
+      { "attr": "monthly_income", "op": "lte", "value": 30000, "label": "Monthly family income up to ₹30,000 (overall ADIP income ceiling)" },
       { "attr": "disability_percent", "op": "gte", "value": 40, "label": "UDID certificate showing 40% or more disability" }
     ]
   },

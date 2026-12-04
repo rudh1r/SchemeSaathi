@@ -416,10 +416,10 @@
     "reviewed": true,
     "conditions": [
       {
-        "attr": "income",
+        "attr": "monthly_income",
         "op": "lte",
-        "value": 360000,
-        "label": "Monthly family income up to ₹30,000"
+        "value": 30000,
+        "label": "Monthly family income up to ₹30,000 (overall ADIP income ceiling)"
       },
       {
         "attr": "disability_percent",

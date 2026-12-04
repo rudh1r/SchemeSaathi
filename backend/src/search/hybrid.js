@@ -151,6 +151,7 @@ const PHRASE_EXPANSIONS = [
 
 /** Extra aliases for schemes whose acronym is not inside parentheses. */
 const SCHEME_ALIAS_HINTS = [
+  { test: /assistance to disabled persons|\badip\b/i, aliases: ['ADIP', 'Assistance to Disabled Persons Scheme', 'assistive devices', 'disability aids'] },
   { test: /pm-kisan/i, aliases: ['pm kisan', 'kisan samman nidhi', 'kisan', 'farmer income support'] },
   { test: /pradhan mantri awas yojana|pmay/i, aliases: ['pmay', 'awas yojana', 'housing subsidy', 'home loan subsidy', 'clss'] },
   { test: /ayushman bharat pm-jay/i, aliases: ['pmjay', 'pm-jay', 'ayushman bharat', 'health insurance'] },
@@ -239,6 +240,16 @@ function aliasesFor(scheme) {
   }
 
   return [...aliases].map((alias) => alias.trim()).filter(Boolean);
+}
+
+function hasExplicitSchemeMention(query, scheme) {
+  const text = normaliseText(query);
+  const name = String(scheme?.scheme_name || '');
+  const candidates = [name, ...[...name.matchAll(/\(([^)]+)\)/g)].map((match) => match[1])];
+  return candidates.some((candidate) => {
+    const escaped = normaliseText(candidate).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return escaped.length >= 3 && new RegExp(`\\b${escaped}\\b`, 'i').test(text);
+  });
 }
 
 function documentText(scheme) {
@@ -330,6 +341,7 @@ module.exports = {
   tokenize,
   expandQuery,
   aliasesFor,
+  hasExplicitSchemeMention,
   documentText,
   buildBM25,
   rrfFuse,

@@ -7,6 +7,7 @@ const {
   buildBM25,
   rrfFuse,
   documentText,
+  hasExplicitSchemeMention,
 } = require('../src/search/hybrid');
 
 test('query expansion bridges Hinglish and common paraphrases', () => {
@@ -26,6 +27,17 @@ test('scheme aliases include acronyms and curated common names', () => {
   assert.ok(aliases.includes('pm kisan'));
   assert.ok(aliases.includes('pradhan mantri kisan samman nidhi'));
   assert.ok(aliases.includes('kisan'));
+});
+
+test('ADIP retrieval aliases connect the acronym and disability-device wording', () => {
+  const scheme = { scheme_name: 'Assistance to Disabled Persons Scheme (ADIP)' };
+  const aliases = aliasesFor(scheme).map((alias) => alias.toLowerCase());
+  const index = buildBM25([{ id: 'adip', name: scheme.scheme_name, text: documentText(scheme) }]);
+
+  assert.ok(aliases.includes('assistive devices'));
+  assert.ok(index.score('Can I get help from ADIP? disability aids').some((row) => row.id === 'adip'));
+  assert.equal(hasExplicitSchemeMention('Can I get help from ADIP?', scheme), true);
+  assert.equal(hasExplicitSchemeMention('I have a disability. What can I get?', scheme), false);
 });
 
 test('BM25 ranks an exact acronym match first', () => {

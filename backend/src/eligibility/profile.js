@@ -417,4 +417,4 @@ const ATTR_QUESTIONS = {
   cause: 'What is the reason for your claim?',
 };
 
-module.exports = { normaliseProfile, isTechnicalProgramme, ATTR_QUESTIONS, STATES };
+module.exports = { toNumber, normaliseProfile, isTechnicalProgramme, ATTR_QUESTIONS, STATES };

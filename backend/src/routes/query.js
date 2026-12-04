@@ -2,9 +2,12 @@ const express = require('express');
 const { ObjectId } = require('mongodb');
 const config = require('../config');
 const { collections } = require('../db');
-const { hybridSearchSchemes, searchSchemes, lexicalSearchSchemes, heartbeat } = require('../retrieval');
+const { hybridSearchSchemes, searchSchemes, lexicalSearchSchemes, heartbeat, getCorpus } = require('../retrieval');
+const { hasExplicitSchemeMention } = require('../search/hybrid');
 const { attachRules, assessCandidates, buildSearchText, normaliseProfile, missingAttributes } = require('../eligibility/service');
 const { extractProfileFromText } = require('../eligibility/text-profile');
+const { shouldAssessEligibility } = require('../eligibility/intent');
+const { qualifyPartialAdipEligibility } = require('../eligibility/answer-safety');
 const { generateAnswer, streamAnswer } = require('../llm');
 const { optionalAuth } = require('../middleware/auth');
 const { rateLimit } = require('../middleware/rateLimit');
@@ -101,25 +104,37 @@ async function prepare(req) {
 
   const searchText = buildSearchText(attributes, question);
   const hasProfile = Object.keys(attributes).length > 0;
+  const assessEligibility = shouldAssessEligibility(question, attributes);
 
   // With a structured profile the rules engine can discard candidates that
   // are definitely ineligible. Retrieve a slightly wider pool, evaluate it,
   // then surface Eligible/Insufficient Information before Ineligible. This
   // keeps a state-specific but irrelevant scheme from crowding out a relevant
   // national scheme in a three-source answer.
-  const candidateK = hasProfile ? Math.min(Math.max(topK, 8), config.maxTopK) : topK;
+  const candidateK = assessEligibility ? Math.min(Math.max(topK, 8), config.maxTopK) : topK;
   const { schemes: found, engine } = await retrieve(searchText, { topK: candidateK, filters });
-  const candidates = attachRules(found);
-  const candidateAssessments = hasProfile ? assessCandidates(candidates, attributes) : [];
-  const assessmentById = new Map(candidateAssessments.map((item) => [String(item.schemeId), item]));
+  const explicitSchemes = await getCorpus(filters || {}).then((corpus) =>
+    corpus.docs.filter((scheme) => hasExplicitSchemeMention(question, scheme)),
+  );
+  const foundIds = new Set(found.map((scheme) => String(scheme._id || scheme.scheme_name)));
+  const candidates = attachRules([
+    ...explicitSchemes.filter((scheme) => !foundIds.has(String(scheme._id || scheme.scheme_name))),
+    ...found,
+  ]).map((scheme) => ({
+    ...scheme,
+    _explicitMention: hasExplicitSchemeMention(question, scheme),
+  }));
+  const candidateAssessments = assessEligibility ? assessCandidates(candidates, attributes) : [];
+  const assessmentById = new Map(candidateAssessments.map((item) => [item.schemeName, item]));
   const statusOrder = { Eligible: 0, 'Insufficient Information': 1, Ineligible: 2 };
 
-  const schemes = hasProfile
+  const schemes = assessEligibility
     ? [...candidates]
         .sort((a, b) => {
+          if (a._explicitMention !== b._explicitMention) return a._explicitMention ? -1 : 1;
           const byStatus =
-            (statusOrder[assessmentById.get(String(a._id))?.status] ?? 3) -
-            (statusOrder[assessmentById.get(String(b._id))?.status] ?? 3);
+            (statusOrder[assessmentById.get(a.scheme_name)?.status] ?? 3) -
+            (statusOrder[assessmentById.get(b.scheme_name)?.status] ?? 3);
           if (byStatus !== 0) return byStatus;
           return (a._rank || 0) - (b._rank || 0);
         })
@@ -127,8 +142,8 @@ async function prepare(req) {
         .map((scheme, index) => ({ ...scheme, _rank: index + 1 }))
     : candidates;
 
-  const assessments = hasProfile
-    ? schemes.map((scheme) => assessmentById.get(String(scheme._id))).filter(Boolean)
+  const assessments = assessEligibility
+    ? schemes.map((scheme) => assessmentById.get(scheme.scheme_name)).filter(Boolean)
     : [];
 
   const key = conversationKey(req, sessionId);
@@ -191,19 +206,20 @@ router.post('/query', optionalAuth, rateLimit(), async (req, res) => {
     profile: ctx.originalProfile,
     history: ctx.history,
   });
+  const safeText = qualifyPartialAdipEligibility(text, ctx.schemes, ctx.assessments);
 
   await saveTurn({
     key: ctx.key,
     userId: ctx.userId,
     question: ctx.question,
-    answer: text,
+    answer: safeText,
     schemes: ctx.schemes,
     assessments: ctx.assessments,
   });
 
   res.json({
     query: ctx.question,
-    answer: text,
+    answer: safeText,
     sources: sourcesPayload(ctx.schemes),
     assessments: ctx.assessments,
     attributes: ctx.attributes,

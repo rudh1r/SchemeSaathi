@@ -114,18 +114,20 @@ function evaluateScheme(scheme, attributes) {
     return {
       schemeId: scheme._id,
       schemeName: scheme.scheme_name,
-      status: rules?.reviewed ? 'Insufficient Information' : 'Eligible',
+      // An empty or unverified rule set is not evidence that a scheme is open
+      // to everyone. Abstain until eligibility conditions have been encoded.
+      status: 'Insufficient Information',
       satisfied,
       violated,
-      unresolved: rules?.reviewed
-        ? []
-        : [{ attr: 'rules', label: 'This scheme has no machine-checkable conditions yet', question: 'Please confirm the details with the official source.' }],
+      unresolved: [{
+        attr: 'rules',
+        label: 'Eligibility conditions are not encoded and verified',
+        question: 'Please confirm the eligibility conditions with the official source.',
+      }],
       coverage: 0,
-      confidence: rules?.reviewed ? 0.3 : 0.5,
+      confidence: 0.3,
       reviewed: Boolean(rules?.reviewed),
-      summary: rules?.reviewed
-        ? 'Conditions for this scheme have not been encoded yet, so eligibility cannot be checked automatically.'
-        : 'No restrictive conditions are recorded for this scheme, so it is open to all applicants.',
+      summary: 'Eligibility cannot be determined because no machine-checkable conditions have been encoded and verified.',
     };
   }
 

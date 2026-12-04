@@ -16,7 +16,7 @@ const SYSTEM_PROMPT = `You are SchemeSaathi, an assistant that helps Indian citi
 
 Rules you must follow:
 1. Use ONLY the scheme evidence supplied in the context. Never invent a scheme, amount, deadline, document or condition.
-2. An "eligibility assessment" may be supplied. That assessment is computed by a rules engine and is authoritative: never contradict it, and never upgrade "Insufficient Information" to eligible.
+2. An "eligibility assessment" may be supplied. It is authoritative only for the machine-checkable rules listed in the context: never contradict it, never upgrade "Insufficient Information" to eligible, and never describe a partial rule match as an official eligibility decision.
 3. Distinguish clearly between information and an official decision. You are informational assistance; final eligibility rests with the implementing authority.
 4. When a mandatory condition could not be checked, say which detail is missing and ask for it.
 5. Cite schemes you mention with the bracket number given in the context, e.g. [1].
@@ -42,12 +42,29 @@ function formatContext(schemes, assessments) {
         lines.push(`Machine-checkable rules: ${rules.map((c) => c.label).join('; ')}`);
       }
       if (a) {
+          const isAdip = /ADIP|Assistance to Disabled Persons/i.test(scheme.scheme_name);
         lines.push(
           `Rules-engine assessment: ${a.status}` +
             (a.satisfied.length ? ` | satisfied: ${a.satisfied.map((s) => s.label).join('; ')}` : '') +
             (a.violated.length ? ` | not met: ${a.violated.map((s) => `${s.label} (profile: ${s.profileValue})`).join('; ')}` : '') +
             (a.unresolved.length ? ` | unresolved: ${a.unresolved.map((s) => s.label).join('; ')}` : ''),
         );
+          if (isAdip) {
+            const checkedIncome = [...a.satisfied, ...a.violated].find((condition) => condition.attr === 'monthly_income');
+            const monthlyIncome = Number(checkedIncome?.profileValue);
+            if (Number.isFinite(monthlyIncome)) {
+              if (monthlyIncome > 30000) {
+                lines.push('ADIP income-tier safeguard: Monthly family income above Rs. 30,000 exceeds the overall scheme ceiling. State that ADIP assistance is not available at this income; do not imply the 50% tier applies.');
+              } else if (monthlyIncome > 22500) {
+                lines.push('ADIP income-tier safeguard: Monthly family income from Rs. 22,501 through Rs. 30,000 falls in the 50% assistance tier. Do not describe the aids/appliances as free or fully subsidized.');
+              } else {
+                lines.push('ADIP income-tier safeguard: Monthly family income up to Rs. 22,500 falls in the 100% assistance tier, subject to applicable device limits and other requirements. Do not promise unrestricted or unconditional free devices.');
+              }
+            }
+            if (a.status === 'Eligible') {
+              lines.push('ADIP eligibility coverage warning: This engine checks recorded income and disability criteria, but does not yet verify Indian citizenship, Aadhaar/Aadhaar enrolment, or whether same-purpose assistance was received in the previous 3 years. Say the checked criteria appear to fit and ask the user to confirm these remaining requirements; do not say final eligibility is confirmed.');
+            }
+          }
       }
       return lines.join('\n');
     })

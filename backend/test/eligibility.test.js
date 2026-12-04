@@ -150,7 +150,7 @@ test('reviewed scheme without encoded conditions stays Insufficient', () => {
   assert.equal(result.reviewed, true);
 });
 
-test('unreviewed scheme without conditions is open to all', () => {
+test('unreviewed scheme without encoded conditions abstains', () => {
   const result = evaluateScheme(
     {
       _id: 'y',
@@ -159,8 +159,23 @@ test('unreviewed scheme without conditions is open to all', () => {
     },
     {},
   );
-  assert.equal(result.status, 'Eligible');
+  assert.equal(result.status, 'Insufficient Information');
+  assert.equal(result.unresolved[0].attr, 'rules');
+  assert.match(result.summary, /cannot be determined/i);
   assert.equal(result.reviewed, false);
+});
+
+test('every snapshot scheme with no encoded conditions abstains', () => {
+  const dataPath = path.join(__dirname, '..', '..', 'data', 'schemes.json');
+  const corpus = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+  const withoutConditions = corpus.filter((item) => !(rules[item.scheme_name]?.conditions || []).length);
+  assert.ok(withoutConditions.length > 0, 'the fixture should exercise the empty-rule fallback');
+
+  for (const item of withoutConditions) {
+    const result = evaluateScheme({ ...item, eligibility_rules: rules[item.scheme_name] }, {});
+    assert.equal(result.status, 'Insufficient Information', `${item.scheme_name} must not be presumed eligible`);
+    assert.equal(result.unresolved[0].attr, 'rules');
+  }
 });
 
 test('rankAssessments orders Eligible, then Insufficient, then Ineligible', () => {
@@ -239,4 +254,18 @@ test('every rule maps to a real scheme in data/schemes.json', () => {
 
   const withoutRules = [...known].filter((name) => !rules[name]);
   assert.deepEqual(withoutRules, [], 'some schemes have no rule entry');
+});
+
+test('free-text monthly income is annualised for eligibility rules', () => {
+  const monthly = [
+    'My monthly income is Rs. 40,000.',
+    'My salary is Rs. 40k per month.',
+    'My monthly family income is Rs 25,000 and disability is 60%.',
+  ];
+  for (const text of monthly) {
+    const { attributes } = normaliseProfile(extractProfileFromText(text));
+    const expectedMonthly = text.includes('25,000') ? 25000 : 40000;
+    assert.equal(attributes.income, expectedMonthly * 12);
+    assert.equal(attributes.monthly_income, expectedMonthly);
+  }
 });

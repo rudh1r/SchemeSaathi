@@ -7,7 +7,7 @@
  * never guesses. Extracted attributes are merged *under* an explicit profile,
  * so a saved structured profile always wins.
  */
-const { STATES } = require('./profile');
+const { STATES, toNumber } = require('./profile');
 
 const STATE_ALIASES = {
   up: 'Uttar Pradesh', mp: 'Madhya Pradesh', wb: 'West Bengal', tn: 'Tamil Nadu',
@@ -52,13 +52,19 @@ function extractAge(text) {
 
 function extractIncome(text) {
   const match = text.match(
-    /\b(?:income|earn|earning|salary|pension|turnover)\b[^.\d]{0,30}?(?:rs\.?|inr|₹)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lac|crore|cr|thousand|k)?/i,
+    /\b(?:(monthly|annual|yearly)\s+)?(?:income|earn|earning|salary|pension|turnover)\b[^.\d]{0,30}?(?:rs\.?|inr|₹)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lac|crore|cr|thousand|k)?|(?:rs\.?|inr|₹)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lac|crore|cr|thousand|k)?\s*(?:per\s+month|a\s+month|monthly)\b/i,
   );
   if (!match) return undefined;
-  const amount = match[1].replace(/,/g, '');
-  const unit = (match[2] || '').toLowerCase();
+  const amount = (match[2] || match[4]).replace(/,/g, '');
+  const unit = (match[3] || match[5] || '').toLowerCase();
   if (!unit && Number(amount) < 1000) return undefined; // "income 500" is ambiguous
-  return unit ? `${amount} ${unit}` : amount;
+  const value = unit ? `${amount} ${unit}` : amount;
+  const suffix = text.slice(match.index + match[0].length);
+  const prefix = text.slice(Math.max(0, match.index - 40), match.index);
+  const monthly = /^monthly$/i.test(match[1] || '') || Boolean(match[4]) ||
+    /\bmonthly\s+(?:family\s+|household\s+)?$/i.test(prefix) ||
+    /^\s*(?:per\s+month|a\s+month|\/\s*month|monthly)\b/i.test(suffix);
+  return monthly ? toNumber(value) * 12 : value;
 }
 
 function extractLand(text) {
