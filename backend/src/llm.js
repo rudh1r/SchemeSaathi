@@ -102,6 +102,19 @@ Write the answer using only this evidence. Mention the most relevant scheme(s) f
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+function retryDelayMs(error, attempt) {
+  const headers = error?.headers || error?.response?.headers;
+  const retryAfter = headers?.get?.('retry-after') ?? headers?.['retry-after'];
+  if (retryAfter) {
+    const seconds = Number(retryAfter);
+    const delay = Number.isFinite(seconds)
+      ? seconds * 1000
+      : Date.parse(retryAfter) - Date.now();
+    if (Number.isFinite(delay) && delay > 0) return Math.min(delay, 60_000);
+  }
+  return Math.min(700 * 2 ** (attempt - 1), 10_000) + Math.floor(Math.random() * 350);
+}
+
 function isRetryable(error) {
   const status = Number(error?.status || error?.response?.status || 0);
   if ([408, 409, 425, 429, 500, 502, 503, 504].includes(status)) return true;
@@ -118,7 +131,7 @@ async function withRetry(label, operation) {
     } catch (error) {
       lastError = error;
       if (!isRetryable(error) || attempt === attempts) throw error;
-      const delay = 700 * 2 ** (attempt - 1) + Math.floor(Math.random() * 350);
+      const delay = retryDelayMs(error, attempt);
       console.warn(`${label} failed (attempt ${attempt}/${attempts}); retrying in ${delay}ms: ${error.message}`);
       await sleep(delay);
     }
