@@ -165,6 +165,35 @@ async function generateAnswer(input) {
   });
 }
 
+function generateRuleFallback({ schemes = [], assessments = [] }) {
+  const sections = assessments.slice(0, 3).map((assessment) => {
+    const unresolved = assessment.unresolved || [];
+    const questions = unresolved
+      .map((condition) => condition.question || condition.label)
+      .filter(Boolean);
+    const followUp = questions.length
+      ? ` Please confirm: ${questions.join('; ')}.`
+      : '';
+    return `${assessment.schemeName}: ${assessment.status}. ${assessment.summary || ''}${followUp}`;
+  });
+
+  if (sections.length === 0) {
+    sections.push(...schemes.slice(0, 3).map((scheme) => {
+      const detail = scheme.description || scheme.benefits || 'A relevant scheme record was found.';
+      return `${scheme.scheme_name}: ${detail}`;
+    }));
+  }
+
+  const result = sections.length
+    ? sections.join('\n\n')
+    : 'I could not retrieve a matching scheme record for this question.';
+  return [
+    'The detailed explanation service is temporarily unavailable. Here is the information available from the scheme records and rule check.',
+    result,
+    'These results use SchemeSaathi’s encoded records. Confirm current rules with the official scheme source before applying.',
+  ].join('\n\n');
+}
+
 /**
  * Streaming variant used by POST /api/query/stream (SSE).
  * `onToken` receives incremental text; resolves with the full answer.
@@ -204,7 +233,7 @@ async function streamAnswer(input, onToken) {
       // Never retry after the user has already seen streamed tokens: that
       // would duplicate text. Retrying is safe only for a failed/empty stream.
       if (text || !isRetryable(error) || attempt === attempts) throw error;
-      const delay = 700 * 2 ** (attempt - 1) + Math.floor(Math.random() * 350);
+      const delay = retryDelayMs(error, attempt);
       console.warn(`Groq stream failed (attempt ${attempt}/${attempts}); retrying in ${delay}ms: ${error.message}`);
       await sleep(delay);
     }
@@ -213,4 +242,4 @@ async function streamAnswer(input, onToken) {
   throw new Error('Groq stream failed after retries');
 }
 
-module.exports = { generateAnswer, streamAnswer, buildMessages, SYSTEM_PROMPT };
+module.exports = { generateAnswer, generateRuleFallback, streamAnswer, buildMessages, SYSTEM_PROMPT };

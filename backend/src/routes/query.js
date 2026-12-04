@@ -8,7 +8,7 @@ const { attachRules, assessCandidates, buildSearchText, normaliseProfile, missin
 const { extractProfileFromText } = require('../eligibility/text-profile');
 const { shouldAssessEligibility } = require('../eligibility/intent');
 const { qualifyPartialAdipEligibility } = require('../eligibility/answer-safety');
-const { generateAnswer, streamAnswer } = require('../llm');
+const { generateAnswer, generateRuleFallback, streamAnswer } = require('../llm');
 const { optionalAuth } = require('../middleware/auth');
 const { rateLimit } = require('../middleware/rateLimit');
 const { HttpError, str, int, object } = require('../http/validate');
@@ -199,13 +199,24 @@ router.post('/query', optionalAuth, rateLimit(), async (req, res) => {
     });
   }
 
-  const { text, model, usage } = await generateAnswer({
-    question: ctx.question,
-    schemes: ctx.schemes,
-    assessments: ctx.assessments,
-    profile: ctx.originalProfile,
-    history: ctx.history,
-  });
+  let text;
+  let model;
+  let usage;
+  let fallback = false;
+  try {
+    ({ text, model, usage } = await generateAnswer({
+      question: ctx.question,
+      schemes: ctx.schemes,
+      assessments: ctx.assessments,
+      profile: ctx.originalProfile,
+      history: ctx.history,
+    }));
+  } catch (error) {
+    console.warn('Generated explanation unavailable; returning rule summary:', error.message);
+    text = generateRuleFallback({ schemes: ctx.schemes, assessments: ctx.assessments });
+    model = 'deterministic-rule-fallback';
+    fallback = true;
+  }
   const safeText = qualifyPartialAdipEligibility(text, ctx.schemes, ctx.assessments);
 
   await saveTurn({
@@ -225,7 +236,7 @@ router.post('/query', optionalAuth, rateLimit(), async (req, res) => {
     attributes: ctx.attributes,
     missing: missingAttributes(ctx.assessments),
     retrieval: ctx.retrieval,
-    meta: { model, usage, grounded: true },
+    meta: { model, usage, grounded: true, fallback },
   });
 });
 
@@ -246,8 +257,9 @@ router.post('/query/stream', optionalAuth, rateLimit(), async (req, res) => {
   };
 
   let closed = false;
-  req.on('close', () => {
-    closed = true;
+  let emittedToken = false;
+  res.on('close', () => {
+    closed = !res.writableEnded;
   });
 
   try {
@@ -276,7 +288,10 @@ router.post('/query/stream', optionalAuth, rateLimit(), async (req, res) => {
         history: ctx.history,
       },
       (token) => {
-        if (!closed) send('token', { t: token });
+        if (!closed) {
+          emittedToken = true;
+          send('token', { t: token });
+        }
       },
     );
 
@@ -293,7 +308,20 @@ router.post('/query/stream', optionalAuth, rateLimit(), async (req, res) => {
     });
   } catch (err) {
     console.error('Streaming query failed:', err.message);
-    if (!closed) {
+    if (!closed && !emittedToken) {
+      const answer = generateRuleFallback({ schemes: ctx.schemes, assessments: ctx.assessments });
+      send('token', { t: answer });
+      send('done', { answer, model: 'deterministic-rule-fallback', fallback: true });
+      res.end();
+      await saveTurn({
+        key: ctx.key,
+        userId: ctx.userId,
+        question: ctx.question,
+        answer,
+        schemes: ctx.schemes,
+        assessments: ctx.assessments,
+      });
+    } else if (!closed) {
       send('error', { error: 'The response could not be completed. Please try again.' });
       res.end();
     }
