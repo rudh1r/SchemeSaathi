@@ -162,9 +162,10 @@ the remaining fusion/reranking opportunity.
 The paper must not claim that the benchmark measures discovery on the strength
 of 260 queries that all name the scheme. It does not: many are descriptive.
 Queries are split mechanically into **name-containing** (the query has the
-scheme's acronym or every distinctive word of its label) and **name-free**
-(the rest). The rule and the per-query labels are in
-`scripts/query_style_eval.py` and `retrieval_query_style.json`.
+target's full label, a parenthesised acronym, or any distinctive token of at
+least five characters) and **name-free** (the rest). The classifier and the
+per-query labels are in `scripts/analysis_split_named_vs_descriptive.py` and
+`retrieval_query_style.json`.
 
 | Subset | Method | Top-1 | Hit@3 | MRR |
 | --- | --- | --- | --- | --- |
@@ -181,8 +182,9 @@ scheme's acronym or every distinctive word of its label) and **name-free**
   +3.03 Hit@3 (7 wins, 1 loss, p = 0.070). **Suggestive, not established.**
 - On name-containing queries the hybrid advantage over BM25 disappears.
 
-The name-free subset is conservative: a query that mentions any distinctive
-word from the target's label is excluded from it.
+The name-free subset is conservative: a query that mentions the full label, an
+acronym, or any distinctive token of five or more characters is excluded from
+it.
 
 ## 5. Retrieval — Hinglish and Devanagari
 
@@ -322,5 +324,5 @@ measurement; it reports the automated checks and the coauthor review of failure
 cases, and states that an earlier round produced negative agreement.
 
 **Query-style split.** See Section 4.1. The claim that the benchmark measures
-only known-item retrieval was wrong: 198 of 260 in-scope queries contain no
-distinctive word from the target scheme's label.
+only known-item retrieval was wrong: 198 of 260 in-scope queries do not name the
+target scheme under the released rule.

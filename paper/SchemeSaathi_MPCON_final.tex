@@ -50,8 +50,8 @@ pratapvansh484@gmail.com}
 Citizens seeking public assistance describe their circumstances, not the names
 of schemes. We evaluate a retrieve--check--explain pipeline over 112 welfare
 schemes and 260 English queries, and show that the value of hybrid retrieval
-depends on query style. On the 198 queries that contain no distinctive word
-from the target scheme's label, weighted reciprocal-rank fusion of dense and
+depends on query style. On the 198 queries that do not name the target scheme
+under the released rule, weighted reciprocal-rank fusion of dense and
 lexical rankings reaches 88.38\% Top-1 and 98.48\% Hit@3, against 74.24\% and
 90.40\% for dense retrieval (+14.14 points Top-1, 38 wins to 10 losses,
 $p=6.2\times10^{-5}$) and 84.85\% and 95.45\% for BM25. On the 62 queries that
@@ -266,8 +266,8 @@ expansion excluding a fixed list of generic programme and category words; it is
 \emph{name-free} otherwise. The classifier is one released script, and the
 per-query labels are stored with the benchmark, so the split can be re-derived
 without judgement calls. The name-free set is conservative: a query that
-mentions any distinctive word of the label is excluded even if the user
-plainly does not know the scheme.
+mentions the full label, an acronym, or any distinctive token of five or more
+characters is excluded even if the user plainly does not know the scheme.
 
 \subsection{Baselines, metrics and tests}
 Retrieval compares dense search; a BM25 baseline over names, descriptions,
@@ -299,7 +299,7 @@ before the engine decides.
 \begin{table}[t]
 \centering
 \caption{English retrieval by query style, 260 in-scope queries. Name-free
-queries contain no distinctive word from the target's label. Brackets: Wilson
+queries do not name the target scheme under the released rule. Brackets: Wilson
 95\% intervals.}
 \label{tab:split}
 \footnotesize
