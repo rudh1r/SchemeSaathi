@@ -3,22 +3,29 @@
  * Rule-harness probe.
  *
  * The manuscript reports that the rule engine was probed at boundaries, with
- * mismatching values and with missing attributes. Those totals were previously
- * not reproducible from the repository. This script produces them from
- * rules.json and the evaluator, so the number in the paper is checkable:
+ * mismatching values and with missing attributes. This script produces those
+ * totals from rules.json and the evaluator, so the number in the paper is
+ * checkable:
  *
  *   node scripts/rule_harness.js
  *
- * For every encoded condition it builds three probes:
+ * `any_of` conditions are stored as a disjunction of groups, so the harness
+ * expands them into atomic leaves. For every atomic leaf it builds:
  *   missing  - the attribute is absent        -> expect "unknown"
  *   boundary - a value that should satisfy    -> expect "satisfied"
  *   mismatch - a value that should violate    -> expect "violated"
+ *   edge     - the inclusive numeric bound    -> expect "satisfied"
  *
  * Probes that cannot be constructed for an operator (for example `exists`
  * cannot be violated by a present value) are counted and skipped, not scored.
  */
 const { evaluateCondition } = require('../src/eligibility/evaluate');
 const rules = require('../src/eligibility/rules.json');
+
+function leaves(condition) {
+  if (condition.op !== 'any_of') return [condition];
+  return (condition.value || []).flatMap((group) => group.flatMap(leaves));
+}
 
 function probeValues(c) {
   const { op, value } = c;
@@ -38,9 +45,14 @@ function probeValues(c) {
     case 'exists': return ['__harness_present__', null];
     case 'matches': return [Array.isArray(value) ? value[0] : value, '__harness_none__'];
     case 'not_matches': return ['__harness_none__', Array.isArray(value) ? value[0] : value];
-    case 'any_of': return null;
     default: return null;
   }
+}
+
+function edgeValue(c) {
+  if (c.op === 'between') return Number(c.value[1]);
+  if (c.op === 'gte' || c.op === 'lte') return Number(c.value);
+  return null;
 }
 
 function main() {
@@ -49,55 +61,73 @@ function main() {
   const empty = schemeNames.filter((n) => !(rules[n].conditions || []).length);
   const reviewed = schemeNames.filter((n) => rules[n].reviewed);
 
-  let conditions = 0;
+  let topLevel = 0;
+  let atomic = 0;
   let missing = 0;
   let boundary = 0;
   let mismatch = 0;
+  let edge = 0;
   let skipped = 0;
   const failures = [];
+  const attrsByScheme = {};
 
   for (const name of withConditions) {
+    const attrs = new Set();
     for (const c of rules[name].conditions) {
-      conditions += 1;
-      const attr = c.attr;
+      topLevel += 1;
+      for (const leaf of leaves(c)) {
+        atomic += 1;
+        const attr = leaf.attr;
+        attrs.add(attr);
 
-      const r = evaluateCondition(c, {});
-      if (r.state === 'unknown') missing += 1;
-      else failures.push({ name, attr, kind: 'missing', got: r.state });
+        const r = evaluateCondition(leaf, {});
+        if (r.state === 'unknown') missing += 1;
+        else failures.push({ name, attr, kind: 'missing', got: r.state });
 
-      if (c.op === 'any_of') { skipped += 2; continue; }
+        const vals = probeValues(leaf);
+        if (!vals) { skipped += 2; continue; }
+        const [satVal, violVal] = vals;
 
-      const vals = probeValues(c);
-      if (!vals) { skipped += 2; continue; }
-      const [satVal, violVal] = vals;
+        const rs = evaluateCondition(leaf, { [attr]: satVal });
+        if (rs.state === 'satisfied') boundary += 1;
+        else failures.push({ name, attr, kind: 'boundary', got: rs.state, value: satVal });
 
-      const rs = evaluateCondition(c, { [attr]: satVal });
-      if (rs.state === 'satisfied') boundary += 1;
-      else failures.push({ name, attr, kind: 'boundary', got: rs.state, value: satVal });
+        if (leaf.op === 'exists') {
+          skipped += 1;
+        } else {
+          const rv = evaluateCondition(leaf, { [attr]: violVal });
+          if (rv.state === 'violated') mismatch += 1;
+          else failures.push({ name, attr, kind: 'mismatch', got: rv.state, value: violVal });
+        }
 
-      const rv = evaluateCondition(c, { [attr]: violVal });
-      if (c.op === 'exists') { skipped += 1; }
-      else if (rv.state === 'violated') mismatch += 1;
-      else failures.push({ name, attr, kind: 'mismatch', got: rv.state, value: violVal });
+        const ev = edgeValue(leaf);
+        if (ev !== null) {
+          const re = evaluateCondition(leaf, { [attr]: ev });
+          if (re.state === 'satisfied') edge += 1;
+          else failures.push({ name, attr, kind: 'edge', got: re.state, value: ev });
+        }
+      }
     }
+    attrsByScheme[name] = attrs;
   }
 
+  const scored = missing + boundary + mismatch + edge;
   console.log(`scheme documents        : ${schemeNames.length}`);
   console.log(`hand-curated (reviewed) : ${reviewed.length}`);
   console.log(`with encoded conditions : ${withConditions.length}`);
   console.log(`empty rule sets         : ${empty.length}`);
-  console.log(`conditions probed       : ${conditions}`);
+  console.log(`top-level conditions    : ${topLevel}`);
+  console.log(`atomic conditions       : ${atomic}`);
   console.log(`  missing-attribute     : ${missing}`);
   console.log(`  boundary (satisfying) : ${boundary}`);
   console.log(`  mismatch (violating)  : ${mismatch}`);
+  console.log(`  inclusive edge        : ${edge}`);
   console.log(`  not constructible     : ${skipped}`);
-  console.log(`total probes scored     : ${missing + boundary + mismatch}`);
+  console.log(`total probes scored     : ${scored}`);
   console.log(`unexpected states       : ${failures.length}`);
   for (const f of failures.slice(0, 20)) console.log('  FAIL', JSON.stringify(f));
 
-  const deletions = withConditions.reduce((n, name) => {
-    return n + new Set(rules[name].conditions.map((c) => c.attr)).size;
-  }, 0);
+  const deletions = Object.values(attrsByScheme).reduce((n, set) => n + set.size, 0);
   console.log(`distinct attributes per scheme (deletion probes): ${deletions}`);
   process.exit(failures.length ? 1 : 0);
 }

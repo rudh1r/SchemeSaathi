@@ -45,15 +45,18 @@ experiments, limitations, references) are reflected in the current draft.
 1. **Ten schemes answered `Eligible` to every profile.** `evaluate.js` returned
    `Eligible` for any unreviewed empty rule set, including Antyodaya Anna
    Yojana. The paper had claimed this was fixed; it was not. The evaluator now
-   abstains, a regression test encodes it, `npm test` passes 28/28, and the
+   abstains, a regression test encodes it, `npm test` passes 56/56, and the
    133-case benchmark is unchanged at 120/133.
 2. **The paper said all queries name the scheme.** 198 of 260 do not. The
    manuscript now reports the split, which is also the strongest positive
    result in it.
-3. **Unreproducible harness counts** (256 leaves, 897 probes, 244 deletions)
-   replaced by counts generated from `rules.json`: 247 conditions, 725 probes,
-   246 deletions, zero unexpected states.
-4. **Test count** 56/56 replaced by the reproducible 28/28.
+3. **Harness counts were partly unreproducible.** The leaf count of 256 was
+   right, but 897 probes and 244 deletions could not be regenerated.
+   `rule_harness.js` now expands the 15 `any_of` groups: 247 top-level and 256
+   atomic conditions, 868 probes, 254 deletions, zero unexpected states.
+4. **Test count drifted with the checkout.** The suite is 56/56 after the
+   reliability-guard merge; the earlier 28/28 count came from a tree without
+   those tests.
 5. **An unexplained 255/260** in the replay narrative removed.
 
 ## Verdict

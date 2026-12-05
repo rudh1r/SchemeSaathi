@@ -398,12 +398,13 @@ corrected to return \textit{Insufficient Information}, a regression test now
 encodes that expectation, and all ten abstain. The published 133-case
 benchmark is unchanged at 120/133, because it contains no empty rule set.
 
-The rule harness generates three probes per condition: a satisfying value, a
-violating value and a missing attribute. Across the 247 conditions of the 102
-rule sets that have conditions, 725 probes returned the expected state and none
-failed; 246 single-attribute deletions from individual rule sets also behaved
-as specified. These show that the implementation is consistent with its encoded
-rules; they cannot show that the rules match policy.
+The rule harness expands the 15 alternative groups into 256 atomic conditions
+(247 top-level) across the 102 rule sets that have conditions. It scores 868
+probes---missing attribute, satisfying value, violating value and inclusive
+numeric bound---all in the expected state, and 254 single-attribute deletions
+from individual rule sets also behaved as specified. These show that the
+implementation is consistent with its encoded rules; they cannot show that the
+rules match policy.
 
 \subsection{Follow-up questions}
 Hiding one to three mandatory attributes of correctly decided cases, a policy

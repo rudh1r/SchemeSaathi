@@ -306,16 +306,18 @@ any unreviewed rule set with no conditions, which made ten schemes (including
 Antyodaya Anna Yojana and the food-security scheme) open to every profile.
 Equation (2) of the paper requires an empty condition set to abstain, so the
 evaluator now returns `Insufficient Information`. A regression test encodes the
-new expectation; `npm test` passes 28/28. The 133-case v2 benchmark is
+new expectation; `npm test` passes 56/56. The 133-case v2 benchmark is
 unchanged at 120/133 because it covers only the 49 curated rule sets, none of
 which is empty.
 
-**Rule-harness counts were not reproducible.** The earlier draft quoted 256
-leaves, 897 probes and 244 deletions, none of which could be regenerated from
-the repository. `scripts/rule_harness.js` now derives them from `rules.json`:
-247 conditions across 102 rule sets, 725 probes (missing attribute, satisfying
-value, violating value) with 0 unexpected states, and 246 single-attribute
-deletions. These are the numbers to quote.
+**Rule-harness counts were partly unreproducible.** The earlier draft quoted 256
+leaves, 897 probes and 244 deletions. The leaf count was right, but the probe
+and deletion totals were not reproducible. `scripts/rule_harness.js` now
+expands the 15 `any_of` alternative groups and derives everything from
+`rules.json`: 247 top-level and 256 atomic conditions across 102 rule sets, 868
+probes (missing attribute, satisfying value, violating value, inclusive numeric
+bound) with 0 unexpected states, and 254 single-attribute deletions. These are
+the numbers to quote.
 
 **Generated-answer ratings were not backed by a stored sheet.**
 `rag_manual_scoring_sheet.csv` is empty, so the reported weighted kappa and the

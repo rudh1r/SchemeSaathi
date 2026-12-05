@@ -69,13 +69,14 @@ From a clean clone, with no database, no vector store and no API key:
 cd backend
 npm install
 npm test
-#   expect 28/28
+#   expect 56/56
 
 node scripts/offline_eligibility_eval.js eligibility_test_cases_v2.json
 #   expect 120/133, 90.23 %, Wilson 84.0-94.2 %
 
 node scripts/rule_harness.js
-#   expect 247 conditions, 725 probes, 0 unexpected states, 246 deletions
+#   expect 247 top-level / 256 atomic conditions, 868 probes,
+#   254 deletions, 0 unexpected states
 
 node run_eval_v2.js lexical
 #   expect BM25 87.76 % Top-1 on 245 single-relevant queries
