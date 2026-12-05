@@ -119,6 +119,12 @@ const HINGLISH_TERMS = {
 
 /** Phrase-level expansions that disambiguate common paraphrases. */
 const PHRASE_EXPANSIONS = [
+  // Development-set fixes from the current internal miss review. Freeze these
+  // rules before evaluating on a new held-out query set; the internal
+  // benchmark is a regression suite, not independent evidence of generalisation.
+  [/\b(?:small )?(?:farm|farmer|agricultural family)[^.!?]{0,60}\b(?:cash|income) support\b/gi, 'PM-KISAN farmer family direct income support installments'],
+  [/\b(?:free )?(?:hostel|boarding|residential)\s+(?:school|schooling)\b/gi, 'girls residential school disadvantaged groups Kasturba Gandhi Balika Vidyalaya'],
+  [/\b(?:kheti|farm(?:ing)?|agricultur\w*)\b[^.!?]{0,35}\b(?:sasta|cheap|low[- ]cost|affordable)\s+loans?\b/gi, 'Kisan Credit Card cultivation short-term farmer loan'],
   [/\broadside (?:vendor|seller|hawker)s?\b/gi, 'street vendor PM SVANidhi'],
   [/\bstreet vendor(?:s)?\b/gi, 'street vendor PM SVANidhi'],
   [/\b(?:household )?latrine(?:s)?\b/gi, 'toilet Swachh Bharat Mission Gramin'],

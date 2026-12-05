@@ -41,6 +41,10 @@ const CATEGORY_ALIASES = {
 
 const MINORITY_MARKERS = ['muslim', 'christian', 'sikh', 'buddhist', 'jain', 'parsi', 'minority'];
 
+function within(value, min, max = Infinity) {
+  return value !== undefined && Number.isFinite(value) && value >= min && value <= max;
+}
+
 const BOOLEAN_TRUE = new Set(['true', 'yes', 'y', '1', 'haan', 'ha', 'हाँ']);
 const BOOLEAN_FALSE = new Set(['false', 'no', 'n', '0', 'nahi', 'नहीं']);
 
@@ -173,7 +177,8 @@ function normaliseProfile(input = {}) {
   const attributes = {};
 
   // --- age -------------------------------------------------------------
-  const age = toNumber(firstDefined(raw, ['age', 'applicant_age', 'age_years']));
+  const parsedAge = toNumber(firstDefined(raw, ['age', 'applicant_age', 'age_years']));
+  const age = within(parsedAge, 0, 120) ? parsedAge : undefined;
   if (age !== undefined) attributes.age = age;
 
   // --- gender ----------------------------------------------------------
@@ -195,6 +200,7 @@ function normaliseProfile(input = {}) {
     const family = toNumber(firstDefined(raw, ['family_income', 'parental_income', 'parents_income']));
     if (family !== undefined) income = family;
   }
+  if (!within(income, 0)) income = undefined;
   if (income !== undefined) {
     attributes.income = income;
     attributes.monthly_income = Math.round(income / 12);
@@ -226,6 +232,7 @@ function normaliseProfile(input = {}) {
     const hectares = toNumber(firstDefined(raw, ['land_hectares', 'land_owned_hectares']));
     if (hectares !== undefined) landAcres = Number((hectares * 2.47105).toFixed(3));
   }
+  if (!within(landAcres, 0)) landAcres = undefined;
   if (landAcres !== undefined) {
     attributes.land_acres = landAcres;
     attributes.land_hectares = Number((landAcres / 2.47105).toFixed(3));
@@ -301,9 +308,9 @@ function normaliseProfile(input = {}) {
   const education = firstDefined(raw, ['education', 'education_level', 'qualification', 'class_or_level', 'course']);
   if (education) attributes.education_level = String(education);
   const marks = toNumber(firstDefined(raw, ['marks_percent', 'percentage', 'marks']));
-  if (marks !== undefined) attributes.marks_percent = marks;
+  if (within(marks, 0, 100)) attributes.marks_percent = marks;
   const percentile = toNumber(firstDefined(raw, ['class12_percentile', 'percentile', 'class_12_percentile']));
-  if (percentile !== undefined) attributes.class12_percentile = percentile;
+  if (within(percentile, 0, 100)) attributes.class12_percentile = percentile;
   const schoolType = firstDefined(raw, ['school_type', 'institution_type']);
   if (schoolType) attributes.school_type = String(schoolType);
   const student = isStudent(raw, classLevel);
@@ -319,7 +326,7 @@ function normaliseProfile(input = {}) {
   // A valid UDID card is issued at 40% or above, so possession is treated as
   // documented evidence of the 40% threshold (not as a guess about severity).
   if (disability === undefined && attributes.has_udid_card === true) disability = 40;
-  if (disability !== undefined) attributes.disability_percent = disability;
+  if (within(disability, 0, 100)) attributes.disability_percent = disability;
 
   // --- family / household ---------------------------------------------
   const married = toBool(raw.married);

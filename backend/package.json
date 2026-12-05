@@ -20,7 +20,8 @@
     "eval:eligibility": "node run_eligibility_eval.js",
     "eval:eligibility:v3": "node run_eligibility_eval.js --dataset eligibility_test_cases_v3.json",
     "audit:eligibility": "node scripts/build-eligibility-audit.js",
-    "quality:rag": "node scripts/rag_quality.js"
+    "quality:rag": "node scripts/rag_quality.js",
+    "eval:retrieval:local": "node scripts/eval-local-retrieval.js"
   },
   "engines": {
     "node": ">=20"

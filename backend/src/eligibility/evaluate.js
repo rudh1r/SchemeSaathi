@@ -34,6 +34,8 @@ const OPS = {
   },
 };
 
+const NUMERIC_OPS = new Set(['gte', 'lte', 'between']);
+
 function toArray(value) {
   return Array.isArray(value) ? value : [value];
 }
@@ -81,6 +83,27 @@ function evaluateCondition(condition, attributes) {
   }
 
   const fn = OPS[op];
+  // A malformed or newer rule must never turn into a definite denial simply
+  // because its operator is unknown to this version of the engine.
+  if (typeof fn !== 'function') {
+    return { ...base, state: 'unknown', detail: `unsupported eligibility operator: ${String(op)}` };
+  }
+
+  // Numeric comparisons with malformed profile/rule values are unresolved,
+  // not false. Treating NaN as a mismatch could incorrectly deny an applicant.
+  if (NUMERIC_OPS.has(op)) {
+    const actualNumber = Number(actual);
+    const targets = op === 'between' ? value : [value];
+    if (
+      !Number.isFinite(actualNumber) ||
+      !Array.isArray(targets) ||
+      targets.some((target) => !Number.isFinite(Number(target))) ||
+      (op === 'between' && (targets.length !== 2 || Number(targets[0]) > Number(targets[1])))
+    ) {
+      return { ...base, state: 'unknown', detail: 'numeric condition or profile value is malformed' };
+    }
+  }
+
   let ok = false;
   try {
     ok = Boolean(fn(actual, value));
