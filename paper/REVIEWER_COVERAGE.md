@@ -61,11 +61,12 @@ experiments, limitations, references) are reflected in the current draft.
 
 ## Verdict
 
-Twelve of the sixteen decision-sheet and Review 3 items are fully addressed.
-Four are partial or not addressed and are disclosed in the paper rather than
-argued around: an independent benchmark, a user study, a clean multi-turn
-evaluation, and a matched myScheme comparison. That is the honest boundary of
-what this artefact supports.
+Ten of the eighteen items are fully addressed; six are partial and two are not
+addressed. Remaining open: an independent benchmark and a user study (not
+addressed); a clean multi-turn evaluation, a matched myScheme comparison, an
+ablation large enough to estimate an effect, and independent answer raters
+(partial). All are disclosed in the paper rather than argued around. That is the
+honest boundary of what this artefact supports.
 
 ## Still outstanding before submission
 
