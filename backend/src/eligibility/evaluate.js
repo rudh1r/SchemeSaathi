@@ -134,6 +134,9 @@ function evaluateScheme(scheme, attributes) {
   const unresolved = [];
 
   if (conditions.length === 0) {
+    // A scheme with no encoded conditions cannot be checked, so it abstains.
+    // Returning Eligible here would assert eligibility from an empty rule set,
+    // which contradicts Eq. (2) and the one-sided-error property.
     return {
       schemeId: scheme._id,
       schemeName: scheme.scheme_name,

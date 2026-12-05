@@ -1,0 +1,4329 @@
+[
+  {
+    "id": "Q001",
+    "query": "I have a small farm and want yearly cash support deposited in my bank account",
+    "type": "single",
+    "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "relevant": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ],
+    "ranked": [
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Pradhan Mantri Mudra Yojana",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ]
+  },
+  {
+    "id": "Q002",
+    "query": "Government scheme giving farmers Rs 2000 three times a year",
+    "type": "single",
+    "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "relevant": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ],
+    "ranked": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Kisan Credit Card (KCC)",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "PM Kisan Maandhan Yojana",
+      "Pradhan Mantri Suraksha Bima Yojana"
+    ]
+  },
+  {
+    "id": "Q003",
+    "query": "Income support for farming families who own cultivable land",
+    "type": "single",
+    "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "relevant": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ],
+    "ranked": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Rashtriya Gokul Mission",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Agriculture Infrastructure Fund"
+    ]
+  },
+  {
+    "id": "Q004",
+    "query": "I want to buy my first home and need a subsidy on the home loan interest",
+    "type": "single",
+    "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+    "relevant": [
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0"
+    ],
+    "ranked": [
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "PM SVANidhi",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q005",
+    "query": "Housing loan interest subsidy for lower and middle income families in cities",
+    "type": "single",
+    "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+    "relevant": [
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0"
+    ],
+    "ranked": [
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "PM SVANidhi",
+      "Credit Linked Subsidy Scheme (CLSS)"
+    ]
+  },
+  {
+    "id": "Q006",
+    "query": "I don't own any pucca house anywhere, how can I get help to buy one with a loan?",
+    "type": "single",
+    "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+    "relevant": [
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0"
+    ],
+    "ranked": [
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PMAY-Gramin (PMAYG)",
+      "One Nation One Ration Card",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q007",
+    "query": "Health insurance giving Rs 5 lakh cover for hospital treatment for poor families",
+    "type": "single",
+    "expected_scheme": "Ayushman Bharat PM-JAY",
+    "relevant": [
+      "Ayushman Bharat PM-JAY"
+    ],
+    "ranked": [
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+      "Rashtriya Arogya Nidhi",
+      "Ayushman Bharat PM-JAY",
+      "PM Rahat Scheme",
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana"
+    ]
+  },
+  {
+    "id": "Q008",
+    "query": "My 72 year old father needs a hospital operation and we have no insurance",
+    "type": "single",
+    "expected_scheme": "Ayushman Bharat PM-JAY",
+    "relevant": [
+      "Ayushman Bharat PM-JAY"
+    ],
+    "ranked": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Rashtriya Arogya Nidhi",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Ayushman Bharat PM-JAY"
+    ]
+  },
+  {
+    "id": "Q009",
+    "query": "Cashless hospitalisation scheme from the central government",
+    "type": "single",
+    "expected_scheme": "Ayushman Bharat PM-JAY",
+    "relevant": [
+      "Ayushman Bharat PM-JAY"
+    ],
+    "ranked": [
+      "PM Rahat Scheme",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "National Scholarship Portal (NSP)",
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+      "PM YASASVI Scholarship"
+    ]
+  },
+  {
+    "id": "Q010",
+    "query": "I want to put solar panels on my roof and get a government subsidy",
+    "type": "single",
+    "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+    "relevant": [
+      "PM Surya Ghar Muft Bijli Yojana"
+    ],
+    "ranked": [
+      "PM-KUSUM",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)"
+    ]
+  },
+  {
+    "id": "Q011",
+    "query": "How can I get free electricity up to 300 units a month using solar?",
+    "type": "single",
+    "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+    "relevant": [
+      "PM Surya Ghar Muft Bijli Yojana"
+    ],
+    "ranked": [
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Gruha Jyothi (Karnataka)",
+      "PM-KUSUM",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Saubhagya (Universal Household Electrification)"
+    ]
+  },
+  {
+    "id": "Q012",
+    "query": "Rooftop solar subsidy for homeowners",
+    "type": "single",
+    "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+    "relevant": [
+      "PM Surya Ghar Muft Bijli Yojana"
+    ],
+    "ranked": [
+      "PM Surya Ghar Muft Bijli Yojana",
+      "PM-KUSUM",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)"
+    ]
+  },
+  {
+    "id": "Q013",
+    "query": "I sell vegetables on a cart and need a small working capital loan without collateral",
+    "type": "single",
+    "expected_scheme": "PM SVANidhi",
+    "relevant": [
+      "PM SVANidhi"
+    ],
+    "ranked": [
+      "PM SVANidhi",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "Pradhan Mantri Mudra Yojana",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Jal Jeevan Mission"
+    ]
+  },
+  {
+    "id": "Q014",
+    "query": "Loan for street hawkers that grows when I repay on time",
+    "type": "single",
+    "expected_scheme": "PM SVANidhi",
+    "relevant": [
+      "PM SVANidhi"
+    ],
+    "ranked": [
+      "PM SVANidhi",
+      "Employees' Provident Fund - Employment Linked Incentive",
+      "PM Internship Scheme",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Rashtriya Arogya Nidhi"
+    ]
+  },
+  {
+    "id": "Q015",
+    "query": "Government loan for roadside vendors after COVID",
+    "type": "single",
+    "expected_scheme": "PM SVANidhi",
+    "relevant": [
+      "PM SVANidhi"
+    ],
+    "ranked": [
+      "PM CARES for Children",
+      "PM SVANidhi",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Atal Pension Yojana",
+      "Post Matric Scholarship for SC Students"
+    ]
+  },
+  {
+    "id": "Q016",
+    "query": "I run a small tea stall and want a guaranteed monthly pension after 60",
+    "type": "single",
+    "expected_scheme": "Atal Pension Yojana",
+    "relevant": [
+      "Atal Pension Yojana"
+    ],
+    "ranked": [
+      "Atal Pension Yojana",
+      "PM Kisan Maandhan Yojana",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Lakshmir Bhandar (West Bengal)"
+    ]
+  },
+  {
+    "id": "Q017",
+    "query": "Pension scheme for people working in the unorganised sector aged 18 to 40",
+    "type": "single",
+    "expected_scheme": "Atal Pension Yojana",
+    "relevant": [
+      "Atal Pension Yojana"
+    ],
+    "ranked": [
+      "Atal Pension Yojana",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "Indira Gandhi National Widow Pension Scheme",
+      "PM Kisan Maandhan Yojana",
+      "Pradhan Mantri Matsya Sampada Yojana"
+    ]
+  },
+  {
+    "id": "Q018",
+    "query": "How can a 30 year old get Rs 5000 monthly pension after retirement?",
+    "type": "single",
+    "expected_scheme": "Atal Pension Yojana",
+    "relevant": [
+      "Atal Pension Yojana"
+    ],
+    "ranked": [
+      "Atal Pension Yojana",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "PM Kisan Maandhan Yojana",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "Assistance to Disabled Persons Scheme (ADIP)"
+    ]
+  },
+  {
+    "id": "Q019",
+    "query": "I live in a village in a kutcha house and want help building a pucca house",
+    "type": "single",
+    "expected_scheme": "PMAY-Gramin (PMAYG)",
+    "relevant": [
+      "PMAY-Gramin (PMAYG)"
+    ],
+    "ranked": [
+      "PMAY-Gramin (PMAYG)",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "Digital India - Common Service Centres"
+    ]
+  },
+  {
+    "id": "Q020",
+    "query": "Rural housing scheme for BPL families",
+    "type": "single",
+    "expected_scheme": "PMAY-Gramin (PMAYG)",
+    "relevant": [
+      "PMAY-Gramin (PMAYG)"
+    ],
+    "ranked": [
+      "PMAY-Gramin (PMAYG)",
+      "Indira Gandhi National Widow Pension Scheme",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)"
+    ]
+  },
+  {
+    "id": "Q021",
+    "query": "Financial help to construct a house with toilet and LPG connection in a village",
+    "type": "single",
+    "expected_scheme": "PMAY-Gramin (PMAYG)",
+    "relevant": [
+      "PMAY-Gramin (PMAYG)"
+    ],
+    "ranked": [
+      "PMAY-Gramin (PMAYG)",
+      "PM Ujjwala Yojana",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "Jal Jeevan Mission",
+      "Digital India - Common Service Centres"
+    ]
+  },
+  {
+    "id": "Q022",
+    "query": "I am a traditional potter and want a toolkit and skill training stipend",
+    "type": "single",
+    "expected_scheme": "PM Vishwakarma",
+    "relevant": [
+      "PM Vishwakarma"
+    ],
+    "ranked": [
+      "PM Vishwakarma",
+      "National Apprenticeship Promotion Scheme",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "PM Internship Scheme"
+    ]
+  },
+  {
+    "id": "Q023",
+    "query": "Scheme for carpenters and blacksmiths with collateral free credit",
+    "type": "single",
+    "expected_scheme": "PM Vishwakarma",
+    "relevant": [
+      "PM Vishwakarma"
+    ],
+    "ranked": [
+      "PM Vishwakarma",
+      "PM SVANidhi",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "Pradhan Mantri Mudra Yojana",
+      "Kisan Credit Card (KCC)"
+    ]
+  },
+  {
+    "id": "Q024",
+    "query": "Support for 18 traditional trades like cobblers, barbers and goldsmiths",
+    "type": "single",
+    "expected_scheme": "PM Vishwakarma",
+    "relevant": [
+      "PM Vishwakarma"
+    ],
+    "ranked": [
+      "PM Vishwakarma",
+      "PM CARES for Children",
+      "Rythu Bharosa (Telangana)",
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+      "KALIA Scheme (Odisha)"
+    ]
+  },
+  {
+    "id": "Q025",
+    "query": "Government support for orphans and children needing care and protection",
+    "type": "single",
+    "expected_scheme": "Mission Vatsalya",
+    "relevant": [
+      "Mission Vatsalya"
+    ],
+    "ranked": [
+      "Mission Vatsalya",
+      "PM CARES for Children",
+      "National Programme for Health Care of Elderly",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)"
+    ]
+  },
+  {
+    "id": "Q026",
+    "query": "Foster care and adoption facilitation scheme for children",
+    "type": "single",
+    "expected_scheme": "Mission Vatsalya",
+    "relevant": [
+      "Mission Vatsalya"
+    ],
+    "ranked": [
+      "Mission Vatsalya",
+      "National Programme for Health Care of Elderly",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "PM CARES for Children",
+      "Pradhan Mantri Surakshit Matritva Abhiyan"
+    ]
+  },
+  {
+    "id": "Q027",
+    "query": "Welfare services for children in difficult circumstances",
+    "type": "single",
+    "expected_scheme": "Mission Vatsalya",
+    "relevant": [
+      "Mission Vatsalya"
+    ],
+    "ranked": [
+      "Mission Vatsalya",
+      "Swadhar Greh",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Digital India - Common Service Centres",
+      "PM CARES for Children"
+    ]
+  },
+  {
+    "id": "Q028",
+    "query": "I am a woman from a poor household and don't have a gas connection",
+    "type": "single",
+    "expected_scheme": "PM Ujjwala Yojana",
+    "relevant": [
+      "PM Ujjwala Yojana"
+    ],
+    "ranked": [
+      "PM Ujjwala Yojana",
+      "Jal Jeevan Mission",
+      "Saubhagya (Universal Household Electrification)",
+      "Antyodaya Anna Yojana",
+      "PMAY-Gramin (PMAYG)"
+    ]
+  },
+  {
+    "id": "Q029",
+    "query": "Free LPG cylinder connection for BPL families",
+    "type": "single",
+    "expected_scheme": "PM Ujjwala Yojana",
+    "relevant": [
+      "PM Ujjwala Yojana"
+    ],
+    "ranked": [
+      "PM Ujjwala Yojana",
+      "PMAY-Gramin (PMAYG)",
+      "Indira Gandhi National Widow Pension Scheme",
+      "Jal Jeevan Mission",
+      "Saubhagya (Universal Household Electrification)"
+    ]
+  },
+  {
+    "id": "Q030",
+    "query": "Subsidy of Rs 300 per LPG cylinder for poor women",
+    "type": "single",
+    "expected_scheme": "PM Ujjwala Yojana",
+    "relevant": [
+      "PM Ujjwala Yojana"
+    ],
+    "ranked": [
+      "PM Ujjwala Yojana",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Antyodaya Anna Yojana",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+    ]
+  },
+  {
+    "id": "Q031",
+    "query": "Cashless treatment up to 1.5 lakh for road accident victims",
+    "type": "single",
+    "expected_scheme": "PM Rahat Scheme",
+    "relevant": [
+      "PM Rahat Scheme"
+    ],
+    "ranked": [
+      "PM Rahat Scheme",
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Rashtriya Arogya Nidhi",
+      "Pradhan Mantri Gram Sadak Yojana"
+    ]
+  },
+  {
+    "id": "Q032",
+    "query": "My brother was injured in a road accident and we cannot pay hospital bills",
+    "type": "single",
+    "expected_scheme": "PM Rahat Scheme",
+    "relevant": [
+      "PM Rahat Scheme"
+    ],
+    "ranked": [
+      "PM Rahat Scheme",
+      "Rashtriya Arogya Nidhi",
+      "Pradhan Mantri Gram Sadak Yojana",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)"
+    ]
+  },
+  {
+    "id": "Q033",
+    "query": "Free emergency treatment scheme after road crashes",
+    "type": "single",
+    "expected_scheme": "PM Rahat Scheme",
+    "relevant": [
+      "PM Rahat Scheme"
+    ],
+    "ranked": [
+      "PM Rahat Scheme",
+      "Rashtriya Bal Swasthya Karyakram (RBSK)",
+      "Rashtriya Arogya Nidhi",
+      "Pradhan Mantri Gram Sadak Yojana",
+      "Atal Pension Yojana"
+    ]
+  },
+  {
+    "id": "Q034",
+    "query": "Scholarship for OBC students with family income below 2.5 lakh",
+    "type": "single",
+    "expected_scheme": "PM YASASVI Scholarship",
+    "relevant": [
+      "PM YASASVI Scholarship"
+    ],
+    "ranked": [
+      "PM YASASVI Scholarship",
+      "AICTE Pragati Scholarship for Girls",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "Post Matric Scholarship for SC Students",
+      "Central Sector Scholarship Scheme (CSSS)"
+    ]
+  },
+  {
+    "id": "Q035",
+    "query": "I belong to a denotified tribe and want scholarship for higher studies",
+    "type": "single",
+    "expected_scheme": "PM YASASVI Scholarship",
+    "relevant": [
+      "PM YASASVI Scholarship"
+    ],
+    "ranked": [
+      "Central Sector Scholarship Scheme (CSSS)",
+      "Eklavya Model Residential Schools",
+      "Pradhan Mantri Janjatiya Vikas Mission",
+      "PM YASASVI Scholarship",
+      "Post Matric Scholarship for SC Students"
+    ]
+  },
+  {
+    "id": "Q036",
+    "query": "Scholarship for EBC students in top institutions",
+    "type": "single",
+    "expected_scheme": "PM YASASVI Scholarship",
+    "relevant": [
+      "PM YASASVI Scholarship"
+    ],
+    "ranked": [
+      "PM YASASVI Scholarship",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "AICTE Pragati Scholarship for Girls",
+      "National Scholarship Portal (NSP)",
+      "Post Matric Scholarship for SC Students"
+    ]
+  },
+  {
+    "id": "Q037",
+    "query": "Scholarship for girls studying in AICTE approved engineering diploma",
+    "type": "single",
+    "expected_scheme": "AICTE Pragati Scholarship for Girls",
+    "relevant": [
+      "AICTE Pragati Scholarship for Girls"
+    ],
+    "ranked": [
+      "AICTE Pragati Scholarship for Girls",
+      "Post Matric Scholarship for SC Students",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Kanyashree Prakalpa (West Bengal)",
+      "Kasturba Gandhi Balika Vidyalaya"
+    ]
+  },
+  {
+    "id": "Q038",
+    "query": "I am a girl pursuing technical degree and need Rs 50,000 per year",
+    "type": "single",
+    "expected_scheme": "AICTE Pragati Scholarship for Girls",
+    "relevant": [
+      "AICTE Pragati Scholarship for Girls"
+    ],
+    "ranked": [
+      "AICTE Pragati Scholarship for Girls",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "PM YASASVI Scholarship"
+    ]
+  },
+  {
+    "id": "Q039",
+    "query": "Financial help for girl students in technical education from AICTE",
+    "type": "single",
+    "expected_scheme": "AICTE Pragati Scholarship for Girls",
+    "relevant": [
+      "AICTE Pragati Scholarship for Girls"
+    ],
+    "ranked": [
+      "AICTE Pragati Scholarship for Girls",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Post Matric Scholarship for SC Students",
+      "Beti Bachao Beti Padhao"
+    ]
+  },
+  {
+    "id": "Q040",
+    "query": "Scholarship of Rs 12,000 a year for talented Class 8 students from poor families",
+    "type": "single",
+    "expected_scheme": "National Means-cum-Merit Scholarship (NMMS)",
+    "relevant": [
+      "National Means-cum-Merit Scholarship (NMMS)"
+    ],
+    "ranked": [
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "PM YASASVI Scholarship",
+      "Post Matric Scholarship for SC Students",
+      "AICTE Pragati Scholarship for Girls"
+    ]
+  },
+  {
+    "id": "Q041",
+    "query": "Merit scholarship to stop dropouts after Class 8",
+    "type": "single",
+    "expected_scheme": "National Means-cum-Merit Scholarship (NMMS)",
+    "relevant": [
+      "National Means-cum-Merit Scholarship (NMMS)"
+    ],
+    "ranked": [
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "Post Matric Scholarship for SC Students",
+      "PM YASASVI Scholarship",
+      "Mission Shakti"
+    ]
+  },
+  {
+    "id": "Q042",
+    "query": "I cleared an exam in Class 8 and want a scholarship for Class 9 to 12",
+    "type": "single",
+    "expected_scheme": "National Means-cum-Merit Scholarship (NMMS)",
+    "relevant": [
+      "National Means-cum-Merit Scholarship (NMMS)"
+    ],
+    "ranked": [
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "Eklavya Model Residential Schools",
+      "Samagra Shiksha Abhiyan"
+    ]
+  },
+  {
+    "id": "Q043",
+    "query": "Cash help of Rs 5000 for pregnant women for the first child",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "relevant": [
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Janani Suraksha Yojana (JSY)",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan"
+    ]
+  },
+  {
+    "id": "Q044",
+    "query": "I am expecting my first baby and want maternity benefit money",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "relevant": [
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Employees' Provident Fund - Employment Linked Incentive",
+      "Senior Citizens Savings Scheme",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ]
+  },
+  {
+    "id": "Q045",
+    "query": "Maternity cash benefit paid in three instalments linked to health check-ups",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "relevant": [
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "Subhadra Yojana (Odisha)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Janani Suraksha Yojana (JSY)"
+    ]
+  },
+  {
+    "id": "Q046",
+    "query": "Free wheelchair or hearing aid for a person with 50 percent disability",
+    "type": "single",
+    "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+    "relevant": [
+      "Assistance to Disabled Persons Scheme (ADIP)"
+    ],
+    "ranked": [
+      "Unique Disability ID (UDID)",
+      "Indira Gandhi National Disability Pension Scheme",
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act"
+    ]
+  },
+  {
+    "id": "Q047",
+    "query": "Assistive devices scheme for UDID card holders",
+    "type": "single",
+    "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+    "relevant": [
+      "Assistance to Disabled Persons Scheme (ADIP)"
+    ],
+    "ranked": [
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "Unique Disability ID (UDID)",
+      "One Nation One Ration Card",
+      "Soil Health Card Scheme"
+    ]
+  },
+  {
+    "id": "Q048",
+    "query": "Prosthetic limbs and aids at subsidised cost for disabled people",
+    "type": "single",
+    "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+    "relevant": [
+      "Assistance to Disabled Persons Scheme (ADIP)"
+    ],
+    "ranked": [
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "UJALA LED Scheme",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "Mission Indradhanush (Universal Immunisation)"
+    ]
+  },
+  {
+    "id": "Q049",
+    "query": "Free walking stick and spectacles for elderly people below poverty line",
+    "type": "single",
+    "expected_scheme": "Rashtriya Vayoshri Yojana (RVY)",
+    "relevant": [
+      "Rashtriya Vayoshri Yojana (RVY)"
+    ],
+    "ranked": [
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "Rashtriya Arogya Nidhi",
+      "Indira Gandhi National Widow Pension Scheme",
+      "Indira Gandhi National Disability Pension Scheme"
+    ]
+  },
+  {
+    "id": "Q050",
+    "query": "Assistive devices for senior citizens with age related disability",
+    "type": "single",
+    "expected_scheme": "Rashtriya Vayoshri Yojana (RVY)",
+    "relevant": [
+      "Rashtriya Vayoshri Yojana (RVY)"
+    ],
+    "ranked": [
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "National Programme for Health Care of Elderly",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "Senior Citizens Savings Scheme"
+    ]
+  },
+  {
+    "id": "Q051",
+    "query": "My 75 year old grandmother needs a hearing aid and wheelchair, any free scheme?",
+    "type": "single",
+    "expected_scheme": "Rashtriya Vayoshri Yojana (RVY)",
+    "relevant": [
+      "Rashtriya Vayoshri Yojana (RVY)"
+    ],
+    "ranked": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Post Matric Scholarship for SC Students",
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Swadhar Greh"
+    ]
+  },
+  {
+    "id": "Q052",
+    "query": "Urban poor self employment loan with interest subsidy up to Rs 2 lakh",
+    "type": "single",
+    "expected_scheme": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+    "relevant": [
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)"
+    ],
+    "ranked": [
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "PM SVANidhi"
+    ]
+  },
+  {
+    "id": "Q053",
+    "query": "Group enterprise loans for people living in city slums",
+    "type": "single",
+    "expected_scheme": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+    "relevant": [
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)"
+    ],
+    "ranked": [
+      "Stand-Up India Scheme",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)"
+    ]
+  },
+  {
+    "id": "Q054",
+    "query": "Skill training and livelihood support for urban unemployed",
+    "type": "single",
+    "expected_scheme": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+    "relevant": [
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)"
+    ],
+    "ranked": [
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "PM Vishwakarma",
+      "KALIA Scheme (Odisha)",
+      "National Apprenticeship Promotion Scheme"
+    ]
+  },
+  {
+    "id": "Q055",
+    "query": "Bank loan between 10 lakh and 1 crore for a woman starting a new business",
+    "type": "single",
+    "expected_scheme": "Stand-Up India Scheme",
+    "relevant": [
+      "Stand-Up India Scheme"
+    ],
+    "ranked": [
+      "Stand-Up India Scheme",
+      "PM SVANidhi",
+      "Pradhan Mantri Mudra Yojana",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q056",
+    "query": "SC ST entrepreneur wants loan to start a greenfield enterprise",
+    "type": "single",
+    "expected_scheme": "Stand-Up India Scheme",
+    "relevant": [
+      "Stand-Up India Scheme"
+    ],
+    "ranked": [
+      "Stand-Up India Scheme",
+      "Venture Capital Fund for Scheduled Castes",
+      "Pradhan Mantri Matsya Sampada Yojana",
+      "Kasturba Gandhi Balika Vidyalaya",
+      "Lakshmir Bhandar (West Bengal)"
+    ]
+  },
+  {
+    "id": "Q057",
+    "query": "Loan for first time entrepreneurs from SC ST or women category",
+    "type": "single",
+    "expected_scheme": "Stand-Up India Scheme",
+    "relevant": [
+      "Stand-Up India Scheme"
+    ],
+    "ranked": [
+      "Employees' Provident Fund - Employment Linked Incentive",
+      "Stand-Up India Scheme",
+      "Venture Capital Fund for Scheduled Castes",
+      "Lakshmir Bhandar (West Bengal)",
+      "Janani Suraksha Yojana (JSY)"
+    ]
+  },
+  {
+    "id": "Q058",
+    "query": "Concessional loan up to Rs 25 lakh for a person with disability to start business",
+    "type": "single",
+    "expected_scheme": "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+    "relevant": [
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ],
+    "ranked": [
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Indira Gandhi National Disability Pension Scheme",
+      "Pradhan Mantri Mudra Yojana",
+      "Venture Capital Fund for Scheduled Castes",
+      "Unique Disability ID (UDID)"
+    ]
+  },
+  {
+    "id": "Q059",
+    "query": "Low interest loan for persons with 40 percent disability certificate",
+    "type": "single",
+    "expected_scheme": "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+    "relevant": [
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ],
+    "ranked": [
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Unique Disability ID (UDID)",
+      "PM SVANidhi",
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "Indira Gandhi National Disability Pension Scheme"
+    ]
+  },
+  {
+    "id": "Q060",
+    "query": "Disabled entrepreneur seeking finance at 4 to 8 percent interest",
+    "type": "single",
+    "expected_scheme": "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+    "relevant": [
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ],
+    "ranked": [
+      "Venture Capital Fund for Scheduled Castes",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "Stand-Up India Scheme"
+    ]
+  },
+  {
+    "id": "Q061",
+    "query": "Rs 12,000 per year scholarship for college students scoring above 80 percentile in Class 12",
+    "type": "single",
+    "expected_scheme": "Central Sector Scholarship Scheme (CSSS)",
+    "relevant": [
+      "Central Sector Scholarship Scheme (CSSS)"
+    ],
+    "ranked": [
+      "Central Sector Scholarship Scheme (CSSS)",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "PM YASASVI Scholarship",
+      "Post Matric Scholarship for SC Students",
+      "AICTE Pragati Scholarship for Girls"
+    ]
+  },
+  {
+    "id": "Q062",
+    "query": "Central scholarship for undergraduates with family income below 4.5 lakh",
+    "type": "single",
+    "expected_scheme": "Central Sector Scholarship Scheme (CSSS)",
+    "relevant": [
+      "Central Sector Scholarship Scheme (CSSS)"
+    ],
+    "ranked": [
+      "Central Sector Scholarship Scheme (CSSS)",
+      "PM YASASVI Scholarship",
+      "National Scholarship Portal (NSP)",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "AICTE Pragati Scholarship for Girls"
+    ]
+  },
+  {
+    "id": "Q063",
+    "query": "Scholarship for top Class 12 board scorers pursuing graduation",
+    "type": "single",
+    "expected_scheme": "Central Sector Scholarship Scheme (CSSS)",
+    "relevant": [
+      "Central Sector Scholarship Scheme (CSSS)"
+    ],
+    "ranked": [
+      "Central Sector Scholarship Scheme (CSSS)",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Eklavya Model Residential Schools",
+      "AICTE Pragati Scholarship for Girls",
+      "Samagra Shiksha Abhiyan"
+    ]
+  },
+  {
+    "id": "Q064",
+    "query": "My wheat crop got destroyed by flood, is there crop insurance?",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "relevant": [
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "Soil Health Card Scheme",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "KALIA Scheme (Odisha)",
+      "e-Shram Card"
+    ]
+  },
+  {
+    "id": "Q065",
+    "query": "Low premium insurance for crop loss from drought and pests",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "relevant": [
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Soil Health Card Scheme",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)"
+    ]
+  },
+  {
+    "id": "Q066",
+    "query": "Cheap short term farm loan with revolving credit limit for a cultivator",
+    "type": "single",
+    "expected_scheme": "Kisan Credit Card (KCC)",
+    "relevant": [
+      "Kisan Credit Card (KCC)"
+    ],
+    "ranked": [
+      "Kisan Credit Card (KCC)",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Agriculture Infrastructure Fund",
+      "Soil Health Card Scheme",
+      "PM SVANidhi"
+    ]
+  },
+  {
+    "id": "Q067",
+    "query": "How can a farmer get a loan at 4 percent interest for seeds and fertiliser?",
+    "type": "single",
+    "expected_scheme": "Kisan Credit Card (KCC)",
+    "relevant": [
+      "Kisan Credit Card (KCC)"
+    ],
+    "ranked": [
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Kisan Credit Card (KCC)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PM SVANidhi"
+    ]
+  },
+  {
+    "id": "Q068",
+    "query": "Pension for small farmers after age 60 with monthly contribution",
+    "type": "single",
+    "expected_scheme": "PM Kisan Maandhan Yojana",
+    "relevant": [
+      "PM Kisan Maandhan Yojana"
+    ],
+    "ranked": [
+      "PM Kisan Maandhan Yojana",
+      "Atal Pension Yojana",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Lakshmir Bhandar (West Bengal)"
+    ]
+  },
+  {
+    "id": "Q069",
+    "query": "I am a 35 year old marginal farmer, is there a pension scheme for farmers?",
+    "type": "single",
+    "expected_scheme": "PM Kisan Maandhan Yojana",
+    "relevant": [
+      "PM Kisan Maandhan Yojana"
+    ],
+    "ranked": [
+      "PM Kisan Maandhan Yojana",
+      "KALIA Scheme (Odisha)",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PM-KUSUM"
+    ]
+  },
+  {
+    "id": "Q070",
+    "query": "Where can I get my farm soil tested for free and get fertiliser advice?",
+    "type": "single",
+    "expected_scheme": "Soil Health Card Scheme",
+    "relevant": [
+      "Soil Health Card Scheme"
+    ],
+    "ranked": [
+      "Soil Health Card Scheme",
+      "Pradhan Mantri Mudra Yojana",
+      "Agriculture Infrastructure Fund",
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)"
+    ]
+  },
+  {
+    "id": "Q071",
+    "query": "Government card telling farmers soil nutrient status",
+    "type": "single",
+    "expected_scheme": "Soil Health Card Scheme",
+    "relevant": [
+      "Soil Health Card Scheme"
+    ],
+    "ranked": [
+      "Soil Health Card Scheme",
+      "Kisan Credit Card (KCC)",
+      "PM-KUSUM",
+      "PM Rahat Scheme",
+      "One Nation One Ration Card"
+    ]
+  },
+  {
+    "id": "Q072",
+    "query": "Subsidy on drip and sprinkler irrigation for farmers",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+    "relevant": [
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "PM-KUSUM",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "PM Kisan Maandhan Yojana",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)"
+    ]
+  },
+  {
+    "id": "Q073",
+    "query": "Scheme to save water in farming, more crop per drop",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+    "relevant": [
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "Jal Jeevan Mission",
+      "Agriculture Infrastructure Fund",
+      "Pradhan Mantri Matsya Sampada Yojana"
+    ]
+  },
+  {
+    "id": "Q074",
+    "query": "Support for farmers growing oilseeds and oil palm",
+    "type": "single",
+    "expected_scheme": "National Mission on Edible Oils",
+    "relevant": [
+      "National Mission on Edible Oils"
+    ],
+    "ranked": [
+      "National Mission on Edible Oils",
+      "Rythu Bharosa (Telangana)",
+      "KALIA Scheme (Odisha)",
+      "PM-KUSUM",
+      "PM Kisan Maandhan Yojana"
+    ]
+  },
+  {
+    "id": "Q075",
+    "query": "Government mission to reduce import of cooking oil by boosting domestic production",
+    "type": "single",
+    "expected_scheme": "National Mission on Edible Oils",
+    "relevant": [
+      "National Mission on Edible Oils"
+    ],
+    "ranked": [
+      "National Mission on Edible Oils",
+      "UJALA LED Scheme",
+      "Gruha Jyothi (Karnataka)",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "Mission Shakti"
+    ]
+  },
+  {
+    "id": "Q076",
+    "query": "Loan with 3 percent interest subvention to build a cold storage on my farm",
+    "type": "single",
+    "expected_scheme": "Agriculture Infrastructure Fund",
+    "relevant": [
+      "Agriculture Infrastructure Fund"
+    ],
+    "ranked": [
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "Agriculture Infrastructure Fund",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Kisan Credit Card (KCC)",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)"
+    ]
+  },
+  {
+    "id": "Q077",
+    "query": "Funding for FPOs and agri startups for post harvest infrastructure",
+    "type": "single",
+    "expected_scheme": "Agriculture Infrastructure Fund",
+    "relevant": [
+      "Agriculture Infrastructure Fund"
+    ],
+    "ranked": [
+      "Agriculture Infrastructure Fund",
+      "Venture Capital Fund for Scheduled Castes",
+      "Post Matric Scholarship for SC Students",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "Startup India Seed Fund Scheme"
+    ]
+  },
+  {
+    "id": "Q078",
+    "query": "Subsidy for starting fish farming and buying fishing boats",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Matsya Sampada Yojana",
+    "relevant": [
+      "Pradhan Mantri Matsya Sampada Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Matsya Sampada Yojana",
+      "PM SVANidhi",
+      "Agriculture Infrastructure Fund",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)"
+    ]
+  },
+  {
+    "id": "Q079",
+    "query": "I am a fisherman and want government support for cold chain and fish processing",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Matsya Sampada Yojana",
+    "relevant": [
+      "Pradhan Mantri Matsya Sampada Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Matsya Sampada Yojana",
+      "PM CARES for Children",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Rythu Bharosa (Telangana)",
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)"
+    ]
+  },
+  {
+    "id": "Q080",
+    "query": "Scheme to improve milk yield and conserve indigenous cow breeds",
+    "type": "single",
+    "expected_scheme": "Rashtriya Gokul Mission",
+    "relevant": [
+      "Rashtriya Gokul Mission"
+    ],
+    "ranked": [
+      "Rashtriya Gokul Mission",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Ayushman Bharat PM-JAY"
+    ]
+  },
+  {
+    "id": "Q081",
+    "query": "I run a small dairy and want help with breed improvement",
+    "type": "single",
+    "expected_scheme": "Rashtriya Gokul Mission",
+    "relevant": [
+      "Rashtriya Gokul Mission"
+    ],
+    "ranked": [
+      "Rashtriya Gokul Mission",
+      "PM Kisan Maandhan Yojana",
+      "Pradhan Mantri Mudra Yojana",
+      "KALIA Scheme (Odisha)",
+      "Sukanya Samriddhi Yojana"
+    ]
+  },
+  {
+    "id": "Q082",
+    "query": "Online platform to sell my crops to buyers across states",
+    "type": "single",
+    "expected_scheme": "e-NAM (National Agriculture Market)",
+    "relevant": [
+      "e-NAM (National Agriculture Market)"
+    ],
+    "ranked": [
+      "e-NAM (National Agriculture Market)",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "Unique Disability ID (UDID)",
+      "PM Vishwakarma",
+      "AICTE Pragati Scholarship for Girls"
+    ]
+  },
+  {
+    "id": "Q083",
+    "query": "How can a farmer get a better price by trading in a digital mandi?",
+    "type": "single",
+    "expected_scheme": "e-NAM (National Agriculture Market)",
+    "relevant": [
+      "e-NAM (National Agriculture Market)"
+    ],
+    "ranked": [
+      "e-NAM (National Agriculture Market)",
+      "Digital India - Common Service Centres",
+      "UJALA LED Scheme",
+      "KALIA Scheme (Odisha)",
+      "Antyodaya Anna Yojana"
+    ]
+  },
+  {
+    "id": "Q084",
+    "query": "Where can I buy cheap generic medicines?",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Jan Aushadhi Pariyojana",
+    "relevant": [
+      "Pradhan Mantri Jan Aushadhi Pariyojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Jan Aushadhi Pariyojana",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Ayushman Bharat PM-JAY"
+    ]
+  },
+  {
+    "id": "Q085",
+    "query": "Government shops selling medicines at lower prices than branded drugs",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Jan Aushadhi Pariyojana",
+    "relevant": [
+      "Pradhan Mantri Jan Aushadhi Pariyojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Jan Aushadhi Pariyojana",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "PM YASASVI Scholarship",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ]
+  },
+  {
+    "id": "Q086",
+    "query": "Cash incentive for giving birth in a government hospital",
+    "type": "single",
+    "expected_scheme": "Janani Suraksha Yojana (JSY)",
+    "relevant": [
+      "Janani Suraksha Yojana (JSY)"
+    ],
+    "ranked": [
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Janani Suraksha Yojana (JSY)",
+      "Employees' Provident Fund - Employment Linked Incentive",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)"
+    ]
+  },
+  {
+    "id": "Q087",
+    "query": "Scheme to promote institutional delivery for poor pregnant women",
+    "type": "single",
+    "expected_scheme": "Janani Suraksha Yojana (JSY)",
+    "relevant": [
+      "Janani Suraksha Yojana (JSY)"
+    ],
+    "ranked": [
+      "Janani Suraksha Yojana (JSY)",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Mission Vatsalya"
+    ]
+  },
+  {
+    "id": "Q088",
+    "query": "Free antenatal check-up by doctors on the 9th of every month",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Surakshit Matritva Abhiyan",
+    "relevant": [
+      "Pradhan Mantri Surakshit Matritva Abhiyan"
+    ],
+    "ranked": [
+      "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "Gruha Jyothi (Karnataka)",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Soil Health Card Scheme",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act"
+    ]
+  },
+  {
+    "id": "Q089",
+    "query": "Free check-ups for pregnant women in second or third trimester at government centres",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Surakshit Matritva Abhiyan",
+    "relevant": [
+      "Pradhan Mantri Surakshit Matritva Abhiyan"
+    ],
+    "ranked": [
+      "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Mission Shakti",
+      "Janani Suraksha Yojana (JSY)",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)"
+    ]
+  },
+  {
+    "id": "Q090",
+    "query": "Geriatric clinic services for senior citizens at district hospital",
+    "type": "single",
+    "expected_scheme": "National Programme for Health Care of Elderly",
+    "relevant": [
+      "National Programme for Health Care of Elderly"
+    ],
+    "ranked": [
+      "National Programme for Health Care of Elderly",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "Senior Citizens Savings Scheme",
+      "Ayushman Bharat PM-JAY",
+      "Rashtriya Vayoshri Yojana (RVY)"
+    ]
+  },
+  {
+    "id": "Q091",
+    "query": "Free healthcare programme for people above 60",
+    "type": "single",
+    "expected_scheme": "National Programme for Health Care of Elderly",
+    "relevant": [
+      "National Programme for Health Care of Elderly"
+    ],
+    "ranked": [
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "National Programme for Health Care of Elderly",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension"
+    ]
+  },
+  {
+    "id": "Q092",
+    "query": "Free screening of newborns and children for birth defects and developmental delays",
+    "type": "single",
+    "expected_scheme": "Rashtriya Bal Swasthya Karyakram (RBSK)",
+    "relevant": [
+      "Rashtriya Bal Swasthya Karyakram (RBSK)"
+    ],
+    "ranked": [
+      "Rashtriya Bal Swasthya Karyakram (RBSK)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Mission Vatsalya"
+    ]
+  },
+  {
+    "id": "Q093",
+    "query": "Treatment including surgery for children found with disabilities in school screening",
+    "type": "single",
+    "expected_scheme": "Rashtriya Bal Swasthya Karyakram (RBSK)",
+    "relevant": [
+      "Rashtriya Bal Swasthya Karyakram (RBSK)"
+    ],
+    "ranked": [
+      "Rashtriya Bal Swasthya Karyakram (RBSK)",
+      "Mission Vatsalya",
+      "PM POSHAN (Mid Day Meal)",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "Integrated Child Development Services (Poshan 2.0)"
+    ]
+  },
+  {
+    "id": "Q094",
+    "query": "Free vaccination drive for children and pregnant women",
+    "type": "single",
+    "expected_scheme": "Mission Indradhanush (Universal Immunisation)",
+    "relevant": [
+      "Mission Indradhanush (Universal Immunisation)"
+    ],
+    "ranked": [
+      "Mission Indradhanush (Universal Immunisation)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Janani Suraksha Yojana (JSY)"
+    ]
+  },
+  {
+    "id": "Q095",
+    "query": "My baby is behind on vaccines, is there a government immunisation programme?",
+    "type": "single",
+    "expected_scheme": "Mission Indradhanush (Universal Immunisation)",
+    "relevant": [
+      "Mission Indradhanush (Universal Immunisation)"
+    ],
+    "ranked": [
+      "Mission Indradhanush (Universal Immunisation)",
+      "National Programme for Health Care of Elderly",
+      "Samagra Shiksha Abhiyan",
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)"
+    ]
+  },
+  {
+    "id": "Q096",
+    "query": "Free primary health care and basic medicines near my village",
+    "type": "single",
+    "expected_scheme": "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+    "relevant": [
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)"
+    ],
+    "ranked": [
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "Digital India - Common Service Centres",
+      "National Programme for Health Care of Elderly",
+      "Pradhan Mantri Jan Aushadhi Pariyojana",
+      "PM POSHAN (Mid Day Meal)"
+    ]
+  },
+  {
+    "id": "Q097",
+    "query": "Government health centre offering hypertension and diabetes screening",
+    "type": "single",
+    "expected_scheme": "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+    "relevant": [
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)"
+    ],
+    "ranked": [
+      "Rashtriya Bal Swasthya Karyakram (RBSK)",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "Indira Gandhi National Widow Pension Scheme",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PM-KUSUM"
+    ]
+  },
+  {
+    "id": "Q098",
+    "query": "Financial help for a poor patient with a life threatening disease in a government hospital",
+    "type": "single",
+    "expected_scheme": "Rashtriya Arogya Nidhi",
+    "relevant": [
+      "Rashtriya Arogya Nidhi"
+    ],
+    "ranked": [
+      "Rashtriya Arogya Nidhi",
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Saubhagya (Universal Household Electrification)"
+    ]
+  },
+  {
+    "id": "Q099",
+    "query": "One time medical assistance for BPL patient with cancer treatment",
+    "type": "single",
+    "expected_scheme": "Rashtriya Arogya Nidhi",
+    "relevant": [
+      "Rashtriya Arogya Nidhi"
+    ],
+    "ranked": [
+      "Rashtriya Arogya Nidhi",
+      "PM Rahat Scheme",
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+      "PM Internship Scheme",
+      "Kanyashree Prakalpa (West Bengal)"
+    ]
+  },
+  {
+    "id": "Q100",
+    "query": "Monthly Rs 500 nutrition support for TB patients",
+    "type": "single",
+    "expected_scheme": "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+    "relevant": [
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana"
+    ],
+    "ranked": [
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Integrated Child Development Services (Poshan 2.0)"
+    ]
+  },
+  {
+    "id": "Q101",
+    "query": "My father has tuberculosis, is there any monetary support during treatment?",
+    "type": "single",
+    "expected_scheme": "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+    "relevant": [
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana"
+    ],
+    "ranked": [
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+      "Rashtriya Arogya Nidhi",
+      "PM Rahat Scheme",
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+      "Rashtriya Bal Swasthya Karyakram (RBSK)"
+    ]
+  },
+  {
+    "id": "Q102",
+    "query": "Interest subsidy of about 2.67 lakh on home loan for middle income group",
+    "type": "single",
+    "expected_scheme": "Credit Linked Subsidy Scheme (CLSS)",
+    "relevant": [
+      "Credit Linked Subsidy Scheme (CLSS)"
+    ],
+    "ranked": [
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q103",
+    "query": "Subsidy on home loan for people with income up to 18 lakh",
+    "type": "single",
+    "expected_scheme": "Credit Linked Subsidy Scheme (CLSS)",
+    "relevant": [
+      "Credit Linked Subsidy Scheme (CLSS)"
+    ],
+    "ranked": [
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)"
+    ]
+  },
+  {
+    "id": "Q104",
+    "query": "Single website to apply for all government scholarships",
+    "type": "single",
+    "expected_scheme": "National Scholarship Portal (NSP)",
+    "relevant": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "ranked": [
+      "National Scholarship Portal (NSP)",
+      "Nai Udaan and Nai Roshni (Minority Schemes)",
+      "Unique Disability ID (UDID)",
+      "AICTE Pragati Scholarship for Girls",
+      "Pradhan Mantri Jan Aushadhi Pariyojana"
+    ]
+  },
+  {
+    "id": "Q105",
+    "query": "Where do students register to find central and state scholarships?",
+    "type": "single",
+    "expected_scheme": "National Scholarship Portal (NSP)",
+    "relevant": [
+      "National Scholarship Portal (NSP)"
+    ],
+    "ranked": [
+      "National Scholarship Portal (NSP)",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "AICTE Pragati Scholarship for Girls",
+      "PM YASASVI Scholarship",
+      "Post Matric Scholarship for SC Students"
+    ]
+  },
+  {
+    "id": "Q106",
+    "query": "Scholarship for Scheduled Caste students after Class 10 with family income up to 2.5 lakh",
+    "type": "single",
+    "expected_scheme": "Post Matric Scholarship for SC Students",
+    "relevant": [
+      "Post Matric Scholarship for SC Students"
+    ],
+    "ranked": [
+      "Post Matric Scholarship for SC Students",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "PM YASASVI Scholarship",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)"
+    ]
+  },
+  {
+    "id": "Q107",
+    "query": "I am an SC student in college and need maintenance allowance and fee support",
+    "type": "single",
+    "expected_scheme": "Post Matric Scholarship for SC Students",
+    "relevant": [
+      "Post Matric Scholarship for SC Students"
+    ],
+    "ranked": [
+      "Post Matric Scholarship for SC Students",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "PM YASASVI Scholarship",
+      "National Scholarship Portal (NSP)",
+      "Mission Vatsalya"
+    ]
+  },
+  {
+    "id": "Q108",
+    "query": "Scholarship for Muslim, Christian, Sikh or Buddhist students with 50 percent marks",
+    "type": "single",
+    "expected_scheme": "Pre-Matric and Post-Matric Scholarship for Minorities",
+    "relevant": [
+      "Pre-Matric and Post-Matric Scholarship for Minorities"
+    ],
+    "ranked": [
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "PM YASASVI Scholarship",
+      "AICTE Pragati Scholarship for Girls",
+      "National Scholarship Portal (NSP)",
+      "Central Sector Scholarship Scheme (CSSS)"
+    ]
+  },
+  {
+    "id": "Q109",
+    "query": "Minority community student needs help with admission and tuition fees",
+    "type": "single",
+    "expected_scheme": "Pre-Matric and Post-Matric Scholarship for Minorities",
+    "relevant": [
+      "Pre-Matric and Post-Matric Scholarship for Minorities"
+    ],
+    "ranked": [
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "Post Matric Scholarship for SC Students",
+      "Nai Udaan and Nai Roshni (Minority Schemes)",
+      "AICTE Pragati Scholarship for Girls",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)"
+    ]
+  },
+  {
+    "id": "Q110",
+    "query": "Fellowship for PhD students at IITs and IISc with research grant",
+    "type": "single",
+    "expected_scheme": "Prime Minister Research Fellowship (PMRF)",
+    "relevant": [
+      "Prime Minister Research Fellowship (PMRF)"
+    ],
+    "ranked": [
+      "Prime Minister Research Fellowship (PMRF)",
+      "Post Matric Scholarship for SC Students",
+      "Kanyashree Prakalpa (West Bengal)",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "PM Internship Scheme"
+    ]
+  },
+  {
+    "id": "Q111",
+    "query": "Monthly fellowship for top science and technology researchers for five years",
+    "type": "single",
+    "expected_scheme": "Prime Minister Research Fellowship (PMRF)",
+    "relevant": [
+      "Prime Minister Research Fellowship (PMRF)"
+    ],
+    "ranked": [
+      "Prime Minister Research Fellowship (PMRF)",
+      "Indira Gandhi National Widow Pension Scheme",
+      "Indira Gandhi National Disability Pension Scheme",
+      "PM Internship Scheme",
+      "Subhadra Yojana (Odisha)"
+    ]
+  },
+  {
+    "id": "Q112",
+    "query": "Integrated programme for school education from pre-school to class 12",
+    "type": "single",
+    "expected_scheme": "Samagra Shiksha Abhiyan",
+    "relevant": [
+      "Samagra Shiksha Abhiyan"
+    ],
+    "ranked": [
+      "Samagra Shiksha Abhiyan",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "PM POSHAN (Mid Day Meal)",
+      "PM YASASVI Scholarship"
+    ]
+  },
+  {
+    "id": "Q113",
+    "query": "Government support for free books, uniforms and school infrastructure",
+    "type": "single",
+    "expected_scheme": "Samagra Shiksha Abhiyan",
+    "relevant": [
+      "Samagra Shiksha Abhiyan"
+    ],
+    "ranked": [
+      "Samagra Shiksha Abhiyan",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "PM POSHAN (Mid Day Meal)",
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)"
+    ]
+  },
+  {
+    "id": "Q114",
+    "query": "Free cooked meal for children in government schools",
+    "type": "single",
+    "expected_scheme": "PM POSHAN (Mid Day Meal)",
+    "relevant": [
+      "PM POSHAN (Mid Day Meal)"
+    ],
+    "ranked": [
+      "PM POSHAN (Mid Day Meal)",
+      "Eklavya Model Residential Schools",
+      "Kasturba Gandhi Balika Vidyalaya",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Mission Vatsalya"
+    ]
+  },
+  {
+    "id": "Q115",
+    "query": "Mid day meal scheme",
+    "type": "single",
+    "expected_scheme": "PM POSHAN (Mid Day Meal)",
+    "relevant": [
+      "PM POSHAN (Mid Day Meal)"
+    ],
+    "ranked": [
+      "PM POSHAN (Mid Day Meal)",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Ayushman Bharat PM-JAY"
+    ]
+  },
+  {
+    "id": "Q116",
+    "query": "Residential school for girls from disadvantaged groups in backward blocks",
+    "type": "single",
+    "expected_scheme": "Kasturba Gandhi Balika Vidyalaya",
+    "relevant": [
+      "Kasturba Gandhi Balika Vidyalaya"
+    ],
+    "ranked": [
+      "Kasturba Gandhi Balika Vidyalaya",
+      "Eklavya Model Residential Schools",
+      "Beti Bachao Beti Padhao",
+      "Samagra Shiksha Abhiyan",
+      "PM POSHAN (Mid Day Meal)"
+    ]
+  },
+  {
+    "id": "Q117",
+    "query": "I am a 12 year old girl from a poor SC family, any free hostel school?",
+    "type": "single",
+    "expected_scheme": "Kasturba Gandhi Balika Vidyalaya",
+    "relevant": [
+      "Kasturba Gandhi Balika Vidyalaya"
+    ],
+    "ranked": [
+      "Samagra Shiksha Abhiyan",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Post Matric Scholarship for SC Students",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension"
+    ]
+  },
+  {
+    "id": "Q118",
+    "query": "Collateral free education loan for admission to top ranked colleges",
+    "type": "single",
+    "expected_scheme": "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+    "relevant": [
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)"
+    ],
+    "ranked": [
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "PM SVANidhi",
+      "Prime Minister Research Fellowship (PMRF)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Pradhan Mantri Mudra Yojana"
+    ]
+  },
+  {
+    "id": "Q119",
+    "query": "Interest subvention on student loans for family income up to 8 lakh",
+    "type": "single",
+    "expected_scheme": "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+    "relevant": [
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)"
+    ],
+    "ranked": [
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Kisan Credit Card (KCC)",
+      "Agriculture Infrastructure Fund",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q120",
+    "query": "Campaign to improve child sex ratio and promote girls' education",
+    "type": "single",
+    "expected_scheme": "Beti Bachao Beti Padhao",
+    "relevant": [
+      "Beti Bachao Beti Padhao"
+    ],
+    "ranked": [
+      "Beti Bachao Beti Padhao",
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "Kasturba Gandhi Balika Vidyalaya",
+      "AICTE Pragati Scholarship for Girls",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)"
+    ]
+  },
+  {
+    "id": "Q121",
+    "query": "Government programme to save and educate the girl child",
+    "type": "single",
+    "expected_scheme": "Beti Bachao Beti Padhao",
+    "relevant": [
+      "Beti Bachao Beti Padhao"
+    ],
+    "ranked": [
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Beti Bachao Beti Padhao",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Sukanya Samriddhi Yojana",
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)"
+    ]
+  },
+  {
+    "id": "Q122",
+    "query": "Savings account for my 5 year old daughter with high interest and tax benefit",
+    "type": "single",
+    "expected_scheme": "Sukanya Samriddhi Yojana",
+    "relevant": [
+      "Sukanya Samriddhi Yojana"
+    ],
+    "ranked": [
+      "Public Provident Fund (PPF)",
+      "Senior Citizens Savings Scheme",
+      "Sukanya Samriddhi Yojana",
+      "Atal Pension Yojana",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ]
+  },
+  {
+    "id": "Q123",
+    "query": "Post office savings scheme for girl child's education and marriage",
+    "type": "single",
+    "expected_scheme": "Sukanya Samriddhi Yojana",
+    "relevant": [
+      "Sukanya Samriddhi Yojana"
+    ],
+    "ranked": [
+      "Sukanya Samriddhi Yojana",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Senior Citizens Savings Scheme",
+      "Atal Pension Yojana",
+      "Beti Bachao Beti Padhao"
+    ]
+  },
+  {
+    "id": "Q124",
+    "query": "Free short-term skill training with certificate for unemployed youth",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "relevant": [
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "PM Vishwakarma",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Kisan Credit Card (KCC)"
+    ]
+  },
+  {
+    "id": "Q125",
+    "query": "I dropped out of school at 16, is there free vocational training?",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "relevant": [
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Samagra Shiksha Abhiyan",
+      "PM POSHAN (Mid Day Meal)",
+      "PM Vishwakarma",
+      "e-Shram Card"
+    ]
+  },
+  {
+    "id": "Q126",
+    "query": "100 days guaranteed wage work for rural households",
+    "type": "single",
+    "expected_scheme": "Mahatma Gandhi NREGA",
+    "relevant": [
+      "Mahatma Gandhi NREGA"
+    ],
+    "ranked": [
+      "Mahatma Gandhi NREGA",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "PMAY-Gramin (PMAYG)",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "Pradhan Mantri Gram Sadak Yojana"
+    ]
+  },
+  {
+    "id": "Q127",
+    "query": "How do I get a job card for manual work in my village?",
+    "type": "single",
+    "expected_scheme": "Mahatma Gandhi NREGA",
+    "relevant": [
+      "Mahatma Gandhi NREGA"
+    ],
+    "ranked": [
+      "Mahatma Gandhi NREGA",
+      "Digital India - Common Service Centres",
+      "National Apprenticeship Promotion Scheme",
+      "Subhadra Yojana (Odisha)",
+      "One Nation One Ration Card"
+    ]
+  },
+  {
+    "id": "Q128",
+    "query": "Collateral free business loan for a small shop up to 10 lakh",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Mudra Yojana",
+    "relevant": [
+      "Pradhan Mantri Mudra Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Mudra Yojana",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "PM SVANidhi",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "PM Vishwakarma"
+    ]
+  },
+  {
+    "id": "Q129",
+    "query": "Shishu, Kishor and Tarun loan categories for micro enterprises",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Mudra Yojana",
+    "relevant": [
+      "Pradhan Mantri Mudra Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Mudra Yojana",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "PM SVANidhi",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q130",
+    "query": "Credit linked subsidy of 15 to 35 percent for starting a micro enterprise",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Employment Generation Programme (PMEGP)",
+    "relevant": [
+      "Pradhan Mantri Employment Generation Programme (PMEGP)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "PM SVANidhi",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Antyodaya Anna Yojana"
+    ]
+  },
+  {
+    "id": "Q131",
+    "query": "Subsidy to set up a small manufacturing unit through KVIC",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Employment Generation Programme (PMEGP)",
+    "relevant": [
+      "Pradhan Mantri Employment Generation Programme (PMEGP)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Sukanya Samriddhi Yojana",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "PM Kisan Maandhan Yojana",
+      "Credit Linked Subsidy Scheme (CLSS)"
+    ]
+  },
+  {
+    "id": "Q132",
+    "query": "Grant for early stage startup for proof of concept",
+    "type": "single",
+    "expected_scheme": "Startup India Seed Fund Scheme",
+    "relevant": [
+      "Startup India Seed Fund Scheme"
+    ],
+    "ranked": [
+      "Startup India Seed Fund Scheme",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Kanyashree Prakalpa (West Bengal)",
+      "Rashtriya Bal Swasthya Karyakram (RBSK)",
+      "Prime Minister Research Fellowship (PMRF)"
+    ]
+  },
+  {
+    "id": "Q133",
+    "query": "DPIIT recognised startup needs seed funding up to 20 lakh",
+    "type": "single",
+    "expected_scheme": "Startup India Seed Fund Scheme",
+    "relevant": [
+      "Startup India Seed Fund Scheme"
+    ],
+    "ranked": [
+      "Startup India Seed Fund Scheme",
+      "Pradhan Mantri Mudra Yojana",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Venture Capital Fund for Scheduled Castes",
+      "National Mission on Edible Oils"
+    ]
+  },
+  {
+    "id": "Q134",
+    "query": "Incentive for first time employee in formal sector registered with EPFO",
+    "type": "single",
+    "expected_scheme": "Employees' Provident Fund - Employment Linked Incentive",
+    "relevant": [
+      "Employees' Provident Fund - Employment Linked Incentive"
+    ],
+    "ranked": [
+      "Employees' Provident Fund - Employment Linked Incentive",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "PM Internship Scheme",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)"
+    ]
+  },
+  {
+    "id": "Q135",
+    "query": "Scheme giving employers and new workers incentive on first EPFO enrolment",
+    "type": "single",
+    "expected_scheme": "Employees' Provident Fund - Employment Linked Incentive",
+    "relevant": [
+      "Employees' Provident Fund - Employment Linked Incentive"
+    ],
+    "ranked": [
+      "Employees' Provident Fund - Employment Linked Incentive",
+      "e-Shram Card",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)"
+    ]
+  },
+  {
+    "id": "Q136",
+    "query": "Placement linked free training with boarding for rural youth",
+    "type": "single",
+    "expected_scheme": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+    "relevant": [
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)"
+    ],
+    "ranked": [
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "PM Internship Scheme",
+      "Credit Linked Subsidy Scheme (CLSS)"
+    ]
+  },
+  {
+    "id": "Q137",
+    "query": "Skilling programme for rural poor youth aged 15 to 35",
+    "type": "single",
+    "expected_scheme": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+    "relevant": [
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)"
+    ],
+    "ranked": [
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+      "Antyodaya Anna Yojana"
+    ]
+  },
+  {
+    "id": "Q138",
+    "query": "Stipend support for companies hiring apprentices",
+    "type": "single",
+    "expected_scheme": "National Apprenticeship Promotion Scheme",
+    "relevant": [
+      "National Apprenticeship Promotion Scheme"
+    ],
+    "ranked": [
+      "National Apprenticeship Promotion Scheme",
+      "PM Internship Scheme",
+      "PM Vishwakarma",
+      "PM CARES for Children",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)"
+    ]
+  },
+  {
+    "id": "Q139",
+    "query": "How do I register for apprenticeship training in India?",
+    "type": "single",
+    "expected_scheme": "National Apprenticeship Promotion Scheme",
+    "relevant": [
+      "National Apprenticeship Promotion Scheme"
+    ],
+    "ranked": [
+      "National Apprenticeship Promotion Scheme",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "PM Vishwakarma",
+      "Digital India - Common Service Centres",
+      "One Nation One Ration Card"
+    ]
+  },
+  {
+    "id": "Q140",
+    "query": "12 month internship in top companies with Rs 5000 monthly stipend",
+    "type": "single",
+    "expected_scheme": "PM Internship Scheme",
+    "relevant": [
+      "PM Internship Scheme"
+    ],
+    "ranked": [
+      "PM Internship Scheme",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Gruha Lakshmi (Karnataka)",
+      "National Apprenticeship Promotion Scheme"
+    ]
+  },
+  {
+    "id": "Q141",
+    "query": "Government internship for 21 to 24 year olds with family income below 8 lakh",
+    "type": "single",
+    "expected_scheme": "PM Internship Scheme",
+    "relevant": [
+      "PM Internship Scheme"
+    ],
+    "ranked": [
+      "PM Internship Scheme",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "AICTE Pragati Scholarship for Girls"
+    ]
+  },
+  {
+    "id": "Q142",
+    "query": "Zero balance bank account with RuPay card and accident insurance",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "relevant": [
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "PM Rahat Scheme",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)"
+    ]
+  },
+  {
+    "id": "Q143",
+    "query": "I have no bank account, how can I open one without minimum balance?",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "relevant": [
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Public Provident Fund (PPF)",
+      "Stand-Up India Scheme",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)"
+    ]
+  },
+  {
+    "id": "Q144",
+    "query": "Life insurance of Rs 2 lakh for Rs 436 a year",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "relevant": [
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Ayushman Bharat PM-JAY",
+      "e-Shram Card",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+    ]
+  },
+  {
+    "id": "Q145",
+    "query": "Cheap term life cover for people aged 18 to 50 with a bank account",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "relevant": [
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Public Provident Fund (PPF)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)"
+    ]
+  },
+  {
+    "id": "Q146",
+    "query": "Accident insurance of Rs 2 lakh for premium of Rs 20 per year",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Suraksha Bima Yojana",
+    "relevant": [
+      "Pradhan Mantri Suraksha Bima Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "PM Rahat Scheme",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+    ]
+  },
+  {
+    "id": "Q147",
+    "query": "Very low cost accidental death and disability cover",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Suraksha Bima Yojana",
+    "relevant": [
+      "Pradhan Mantri Suraksha Bima Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "e-Shram Card",
+      "Kisan Credit Card (KCC)",
+      "Unique Disability ID (UDID)"
+    ]
+  },
+  {
+    "id": "Q148",
+    "query": "Rs 3000 monthly pension for rickshaw pullers and domestic workers",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Shram Yogi Maandhan",
+    "relevant": [
+      "Pradhan Mantri Shram Yogi Maandhan"
+    ],
+    "ranked": [
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "Atal Pension Yojana",
+      "PM Kisan Maandhan Yojana",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Indira Gandhi National Widow Pension Scheme"
+    ]
+  },
+  {
+    "id": "Q149",
+    "query": "Pension for unorganised workers earning up to 15000 a month",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Shram Yogi Maandhan",
+    "relevant": [
+      "Pradhan Mantri Shram Yogi Maandhan"
+    ],
+    "ranked": [
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "e-Shram Card",
+      "Atal Pension Yojana",
+      "Indira Gandhi National Widow Pension Scheme",
+      "Indira Gandhi National Disability Pension Scheme"
+    ]
+  },
+  {
+    "id": "Q150",
+    "query": "Monthly pension for BPL senior citizens above 60",
+    "type": "single",
+    "expected_scheme": "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+    "relevant": [
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension"
+    ],
+    "ranked": [
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "National Programme for Health Care of Elderly",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "Indira Gandhi National Widow Pension Scheme"
+    ]
+  },
+  {
+    "id": "Q151",
+    "query": "My grandfather is 68 and below the poverty line, is there an old age pension?",
+    "type": "single",
+    "expected_scheme": "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+    "relevant": [
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension"
+    ],
+    "ranked": [
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Indira Gandhi National Widow Pension Scheme",
+      "Indira Gandhi National Disability Pension Scheme",
+      "Rashtriya Arogya Nidhi",
+      "PM Ujjwala Yojana"
+    ]
+  },
+  {
+    "id": "Q152",
+    "query": "Monthly pension for a widow from a BPL family",
+    "type": "single",
+    "expected_scheme": "Indira Gandhi National Widow Pension Scheme",
+    "relevant": [
+      "Indira Gandhi National Widow Pension Scheme"
+    ],
+    "ranked": [
+      "Indira Gandhi National Widow Pension Scheme",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Atal Pension Yojana",
+      "Indira Gandhi National Disability Pension Scheme",
+      "PM Kisan Maandhan Yojana"
+    ]
+  },
+  {
+    "id": "Q153",
+    "query": "I am a 45 year old widow with no income, any central pension?",
+    "type": "single",
+    "expected_scheme": "Indira Gandhi National Widow Pension Scheme",
+    "relevant": [
+      "Indira Gandhi National Widow Pension Scheme"
+    ],
+    "ranked": [
+      "Indira Gandhi National Widow Pension Scheme",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "Indira Gandhi National Disability Pension Scheme",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)"
+    ]
+  },
+  {
+    "id": "Q154",
+    "query": "Pension for persons with 80 percent or more disability from poor households",
+    "type": "single",
+    "expected_scheme": "Indira Gandhi National Disability Pension Scheme",
+    "relevant": [
+      "Indira Gandhi National Disability Pension Scheme"
+    ],
+    "ranked": [
+      "Indira Gandhi National Disability Pension Scheme",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "Unique Disability ID (UDID)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q155",
+    "query": "Monthly pension for severely disabled BPL adults",
+    "type": "single",
+    "expected_scheme": "Indira Gandhi National Disability Pension Scheme",
+    "relevant": [
+      "Indira Gandhi National Disability Pension Scheme"
+    ],
+    "ranked": [
+      "Indira Gandhi National Widow Pension Scheme",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Atal Pension Yojana",
+      "Indira Gandhi National Disability Pension Scheme",
+      "PM Kisan Maandhan Yojana"
+    ]
+  },
+  {
+    "id": "Q156",
+    "query": "National registration for unorganised workers with Rs 2 lakh accident insurance",
+    "type": "single",
+    "expected_scheme": "e-Shram Card",
+    "relevant": [
+      "e-Shram Card"
+    ],
+    "ranked": [
+      "e-Shram Card",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "PM Rahat Scheme",
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)"
+    ]
+  },
+  {
+    "id": "Q157",
+    "query": "Register as a gig or construction worker to get an e-Shram card",
+    "type": "single",
+    "expected_scheme": "e-Shram Card",
+    "relevant": [
+      "e-Shram Card"
+    ],
+    "ranked": [
+      "e-Shram Card",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "One Nation One Ration Card",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "PMAY-Gramin (PMAYG)"
+    ]
+  },
+  {
+    "id": "Q158",
+    "query": "Post office deposit scheme for retirees with quarterly interest",
+    "type": "single",
+    "expected_scheme": "Senior Citizens Savings Scheme",
+    "relevant": [
+      "Senior Citizens Savings Scheme"
+    ],
+    "ranked": [
+      "Senior Citizens Savings Scheme",
+      "Agriculture Infrastructure Fund",
+      "Sukanya Samriddhi Yojana",
+      "Atal Pension Yojana",
+      "Post Matric Scholarship for SC Students"
+    ]
+  },
+  {
+    "id": "Q159",
+    "query": "Safe savings scheme for people above 60 with tax benefit under 80C",
+    "type": "single",
+    "expected_scheme": "Senior Citizens Savings Scheme",
+    "relevant": [
+      "Senior Citizens Savings Scheme"
+    ],
+    "ranked": [
+      "Senior Citizens Savings Scheme",
+      "Sukanya Samriddhi Yojana",
+      "Public Provident Fund (PPF)",
+      "Atal Pension Yojana",
+      "Ayushman Bharat PM-JAY"
+    ]
+  },
+  {
+    "id": "Q160",
+    "query": "15 year tax free savings account at the post office",
+    "type": "single",
+    "expected_scheme": "Public Provident Fund (PPF)",
+    "relevant": [
+      "Public Provident Fund (PPF)"
+    ],
+    "ranked": [
+      "Public Provident Fund (PPF)",
+      "Senior Citizens Savings Scheme",
+      "Atal Pension Yojana",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "PM YASASVI Scholarship"
+    ]
+  },
+  {
+    "id": "Q161",
+    "query": "Long term tax saving small savings scheme",
+    "type": "single",
+    "expected_scheme": "Public Provident Fund (PPF)",
+    "relevant": [
+      "Public Provident Fund (PPF)"
+    ],
+    "ranked": [
+      "Public Provident Fund (PPF)",
+      "Sukanya Samriddhi Yojana",
+      "Senior Citizens Savings Scheme",
+      "PM Kisan Maandhan Yojana",
+      "Pradhan Mantri Mudra Yojana"
+    ]
+  },
+  {
+    "id": "Q162",
+    "query": "Voluntary retirement pension account with annuity and tax benefit",
+    "type": "single",
+    "expected_scheme": "National Pension System (NPS)",
+    "relevant": [
+      "National Pension System (NPS)"
+    ],
+    "ranked": [
+      "National Pension System (NPS)",
+      "Atal Pension Yojana",
+      "Public Provident Fund (PPF)",
+      "PM Kisan Maandhan Yojana",
+      "Senior Citizens Savings Scheme"
+    ]
+  },
+  {
+    "id": "Q163",
+    "query": "How do I open an NPS account online?",
+    "type": "single",
+    "expected_scheme": "National Pension System (NPS)",
+    "relevant": [
+      "National Pension System (NPS)"
+    ],
+    "ranked": [
+      "e-NAM (National Agriculture Market)",
+      "Pradhan Mantri Jan Aushadhi Pariyojana",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "National Pension System (NPS)",
+      "Public Provident Fund (PPF)"
+    ]
+  },
+  {
+    "id": "Q164",
+    "query": "Free foodgrains of 5 kg per person every month for ration card holders",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+    "relevant": [
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act"
+    ],
+    "ranked": [
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Gruha Lakshmi (Karnataka)",
+      "One Nation One Ration Card",
+      "Antyodaya Anna Yojana"
+    ]
+  },
+  {
+    "id": "Q165",
+    "query": "Subsidised wheat and rice for priority households under food security law",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+    "relevant": [
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act"
+    ],
+    "ranked": [
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Antyodaya Anna Yojana",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Mission Vatsalya",
+      "UJALA LED Scheme"
+    ]
+  },
+  {
+    "id": "Q166",
+    "query": "35 kg grain per month for the poorest of the poor households",
+    "type": "single",
+    "expected_scheme": "Antyodaya Anna Yojana",
+    "relevant": [
+      "Antyodaya Anna Yojana"
+    ],
+    "ranked": [
+      "Antyodaya Anna Yojana",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Gruha Jyothi (Karnataka)",
+      "Gruha Lakshmi (Karnataka)"
+    ]
+  },
+  {
+    "id": "Q167",
+    "query": "Highest priority ration card category for extremely poor families",
+    "type": "single",
+    "expected_scheme": "Antyodaya Anna Yojana",
+    "relevant": [
+      "Antyodaya Anna Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "One Nation One Ration Card",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Antyodaya Anna Yojana",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)"
+    ]
+  },
+  {
+    "id": "Q168",
+    "query": "I am a migrant worker, can I collect ration in another state?",
+    "type": "single",
+    "expected_scheme": "One Nation One Ration Card",
+    "relevant": [
+      "One Nation One Ration Card"
+    ],
+    "ranked": [
+      "One Nation One Ration Card",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Pradhan Mantri Shram Yogi Maandhan",
+      "Gruha Lakshmi (Karnataka)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+    ]
+  },
+  {
+    "id": "Q169",
+    "query": "Ration card portability across states",
+    "type": "single",
+    "expected_scheme": "One Nation One Ration Card",
+    "relevant": [
+      "One Nation One Ration Card"
+    ],
+    "ranked": [
+      "One Nation One Ration Card",
+      "Gruha Lakshmi (Karnataka)",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Unique Disability ID (UDID)"
+    ]
+  },
+  {
+    "id": "Q170",
+    "query": "Roads to connect unconnected villages",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Gram Sadak Yojana",
+    "relevant": [
+      "Pradhan Mantri Gram Sadak Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Gram Sadak Yojana",
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+      "PM Rahat Scheme",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0"
+    ]
+  },
+  {
+    "id": "Q171",
+    "query": "Our habitation has no all weather road, which scheme builds it?",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Gram Sadak Yojana",
+    "relevant": [
+      "Pradhan Mantri Gram Sadak Yojana"
+    ],
+    "ranked": [
+      "Pradhan Mantri Gram Sadak Yojana",
+      "PM Rahat Scheme",
+      "Pradhan Mantri Jan Aushadhi Pariyojana",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "UJALA LED Scheme"
+    ]
+  },
+  {
+    "id": "Q172",
+    "query": "Self help group loans and training for rural women",
+    "type": "single",
+    "expected_scheme": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+    "relevant": [
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)"
+    ],
+    "ranked": [
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+    ]
+  },
+  {
+    "id": "Q173",
+    "query": "Rural livelihoods mission to help women earn above one lakh a year",
+    "type": "single",
+    "expected_scheme": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+    "relevant": [
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)"
+    ],
+    "ranked": [
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "Mission Shakti",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Jal Jeevan Mission",
+      "Mahatma Gandhi NREGA"
+    ]
+  },
+  {
+    "id": "Q174",
+    "query": "One stop centre and helpline for women in distress",
+    "type": "single",
+    "expected_scheme": "Mission Shakti",
+    "relevant": [
+      "Mission Shakti"
+    ],
+    "ranked": [
+      "Mission Shakti",
+      "Swadhar Greh",
+      "Indira Gandhi National Widow Pension Scheme",
+      "One Nation One Ration Card",
+      "PM-KUSUM"
+    ]
+  },
+  {
+    "id": "Q175",
+    "query": "Government umbrella programme for women's safety and empowerment",
+    "type": "single",
+    "expected_scheme": "Mission Shakti",
+    "relevant": [
+      "Mission Shakti"
+    ],
+    "ranked": [
+      "Mission Shakti",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "Mission Vatsalya",
+      "National Programme for Health Care of Elderly",
+      "Samagra Shiksha Abhiyan"
+    ]
+  },
+  {
+    "id": "Q176",
+    "query": "Anganwadi nutrition support for children under 6 and pregnant women",
+    "type": "single",
+    "expected_scheme": "Integrated Child Development Services (Poshan 2.0)",
+    "relevant": [
+      "Integrated Child Development Services (Poshan 2.0)"
+    ],
+    "ranked": [
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "Janani Suraksha Yojana (JSY)"
+    ]
+  },
+  {
+    "id": "Q177",
+    "query": "Supplementary nutrition and pre-school education at the village centre",
+    "type": "single",
+    "expected_scheme": "Integrated Child Development Services (Poshan 2.0)",
+    "relevant": [
+      "Integrated Child Development Services (Poshan 2.0)"
+    ],
+    "ranked": [
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Samagra Shiksha Abhiyan",
+      "PM POSHAN (Mid Day Meal)",
+      "Digital India - Common Service Centres",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)"
+    ]
+  },
+  {
+    "id": "Q178",
+    "query": "Support for children who lost both parents to COVID-19",
+    "type": "single",
+    "expected_scheme": "PM CARES for Children",
+    "relevant": [
+      "PM CARES for Children"
+    ],
+    "ranked": [
+      "PM CARES for Children",
+      "Mission Vatsalya",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Kanyashree Prakalpa (West Bengal)"
+    ]
+  },
+  {
+    "id": "Q179",
+    "query": "Scholarship and corpus at 18 for COVID orphans",
+    "type": "single",
+    "expected_scheme": "PM CARES for Children",
+    "relevant": [
+      "PM CARES for Children"
+    ],
+    "ranked": [
+      "PM CARES for Children",
+      "Mission Vatsalya",
+      "National Pension System (NPS)",
+      "National Scholarship Portal (NSP)",
+      "Central Sector Scholarship Scheme (CSSS)"
+    ]
+  },
+  {
+    "id": "Q180",
+    "query": "Shelter and counselling for destitute or abandoned women",
+    "type": "single",
+    "expected_scheme": "Swadhar Greh",
+    "relevant": [
+      "Swadhar Greh"
+    ],
+    "ranked": [
+      "Swadhar Greh",
+      "Mission Shakti",
+      "Mahalakshmi Scheme (Telangana)",
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Mission Indradhanush (Universal Immunisation)"
+    ]
+  },
+  {
+    "id": "Q181",
+    "query": "Where can a woman in distress get food, shelter and legal aid?",
+    "type": "single",
+    "expected_scheme": "Swadhar Greh",
+    "relevant": [
+      "Swadhar Greh"
+    ],
+    "ranked": [
+      "Swadhar Greh",
+      "Mission Shakti",
+      "Antyodaya Anna Yojana",
+      "Post Matric Scholarship for SC Students",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act"
+    ]
+  },
+  {
+    "id": "Q182",
+    "query": "How do I get a single national ID card for my disability?",
+    "type": "single",
+    "expected_scheme": "Unique Disability ID (UDID)",
+    "relevant": [
+      "Unique Disability ID (UDID)"
+    ],
+    "ranked": [
+      "Unique Disability ID (UDID)",
+      "Indira Gandhi National Disability Pension Scheme",
+      "National Scholarship Portal (NSP)",
+      "e-Shram Card",
+      "Assistance to Disabled Persons Scheme (ADIP)"
+    ]
+  },
+  {
+    "id": "Q183",
+    "query": "UDID card application for persons with disabilities",
+    "type": "single",
+    "expected_scheme": "Unique Disability ID (UDID)",
+    "relevant": [
+      "Unique Disability ID (UDID)"
+    ],
+    "ranked": [
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "Unique Disability ID (UDID)",
+      "Indira Gandhi National Disability Pension Scheme",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "One Nation One Ration Card"
+    ]
+  },
+  {
+    "id": "Q184",
+    "query": "Development of villages with majority Scheduled Caste population",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+    "relevant": [
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+      "Post Matric Scholarship for SC Students",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Venture Capital Fund for Scheduled Castes"
+    ]
+  },
+  {
+    "id": "Q185",
+    "query": "Skilling and income generation grants for SC communities",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+    "relevant": [
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Venture Capital Fund for Scheduled Castes",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Startup India Seed Fund Scheme"
+    ]
+  },
+  {
+    "id": "Q186",
+    "query": "Venture funding for SC entrepreneurs starting a business",
+    "type": "single",
+    "expected_scheme": "Venture Capital Fund for Scheduled Castes",
+    "relevant": [
+      "Venture Capital Fund for Scheduled Castes"
+    ],
+    "ranked": [
+      "Venture Capital Fund for Scheduled Castes",
+      "Stand-Up India Scheme",
+      "Pradhan Mantri Mudra Yojana",
+      "PM SVANidhi",
+      "Post Matric Scholarship for SC Students"
+    ]
+  },
+  {
+    "id": "Q187",
+    "query": "Concessional finance for Scheduled Caste startups through IFCI",
+    "type": "single",
+    "expected_scheme": "Venture Capital Fund for Scheduled Castes",
+    "relevant": [
+      "Venture Capital Fund for Scheduled Castes"
+    ],
+    "ranked": [
+      "Venture Capital Fund for Scheduled Castes",
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Post Matric Scholarship for SC Students",
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana"
+    ]
+  },
+  {
+    "id": "Q188",
+    "query": "Free residential school for tribal children from class 6 to 12",
+    "type": "single",
+    "expected_scheme": "Eklavya Model Residential Schools",
+    "relevant": [
+      "Eklavya Model Residential Schools"
+    ],
+    "ranked": [
+      "Eklavya Model Residential Schools",
+      "Samagra Shiksha Abhiyan",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "PM POSHAN (Mid Day Meal)",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)"
+    ]
+  },
+  {
+    "id": "Q189",
+    "query": "My child belongs to a Scheduled Tribe and needs a good boarding school",
+    "type": "single",
+    "expected_scheme": "Eklavya Model Residential Schools",
+    "relevant": [
+      "Eklavya Model Residential Schools"
+    ],
+    "ranked": [
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "Eklavya Model Residential Schools",
+      "Pradhan Mantri Janjatiya Vikas Mission",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Samagra Shiksha Abhiyan"
+    ]
+  },
+  {
+    "id": "Q190",
+    "query": "Support for tribal forest produce value chains and enterprises",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Janjatiya Vikas Mission",
+    "relevant": [
+      "Pradhan Mantri Janjatiya Vikas Mission"
+    ],
+    "ranked": [
+      "Pradhan Mantri Janjatiya Vikas Mission",
+      "Eklavya Model Residential Schools",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Stand-Up India Scheme"
+    ]
+  },
+  {
+    "id": "Q191",
+    "query": "Livelihood mission for tribal communities through TRIFED",
+    "type": "single",
+    "expected_scheme": "Pradhan Mantri Janjatiya Vikas Mission",
+    "relevant": [
+      "Pradhan Mantri Janjatiya Vikas Mission"
+    ],
+    "ranked": [
+      "Pradhan Mantri Janjatiya Vikas Mission",
+      "KALIA Scheme (Odisha)",
+      "Eklavya Model Residential Schools",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana"
+    ]
+  },
+  {
+    "id": "Q192",
+    "query": "Support for minority students preparing for civil services prelims",
+    "type": "single",
+    "expected_scheme": "Nai Udaan and Nai Roshni (Minority Schemes)",
+    "relevant": [
+      "Nai Udaan and Nai Roshni (Minority Schemes)"
+    ],
+    "ranked": [
+      "Nai Udaan and Nai Roshni (Minority Schemes)",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "Rashtriya Gokul Mission",
+      "Digital India - Common Service Centres",
+      "Integrated Child Development Services (Poshan 2.0)"
+    ]
+  },
+  {
+    "id": "Q193",
+    "query": "Leadership training and assistance for minority women",
+    "type": "single",
+    "expected_scheme": "Nai Udaan and Nai Roshni (Minority Schemes)",
+    "relevant": [
+      "Nai Udaan and Nai Roshni (Minority Schemes)"
+    ],
+    "ranked": [
+      "Nai Udaan and Nai Roshni (Minority Schemes)",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)"
+    ]
+  },
+  {
+    "id": "Q194",
+    "query": "Subsidy on solar water pump for farmers",
+    "type": "single",
+    "expected_scheme": "PM-KUSUM",
+    "relevant": [
+      "PM-KUSUM"
+    ],
+    "ranked": [
+      "PM-KUSUM",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Jal Jeevan Mission",
+      "Credit Linked Subsidy Scheme (CLSS)"
+    ]
+  },
+  {
+    "id": "Q195",
+    "query": "Farmers can earn by selling solar power from their land",
+    "type": "single",
+    "expected_scheme": "PM-KUSUM",
+    "relevant": [
+      "PM-KUSUM"
+    ],
+    "ranked": [
+      "PM-KUSUM",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "PM Kisan Maandhan Yojana",
+      "Assistance to Disabled Persons Scheme (ADIP)"
+    ]
+  },
+  {
+    "id": "Q196",
+    "query": "Free electricity connection for poor household without power",
+    "type": "single",
+    "expected_scheme": "Saubhagya (Universal Household Electrification)",
+    "relevant": [
+      "Saubhagya (Universal Household Electrification)"
+    ],
+    "ranked": [
+      "Jal Jeevan Mission",
+      "Saubhagya (Universal Household Electrification)",
+      "PM Ujjwala Yojana",
+      "PMAY-Gramin (PMAYG)",
+      "Gruha Jyothi (Karnataka)"
+    ]
+  },
+  {
+    "id": "Q197",
+    "query": "Universal household electrification scheme",
+    "type": "single",
+    "expected_scheme": "Saubhagya (Universal Household Electrification)",
+    "relevant": [
+      "Saubhagya (Universal Household Electrification)"
+    ],
+    "ranked": [
+      "Saubhagya (Universal Household Electrification)",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Jal Jeevan Mission",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "Antyodaya Anna Yojana"
+    ]
+  },
+  {
+    "id": "Q198",
+    "query": "Cheap LED bulbs from the government",
+    "type": "single",
+    "expected_scheme": "UJALA LED Scheme",
+    "relevant": [
+      "UJALA LED Scheme"
+    ],
+    "ranked": [
+      "UJALA LED Scheme",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Ayushman Bharat PM-JAY",
+      "PM Surya Ghar Muft Bijli Yojana"
+    ]
+  },
+  {
+    "id": "Q199",
+    "query": "Affordable energy efficient bulbs scheme for households",
+    "type": "single",
+    "expected_scheme": "UJALA LED Scheme",
+    "relevant": [
+      "UJALA LED Scheme"
+    ],
+    "ranked": [
+      "UJALA LED Scheme",
+      "Pradhan Mantri Jan Aushadhi Pariyojana",
+      "Saubhagya (Universal Household Electrification)",
+      "PM SVANidhi",
+      "Mahatma Gandhi NREGA"
+    ]
+  },
+  {
+    "id": "Q200",
+    "query": "Rs 12,000 incentive to build a toilet at home in a village",
+    "type": "single",
+    "expected_scheme": "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+    "relevant": [
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)"
+    ],
+    "ranked": [
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "PM Internship Scheme",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0"
+    ]
+  },
+  {
+    "id": "Q201",
+    "query": "Subsidy for constructing household latrine in rural areas",
+    "type": "single",
+    "expected_scheme": "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+    "relevant": [
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)"
+    ],
+    "ranked": [
+      "Jal Jeevan Mission",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Mahatma Gandhi NREGA",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "PMAY-Gramin (PMAYG)"
+    ]
+  },
+  {
+    "id": "Q202",
+    "query": "Tap water connection to every rural household",
+    "type": "single",
+    "expected_scheme": "Jal Jeevan Mission",
+    "relevant": [
+      "Jal Jeevan Mission"
+    ],
+    "ranked": [
+      "Jal Jeevan Mission",
+      "PMAY-Gramin (PMAYG)",
+      "PM Ujjwala Yojana",
+      "Mahatma Gandhi NREGA",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)"
+    ]
+  },
+  {
+    "id": "Q203",
+    "query": "Our village has no piped water, which mission provides it?",
+    "type": "single",
+    "expected_scheme": "Jal Jeevan Mission",
+    "relevant": [
+      "Jal Jeevan Mission"
+    ],
+    "ranked": [
+      "Jal Jeevan Mission",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "Digital India - Common Service Centres",
+      "National Programme for Health Care of Elderly",
+      "Pradhan Mantri Jan Aushadhi Pariyojana"
+    ]
+  },
+  {
+    "id": "Q204",
+    "query": "How can I become a village level entrepreneur and run a digital service centre?",
+    "type": "single",
+    "expected_scheme": "Digital India - Common Service Centres",
+    "relevant": [
+      "Digital India - Common Service Centres"
+    ],
+    "ranked": [
+      "Digital India - Common Service Centres",
+      "Rashtriya Gokul Mission",
+      "Venture Capital Fund for Scheduled Castes",
+      "Indira Gandhi National Widow Pension Scheme",
+      "PM-KUSUM"
+    ]
+  },
+  {
+    "id": "Q205",
+    "query": "Centres providing government e-services and banking in villages",
+    "type": "single",
+    "expected_scheme": "Digital India - Common Service Centres",
+    "relevant": [
+      "Digital India - Common Service Centres"
+    ],
+    "ranked": [
+      "Digital India - Common Service Centres",
+      "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Mission Shakti",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)"
+    ]
+  },
+  {
+    "id": "Q206",
+    "query": "Maharashtra monthly Rs 1500 scheme for women aged 21 to 65",
+    "type": "single",
+    "expected_scheme": "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+    "relevant": [
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)"
+    ],
+    "ranked": [
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Subhadra Yojana (Odisha)",
+      "PM Internship Scheme"
+    ]
+  },
+  {
+    "id": "Q207",
+    "query": "I live in Maharashtra and my family income is below 2.5 lakh, can I get monthly money as a woman?",
+    "type": "single",
+    "expected_scheme": "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+    "relevant": [
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)"
+    ],
+    "ranked": [
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "PM Internship Scheme",
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)"
+    ]
+  },
+  {
+    "id": "Q208",
+    "query": "Free bus travel for women in Telangana state buses",
+    "type": "single",
+    "expected_scheme": "Mahalakshmi Scheme (Telangana)",
+    "relevant": [
+      "Mahalakshmi Scheme (Telangana)"
+    ],
+    "ranked": [
+      "Mahalakshmi Scheme (Telangana)",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Rythu Bharosa (Telangana)",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)"
+    ]
+  },
+  {
+    "id": "Q209",
+    "query": "Telangana guarantee scheme for women",
+    "type": "single",
+    "expected_scheme": "Mahalakshmi Scheme (Telangana)",
+    "relevant": [
+      "Mahalakshmi Scheme (Telangana)"
+    ],
+    "ranked": [
+      "Mahalakshmi Scheme (Telangana)",
+      "Rythu Bharosa (Telangana)",
+      "Agriculture Infrastructure Fund",
+      "Mission Shakti",
+      "Swadhar Greh"
+    ]
+  },
+  {
+    "id": "Q210",
+    "query": "Per acre investment support for Telangana pattadar farmers each season",
+    "type": "single",
+    "expected_scheme": "Rythu Bharosa (Telangana)",
+    "relevant": [
+      "Rythu Bharosa (Telangana)"
+    ],
+    "ranked": [
+      "Rythu Bharosa (Telangana)",
+      "Mahalakshmi Scheme (Telangana)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "KALIA Scheme (Odisha)"
+    ]
+  },
+  {
+    "id": "Q211",
+    "query": "Telangana farmer financial assistance per acre",
+    "type": "single",
+    "expected_scheme": "Rythu Bharosa (Telangana)",
+    "relevant": [
+      "Rythu Bharosa (Telangana)"
+    ],
+    "ranked": [
+      "Rythu Bharosa (Telangana)",
+      "KALIA Scheme (Odisha)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Mahalakshmi Scheme (Telangana)",
+      "Ladli Behna Yojana (Madhya Pradesh)"
+    ]
+  },
+  {
+    "id": "Q212",
+    "query": "Odisha scheme for farmers' livelihood and cultivation support",
+    "type": "single",
+    "expected_scheme": "KALIA Scheme (Odisha)",
+    "relevant": [
+      "KALIA Scheme (Odisha)"
+    ],
+    "ranked": [
+      "KALIA Scheme (Odisha)",
+      "Subhadra Yojana (Odisha)",
+      "Pradhan Mantri Janjatiya Vikas Mission",
+      "Kisan Credit Card (KCC)",
+      "Rythu Bharosa (Telangana)"
+    ]
+  },
+  {
+    "id": "Q213",
+    "query": "Financial assistance to small and landless farmers in Odisha",
+    "type": "single",
+    "expected_scheme": "KALIA Scheme (Odisha)",
+    "relevant": [
+      "KALIA Scheme (Odisha)"
+    ],
+    "ranked": [
+      "KALIA Scheme (Odisha)",
+      "Subhadra Yojana (Odisha)",
+      "PM Kisan Maandhan Yojana",
+      "Rythu Bharosa (Telangana)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ]
+  },
+  {
+    "id": "Q214",
+    "query": "Odisha scheme giving Rs 50,000 to women over five years",
+    "type": "single",
+    "expected_scheme": "Subhadra Yojana (Odisha)",
+    "relevant": [
+      "Subhadra Yojana (Odisha)"
+    ],
+    "ranked": [
+      "Subhadra Yojana (Odisha)",
+      "KALIA Scheme (Odisha)",
+      "National Means-cum-Merit Scholarship (NMMS)",
+      "Central Sector Scholarship Scheme (CSSS)",
+      "Pradhan Mantri Mudra Yojana"
+    ]
+  },
+  {
+    "id": "Q215",
+    "query": "Cash assistance for women aged 21 to 60 in Odisha",
+    "type": "single",
+    "expected_scheme": "Subhadra Yojana (Odisha)",
+    "relevant": [
+      "Subhadra Yojana (Odisha)"
+    ],
+    "ranked": [
+      "Subhadra Yojana (Odisha)",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "KALIA Scheme (Odisha)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+    ]
+  },
+  {
+    "id": "Q216",
+    "query": "West Bengal monthly basic income for women heads of households",
+    "type": "single",
+    "expected_scheme": "Lakshmir Bhandar (West Bengal)",
+    "relevant": [
+      "Lakshmir Bhandar (West Bengal)"
+    ],
+    "ranked": [
+      "Lakshmir Bhandar (West Bengal)",
+      "Kanyashree Prakalpa (West Bengal)",
+      "Gruha Lakshmi (Karnataka)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "PMAY-Gramin (PMAYG)"
+    ]
+  },
+  {
+    "id": "Q217",
+    "query": "Monthly money for women in Bengal with Swasthya Sathi card",
+    "type": "single",
+    "expected_scheme": "Lakshmir Bhandar (West Bengal)",
+    "relevant": [
+      "Lakshmir Bhandar (West Bengal)"
+    ],
+    "ranked": [
+      "Lakshmir Bhandar (West Bengal)",
+      "Gruha Lakshmi (Karnataka)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Kanyashree Prakalpa (West Bengal)",
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)"
+    ]
+  },
+  {
+    "id": "Q218",
+    "query": "West Bengal scholarship for unmarried girls aged 13 to 19 in school",
+    "type": "single",
+    "expected_scheme": "Kanyashree Prakalpa (West Bengal)",
+    "relevant": [
+      "Kanyashree Prakalpa (West Bengal)"
+    ],
+    "ranked": [
+      "Kanyashree Prakalpa (West Bengal)",
+      "Lakshmir Bhandar (West Bengal)",
+      "National Scholarship Portal (NSP)",
+      "AICTE Pragati Scholarship for Girls",
+      "PM CARES for Children"
+    ]
+  },
+  {
+    "id": "Q219",
+    "query": "Bengal conditional cash transfer to keep girls in education",
+    "type": "single",
+    "expected_scheme": "Kanyashree Prakalpa (West Bengal)",
+    "relevant": [
+      "Kanyashree Prakalpa (West Bengal)"
+    ],
+    "ranked": [
+      "Kanyashree Prakalpa (West Bengal)",
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "Lakshmir Bhandar (West Bengal)",
+      "Kasturba Gandhi Balika Vidyalaya",
+      "Beti Bachao Beti Padhao"
+    ]
+  },
+  {
+    "id": "Q220",
+    "query": "Karnataka Rs 2000 per month for women heads of household",
+    "type": "single",
+    "expected_scheme": "Gruha Lakshmi (Karnataka)",
+    "relevant": [
+      "Gruha Lakshmi (Karnataka)"
+    ],
+    "ranked": [
+      "Gruha Lakshmi (Karnataka)",
+      "Gruha Jyothi (Karnataka)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Antyodaya Anna Yojana",
+      "PM Ujjwala Yojana"
+    ]
+  },
+  {
+    "id": "Q221",
+    "query": "Monthly assistance for woman head of family in Karnataka",
+    "type": "single",
+    "expected_scheme": "Gruha Lakshmi (Karnataka)",
+    "relevant": [
+      "Gruha Lakshmi (Karnataka)"
+    ],
+    "ranked": [
+      "Gruha Lakshmi (Karnataka)",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)"
+    ]
+  },
+  {
+    "id": "Q222",
+    "query": "Karnataka free electricity up to 200 units",
+    "type": "single",
+    "expected_scheme": "Gruha Jyothi (Karnataka)",
+    "relevant": [
+      "Gruha Jyothi (Karnataka)"
+    ],
+    "ranked": [
+      "Gruha Jyothi (Karnataka)",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "Saubhagya (Universal Household Electrification)",
+      "Gruha Lakshmi (Karnataka)",
+      "PM Kisan Maandhan Yojana"
+    ]
+  },
+  {
+    "id": "Q223",
+    "query": "Free power for households in Karnataka",
+    "type": "single",
+    "expected_scheme": "Gruha Jyothi (Karnataka)",
+    "relevant": [
+      "Gruha Jyothi (Karnataka)"
+    ],
+    "ranked": [
+      "Gruha Jyothi (Karnataka)",
+      "Gruha Lakshmi (Karnataka)",
+      "Saubhagya (Universal Household Electrification)",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "PM-KUSUM"
+    ]
+  },
+  {
+    "id": "Q224",
+    "query": "Madhya Pradesh monthly financial help for married women aged 21 to 60",
+    "type": "single",
+    "expected_scheme": "Ladli Behna Yojana (Madhya Pradesh)",
+    "relevant": [
+      "Ladli Behna Yojana (Madhya Pradesh)"
+    ],
+    "ranked": [
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Subhadra Yojana (Odisha)",
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)"
+    ]
+  },
+  {
+    "id": "Q225",
+    "query": "MP scheme for women with family income below 2.5 lakh",
+    "type": "single",
+    "expected_scheme": "Ladli Behna Yojana (Madhya Pradesh)",
+    "relevant": [
+      "Ladli Behna Yojana (Madhya Pradesh)"
+    ],
+    "ranked": [
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "AICTE Pragati Scholarship for Girls"
+    ]
+  },
+  {
+    "id": "Q226",
+    "query": "Uttar Pradesh scheme giving staged cash benefits to girl child from birth to graduation",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+    "relevant": [
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)"
+    ],
+    "ranked": [
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "Sukanya Samriddhi Yojana"
+    ]
+  },
+  {
+    "id": "Q227",
+    "query": "UP financial support for daughters up to two children",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+    "relevant": [
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)"
+    ],
+    "ranked": [
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "Mission Vatsalya",
+      "PM CARES for Children",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)"
+    ]
+  },
+  {
+    "id": "Q228",
+    "query": "Andhra Pradesh cash for mothers sending children to school",
+    "type": "single",
+    "expected_scheme": "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+    "relevant": [
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)"
+    ],
+    "ranked": [
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "PM POSHAN (Mid Day Meal)",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)"
+    ]
+  },
+  {
+    "id": "Q229",
+    "query": "AP annual assistance to mothers with school going kids and attendance condition",
+    "type": "single",
+    "expected_scheme": "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+    "relevant": [
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)"
+    ],
+    "ranked": [
+      "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Samagra Shiksha Abhiyan",
+      "PM POSHAN (Mid Day Meal)",
+      "National Means-cum-Merit Scholarship (NMMS)"
+    ]
+  },
+  {
+    "id": "Q230",
+    "query": "Bihar incentive scheme for girls from birth to graduation",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+    "relevant": [
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)"
+    ],
+    "ranked": [
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Employees' Provident Fund - Employment Linked Incentive",
+      "Kasturba Gandhi Balika Vidyalaya",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)"
+    ]
+  },
+  {
+    "id": "Q231",
+    "query": "Cash incentives for girl students in Bihar",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+    "relevant": [
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)"
+    ],
+    "ranked": [
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Kanyashree Prakalpa (West Bengal)",
+      "AICTE Pragati Scholarship for Girls",
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)"
+    ]
+  },
+  {
+    "id": "Q232",
+    "query": "Rajasthan cashless health insurance via Jan Aadhaar",
+    "type": "single",
+    "expected_scheme": "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+    "relevant": [
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)"
+    ],
+    "ranked": [
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+      "Ayushman Bharat PM-JAY",
+      "PM Rahat Scheme",
+      "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+      "PM CARES for Children"
+    ]
+  },
+  {
+    "id": "Q233",
+    "query": "Health cover for families in Rajasthan",
+    "type": "single",
+    "expected_scheme": "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+    "relevant": [
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)"
+    ],
+    "ranked": [
+      "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+      "Ayushman Bharat PM-JAY",
+      "National Programme for Health Care of Elderly",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)"
+    ]
+  },
+  {
+    "id": "Q234",
+    "query": "Delhi free bus travel for women with smart card",
+    "type": "single",
+    "expected_scheme": "Free Bus Travel for Women (Delhi - Pink Saheli)",
+    "relevant": [
+      "Free Bus Travel for Women (Delhi - Pink Saheli)"
+    ],
+    "ranked": [
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "Mahalakshmi Scheme (Telangana)",
+      "Soil Health Card Scheme"
+    ]
+  },
+  {
+    "id": "Q235",
+    "query": "DTC free ride for women in Delhi",
+    "type": "single",
+    "expected_scheme": "Free Bus Travel for Women (Delhi - Pink Saheli)",
+    "relevant": [
+      "Free Bus Travel for Women (Delhi - Pink Saheli)"
+    ],
+    "ranked": [
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Mission Indradhanush (Universal Immunisation)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan"
+    ]
+  },
+  {
+    "id": "Q236",
+    "query": "Delhi free pilgrimage trip for senior citizens",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+    "relevant": [
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)"
+    ],
+    "ranked": [
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "National Programme for Health Care of Elderly",
+      "Senior Citizens Savings Scheme",
+      "Rashtriya Vayoshri Yojana (RVY)"
+    ]
+  },
+  {
+    "id": "Q237",
+    "query": "Free religious tour for elderly Delhi voters",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+    "relevant": [
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)"
+    ],
+    "ranked": [
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "National Programme for Health Care of Elderly",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)"
+    ]
+  },
+  {
+    "id": "Q238",
+    "query": "Tamil Nadu free town bus travel for women",
+    "type": "single",
+    "expected_scheme": "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+    "relevant": [
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)"
+    ],
+    "ranked": [
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Mahalakshmi Scheme (Telangana)",
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)"
+    ]
+  },
+  {
+    "id": "Q239",
+    "query": "Free bus ride for women in Tamil Nadu",
+    "type": "single",
+    "expected_scheme": "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+    "relevant": [
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)"
+    ],
+    "ranked": [
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Mahalakshmi Scheme (Telangana)",
+      "Mission Indradhanush (Universal Immunisation)"
+    ]
+  },
+  {
+    "id": "Q240",
+    "query": "Tamil Nadu Rs 1000 per month for women heads of families",
+    "type": "single",
+    "expected_scheme": "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+    "relevant": [
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+    ],
+    "ranked": [
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Gruha Lakshmi (Karnataka)",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Central Sector Scholarship Scheme (CSSS)"
+    ]
+  },
+  {
+    "id": "Q241",
+    "query": "Monthly assistance for women in Tamil Nadu with ration card",
+    "type": "single",
+    "expected_scheme": "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+    "relevant": [
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+    ],
+    "ranked": [
+      "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Gruha Lakshmi (Karnataka)",
+      "One Nation One Ration Card",
+      "Lakshmir Bhandar (West Bengal)"
+    ]
+  },
+  {
+    "id": "Q242",
+    "query": "Jharkhand monthly assistance for women aged 18 to 50",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+    "relevant": [
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)"
+    ],
+    "ranked": [
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Gruha Lakshmi (Karnataka)",
+      "Subhadra Yojana (Odisha)",
+      "Lakshmir Bhandar (West Bengal)"
+    ]
+  },
+  {
+    "id": "Q243",
+    "query": "Jharkhand scheme giving cash to women",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+    "relevant": [
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)"
+    ],
+    "ranked": [
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+      "Subhadra Yojana (Odisha)",
+      "Janani Suraksha Yojana (JSY)",
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Kisan Credit Card (KCC)"
+    ]
+  },
+  {
+    "id": "Q244",
+    "query": "Madhya Pradesh savings and education support for girl child registered at anganwadi",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+    "relevant": [
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)"
+    ],
+    "ranked": [
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Sukanya Samriddhi Yojana",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Beti Bachao Beti Padhao"
+    ]
+  },
+  {
+    "id": "Q245",
+    "query": "MP scheme for daughters with staged payments up to graduation",
+    "type": "single",
+    "expected_scheme": "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+    "relevant": [
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)"
+    ],
+    "ranked": [
+      "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+      "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+      "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+      "Ladli Behna Yojana (Madhya Pradesh)",
+      "Stand-Up India Scheme"
+    ]
+  },
+  {
+    "id": "Q246",
+    "query": "I am a poor small farmer, what government help can I get?",
+    "type": "multi_relevant",
+    "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "relevant": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "Kisan Credit Card (KCC)"
+    ],
+    "ranked": [
+      "KALIA Scheme (Odisha)",
+      "PM Kisan Maandhan Yojana",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "Pradhan Mantri Mudra Yojana",
+      "Rythu Bharosa (Telangana)"
+    ]
+  },
+  {
+    "id": "Q247",
+    "query": "Schemes for pregnant women",
+    "type": "multi_relevant",
+    "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "relevant": [
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "Janani Suraksha Yojana (JSY)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan"
+    ],
+    "ranked": [
+      "Mission Indradhanush (Universal Immunisation)",
+      "Pradhan Mantri Surakshit Matritva Abhiyan",
+      "Janani Suraksha Yojana (JSY)",
+      "Integrated Child Development Services (Poshan 2.0)",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY)"
+    ]
+  },
+  {
+    "id": "Q248",
+    "query": "Free or cheap medical help for a poor family",
+    "type": "multi_relevant",
+    "expected_scheme": "Ayushman Bharat PM-JAY",
+    "relevant": [
+      "Ayushman Bharat PM-JAY",
+      "Pradhan Mantri Jan Aushadhi Pariyojana",
+      "Rashtriya Arogya Nidhi"
+    ],
+    "ranked": [
+      "PM Rahat Scheme",
+      "Saubhagya (Universal Household Electrification)",
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Unique Disability ID (UDID)",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)"
+    ]
+  },
+  {
+    "id": "Q249",
+    "query": "Scholarships for girls from poor families",
+    "type": "multi_relevant",
+    "expected_scheme": "AICTE Pragati Scholarship for Girls",
+    "relevant": [
+      "AICTE Pragati Scholarship for Girls",
+      "Kanyashree Prakalpa (West Bengal)",
+      "Kasturba Gandhi Balika Vidyalaya"
+    ],
+    "ranked": [
+      "AICTE Pragati Scholarship for Girls",
+      "National Scholarship Portal (NSP)",
+      "Kasturba Gandhi Balika Vidyalaya",
+      "Beti Bachao Beti Padhao",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ]
+  },
+  {
+    "id": "Q250",
+    "query": "I want to start a small business and need a loan",
+    "type": "multi_relevant",
+    "expected_scheme": "Pradhan Mantri Mudra Yojana",
+    "relevant": [
+      "Pradhan Mantri Mudra Yojana",
+      "Stand-Up India Scheme",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Mudra Yojana",
+      "Venture Capital Fund for Scheduled Castes",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "PM Kisan Maandhan Yojana",
+      "Mission Vatsalya"
+    ]
+  },
+  {
+    "id": "Q251",
+    "query": "Pension schemes for old age",
+    "type": "multi_relevant",
+    "expected_scheme": "Atal Pension Yojana",
+    "relevant": [
+      "Atal Pension Yojana",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "National Pension System (NPS)"
+    ],
+    "ranked": [
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "Indira Gandhi National Widow Pension Scheme",
+      "Indira Gandhi National Disability Pension Scheme",
+      "Atal Pension Yojana",
+      "National Pension System (NPS)"
+    ]
+  },
+  {
+    "id": "Q252",
+    "query": "I am unemployed youth looking for training or jobs",
+    "type": "multi_relevant",
+    "expected_scheme": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "relevant": [
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "PM Internship Scheme"
+    ],
+    "ranked": [
+      "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "PM Internship Scheme",
+      "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "National Apprenticeship Promotion Scheme"
+    ]
+  },
+  {
+    "id": "Q253",
+    "query": "Help for building or buying a house",
+    "type": "multi_relevant",
+    "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+    "relevant": [
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PMAY-Gramin (PMAYG)",
+      "Credit Linked Subsidy Scheme (CLSS)"
+    ],
+    "ranked": [
+      "PMAY-Gramin (PMAYG)",
+      "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)"
+    ]
+  },
+  {
+    "id": "Q254",
+    "query": "Insurance schemes for ordinary people at very low premium",
+    "type": "multi_relevant",
+    "expected_scheme": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "relevant": [
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)"
+    ],
+    "ranked": [
+      "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+      "Pradhan Mantri Suraksha Bima Yojana",
+      "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "Kisan Credit Card (KCC)",
+      "KALIA Scheme (Odisha)"
+    ]
+  },
+  {
+    "id": "Q255",
+    "query": "Support for persons with disabilities",
+    "type": "multi_relevant",
+    "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+    "relevant": [
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "Indira Gandhi National Disability Pension Scheme"
+    ],
+    "ranked": [
+      "Assistance to Disabled Persons Scheme (ADIP)",
+      "Unique Disability ID (UDID)",
+      "Indira Gandhi National Disability Pension Scheme",
+      "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "PM CARES for Children"
+    ]
+  },
+  {
+    "id": "Q256",
+    "query": "Free monthly money for women in my state Maharashtra or Karnataka",
+    "type": "multi_relevant",
+    "expected_scheme": "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+    "relevant": [
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Gruha Lakshmi (Karnataka)"
+    ],
+    "ranked": [
+      "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+      "Gruha Lakshmi (Karnataka)",
+      "Gruha Jyothi (Karnataka)",
+      "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+      "Mahalakshmi Scheme (Telangana)"
+    ]
+  },
+  {
+    "id": "Q257",
+    "query": "Solar energy subsidy",
+    "type": "multi_relevant",
+    "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+    "relevant": [
+      "PM Surya Ghar Muft Bijli Yojana",
+      "PM-KUSUM"
+    ],
+    "ranked": [
+      "PM-KUSUM",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "UJALA LED Scheme",
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)"
+    ]
+  },
+  {
+    "id": "Q258",
+    "query": "Scholarships for SC or minority students",
+    "type": "multi_relevant",
+    "expected_scheme": "Post Matric Scholarship for SC Students",
+    "relevant": [
+      "Post Matric Scholarship for SC Students",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "PM YASASVI Scholarship"
+    ],
+    "ranked": [
+      "National Scholarship Portal (NSP)",
+      "Pre-Matric and Post-Matric Scholarship for Minorities",
+      "Post Matric Scholarship for SC Students",
+      "Nai Udaan and Nai Roshni (Minority Schemes)",
+      "Kasturba Gandhi Balika Vidyalaya"
+    ]
+  },
+  {
+    "id": "Q259",
+    "query": "Food security and ration for poor",
+    "type": "multi_relevant",
+    "expected_scheme": "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+    "relevant": [
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Antyodaya Anna Yojana",
+      "One Nation One Ration Card"
+    ],
+    "ranked": [
+      "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+      "Antyodaya Anna Yojana",
+      "One Nation One Ration Card",
+      "Swadhar Greh",
+      "Gruha Lakshmi (Karnataka)"
+    ]
+  },
+  {
+    "id": "Q260",
+    "query": "Support for fishermen and dairy farmers",
+    "type": "multi_relevant",
+    "expected_scheme": "Pradhan Mantri Matsya Sampada Yojana",
+    "relevant": [
+      "Pradhan Mantri Matsya Sampada Yojana",
+      "Rashtriya Gokul Mission"
+    ],
+    "ranked": [
+      "Rashtriya Gokul Mission",
+      "Rythu Bharosa (Telangana)",
+      "KALIA Scheme (Odisha)",
+      "PM-KUSUM",
+      "PM Kisan Maandhan Yojana"
+    ]
+  },
+  {
+    "id": "Q261",
+    "query": "Scheme to give free iPhones to college students",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "National Scholarship Portal (NSP)",
+      "PM YASASVI Scholarship",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "Central Sector Scholarship Scheme (CSSS)"
+    ]
+  },
+  {
+    "id": "Q262",
+    "query": "Government subsidy for buying a luxury car",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "Pradhan Mantri Matsya Sampada Yojana",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)"
+    ]
+  },
+  {
+    "id": "Q263",
+    "query": "How do I renew my passport?",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Ayushman Bharat PM-JAY",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "PM SVANidhi"
+    ]
+  },
+  {
+    "id": "Q264",
+    "query": "What is the capital of Australia?",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "Venture Capital Fund for Scheduled Castes",
+      "PM SVANidhi",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Ayushman Bharat PM-JAY"
+    ]
+  },
+  {
+    "id": "Q265",
+    "query": "Visa application for the United States",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "e-NAM (National Agriculture Market)",
+      "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "UJALA LED Scheme",
+      "Swadhar Greh",
+      "Saubhagya (Universal Household Electrification)"
+    ]
+  },
+  {
+    "id": "Q266",
+    "query": "Free air tickets for all senior citizens abroad",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "National Programme for Health Care of Elderly",
+      "Senior Citizens Savings Scheme",
+      "Rashtriya Vayoshri Yojana (RVY)",
+      "Ayushman Bharat PM-JAY"
+    ]
+  },
+  {
+    "id": "Q267",
+    "query": "Subsidy to buy a private jet",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "Credit Linked Subsidy Scheme (CLSS)",
+      "Pradhan Mantri Employment Generation Programme (PMEGP)",
+      "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "Pradhan Mantri Matsya Sampada Yojana",
+      "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)"
+    ]
+  },
+  {
+    "id": "Q268",
+    "query": "Best recipe for butter chicken",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+      "Ayushman Bharat PM-JAY",
+      "PM Surya Ghar Muft Bijli Yojana",
+      "PM SVANidhi"
+    ]
+  },
+  {
+    "id": "Q269",
+    "query": "Cryptocurrency investment scheme by the Indian government",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "Rythu Bharosa (Telangana)",
+      "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+      "PM Rahat Scheme",
+      "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "PMAY (Pradhan Mantri Awas Yojana) 2.0"
+    ]
+  },
+  {
+    "id": "Q270",
+    "query": "Scheme for free gold to brides nationwide",
+    "type": "out_of_scope",
+    "expected_scheme": null,
+    "relevant": [],
+    "ranked": [
+      "One Nation One Ration Card",
+      "e-NAM (National Agriculture Market)",
+      "Free Bus Travel for Women (Delhi - Pink Saheli)",
+      "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+      "Gruha Jyothi (Karnataka)"
+    ]
+  }
+]

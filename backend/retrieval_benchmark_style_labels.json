@@ -1,0 +1,2162 @@
+[
+ {
+  "id": "Q001",
+  "type": "single",
+  "query": "I have a small farm and want yearly cash support deposited in my bank account",
+  "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q002",
+  "type": "single",
+  "query": "Government scheme giving farmers Rs 2000 three times a year",
+  "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q003",
+  "type": "single",
+  "query": "Income support for farming families who own cultivable land",
+  "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q004",
+  "type": "single",
+  "query": "I want to buy my first home and need a subsidy on the home loan interest",
+  "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q005",
+  "type": "single",
+  "query": "Housing loan interest subsidy for lower and middle income families in cities",
+  "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q006",
+  "type": "single",
+  "query": "I don't own any pucca house anywhere, how can I get help to buy one with a loan?",
+  "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q007",
+  "type": "single",
+  "query": "Health insurance giving Rs 5 lakh cover for hospital treatment for poor families",
+  "expected_scheme": "Ayushman Bharat PM-JAY",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q008",
+  "type": "single",
+  "query": "My 72 year old father needs a hospital operation and we have no insurance",
+  "expected_scheme": "Ayushman Bharat PM-JAY",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q009",
+  "type": "single",
+  "query": "Cashless hospitalisation scheme from the central government",
+  "expected_scheme": "Ayushman Bharat PM-JAY",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q010",
+  "type": "single",
+  "query": "I want to put solar panels on my roof and get a government subsidy",
+  "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q011",
+  "type": "single",
+  "query": "How can I get free electricity up to 300 units a month using solar?",
+  "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q012",
+  "type": "single",
+  "query": "Rooftop solar subsidy for homeowners",
+  "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q013",
+  "type": "single",
+  "query": "I sell vegetables on a cart and need a small working capital loan without collateral",
+  "expected_scheme": "PM SVANidhi",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q014",
+  "type": "single",
+  "query": "Loan for street hawkers that grows when I repay on time",
+  "expected_scheme": "PM SVANidhi",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q015",
+  "type": "single",
+  "query": "Government loan for roadside vendors after COVID",
+  "expected_scheme": "PM SVANidhi",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q016",
+  "type": "single",
+  "query": "I run a small tea stall and want a guaranteed monthly pension after 60",
+  "expected_scheme": "Atal Pension Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q017",
+  "type": "single",
+  "query": "Pension scheme for people working in the unorganised sector aged 18 to 40",
+  "expected_scheme": "Atal Pension Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q018",
+  "type": "single",
+  "query": "How can a 30 year old get Rs 5000 monthly pension after retirement?",
+  "expected_scheme": "Atal Pension Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q019",
+  "type": "single",
+  "query": "I live in a village in a kutcha house and want help building a pucca house",
+  "expected_scheme": "PMAY-Gramin (PMAYG)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q020",
+  "type": "single",
+  "query": "Rural housing scheme for BPL families",
+  "expected_scheme": "PMAY-Gramin (PMAYG)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q021",
+  "type": "single",
+  "query": "Financial help to construct a house with toilet and LPG connection in a village",
+  "expected_scheme": "PMAY-Gramin (PMAYG)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q022",
+  "type": "single",
+  "query": "I am a traditional potter and want a toolkit and skill training stipend",
+  "expected_scheme": "PM Vishwakarma",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q023",
+  "type": "single",
+  "query": "Scheme for carpenters and blacksmiths with collateral free credit",
+  "expected_scheme": "PM Vishwakarma",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q024",
+  "type": "single",
+  "query": "Support for 18 traditional trades like cobblers, barbers and goldsmiths",
+  "expected_scheme": "PM Vishwakarma",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q025",
+  "type": "single",
+  "query": "Government support for orphans and children needing care and protection",
+  "expected_scheme": "Mission Vatsalya",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q026",
+  "type": "single",
+  "query": "Foster care and adoption facilitation scheme for children",
+  "expected_scheme": "Mission Vatsalya",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q027",
+  "type": "single",
+  "query": "Welfare services for children in difficult circumstances",
+  "expected_scheme": "Mission Vatsalya",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q028",
+  "type": "single",
+  "query": "I am a woman from a poor household and don't have a gas connection",
+  "expected_scheme": "PM Ujjwala Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q029",
+  "type": "single",
+  "query": "Free LPG cylinder connection for BPL families",
+  "expected_scheme": "PM Ujjwala Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q030",
+  "type": "single",
+  "query": "Subsidy of Rs 300 per LPG cylinder for poor women",
+  "expected_scheme": "PM Ujjwala Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q031",
+  "type": "single",
+  "query": "Cashless treatment up to 1.5 lakh for road accident victims",
+  "expected_scheme": "PM Rahat Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q032",
+  "type": "single",
+  "query": "My brother was injured in a road accident and we cannot pay hospital bills",
+  "expected_scheme": "PM Rahat Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q033",
+  "type": "single",
+  "query": "Free emergency treatment scheme after road crashes",
+  "expected_scheme": "PM Rahat Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q034",
+  "type": "single",
+  "query": "Scholarship for OBC students with family income below 2.5 lakh",
+  "expected_scheme": "PM YASASVI Scholarship",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q035",
+  "type": "single",
+  "query": "I belong to a denotified tribe and want scholarship for higher studies",
+  "expected_scheme": "PM YASASVI Scholarship",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q036",
+  "type": "single",
+  "query": "Scholarship for EBC students in top institutions",
+  "expected_scheme": "PM YASASVI Scholarship",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q037",
+  "type": "single",
+  "query": "Scholarship for girls studying in AICTE approved engineering diploma",
+  "expected_scheme": "AICTE Pragati Scholarship for Girls",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q038",
+  "type": "single",
+  "query": "I am a girl pursuing technical degree and need Rs 50,000 per year",
+  "expected_scheme": "AICTE Pragati Scholarship for Girls",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q039",
+  "type": "single",
+  "query": "Financial help for girl students in technical education from AICTE",
+  "expected_scheme": "AICTE Pragati Scholarship for Girls",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q040",
+  "type": "single",
+  "query": "Scholarship of Rs 12,000 a year for talented Class 8 students from poor families",
+  "expected_scheme": "National Means-cum-Merit Scholarship (NMMS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q041",
+  "type": "single",
+  "query": "Merit scholarship to stop dropouts after Class 8",
+  "expected_scheme": "National Means-cum-Merit Scholarship (NMMS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q042",
+  "type": "single",
+  "query": "I cleared an exam in Class 8 and want a scholarship for Class 9 to 12",
+  "expected_scheme": "National Means-cum-Merit Scholarship (NMMS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q043",
+  "type": "single",
+  "query": "Cash help of Rs 5000 for pregnant women for the first child",
+  "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q044",
+  "type": "single",
+  "query": "I am expecting my first baby and want maternity benefit money",
+  "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q045",
+  "type": "single",
+  "query": "Maternity cash benefit paid in three instalments linked to health check-ups",
+  "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q046",
+  "type": "single",
+  "query": "Free wheelchair or hearing aid for a person with 50 percent disability",
+  "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q047",
+  "type": "single",
+  "query": "Assistive devices scheme for UDID card holders",
+  "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q048",
+  "type": "single",
+  "query": "Prosthetic limbs and aids at subsidised cost for disabled people",
+  "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q049",
+  "type": "single",
+  "query": "Free walking stick and spectacles for elderly people below poverty line",
+  "expected_scheme": "Rashtriya Vayoshri Yojana (RVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q050",
+  "type": "single",
+  "query": "Assistive devices for senior citizens with age related disability",
+  "expected_scheme": "Rashtriya Vayoshri Yojana (RVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q051",
+  "type": "single",
+  "query": "My 75 year old grandmother needs a hearing aid and wheelchair, any free scheme?",
+  "expected_scheme": "Rashtriya Vayoshri Yojana (RVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q052",
+  "type": "single",
+  "query": "Urban poor self employment loan with interest subsidy up to Rs 2 lakh",
+  "expected_scheme": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q053",
+  "type": "single",
+  "query": "Group enterprise loans for people living in city slums",
+  "expected_scheme": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q054",
+  "type": "single",
+  "query": "Skill training and livelihood support for urban unemployed",
+  "expected_scheme": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q055",
+  "type": "single",
+  "query": "Bank loan between 10 lakh and 1 crore for a woman starting a new business",
+  "expected_scheme": "Stand-Up India Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q056",
+  "type": "single",
+  "query": "SC ST entrepreneur wants loan to start a greenfield enterprise",
+  "expected_scheme": "Stand-Up India Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q057",
+  "type": "single",
+  "query": "Loan for first time entrepreneurs from SC ST or women category",
+  "expected_scheme": "Stand-Up India Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q058",
+  "type": "single",
+  "query": "Concessional loan up to Rs 25 lakh for a person with disability to start business",
+  "expected_scheme": "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q059",
+  "type": "single",
+  "query": "Low interest loan for persons with 40 percent disability certificate",
+  "expected_scheme": "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q060",
+  "type": "single",
+  "query": "Disabled entrepreneur seeking finance at 4 to 8 percent interest",
+  "expected_scheme": "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q061",
+  "type": "single",
+  "query": "Rs 12,000 per year scholarship for college students scoring above 80 percentile in Class 12",
+  "expected_scheme": "Central Sector Scholarship Scheme (CSSS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q062",
+  "type": "single",
+  "query": "Central scholarship for undergraduates with family income below 4.5 lakh",
+  "expected_scheme": "Central Sector Scholarship Scheme (CSSS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q063",
+  "type": "single",
+  "query": "Scholarship for top Class 12 board scorers pursuing graduation",
+  "expected_scheme": "Central Sector Scholarship Scheme (CSSS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q064",
+  "type": "single",
+  "query": "My wheat crop got destroyed by flood, is there crop insurance?",
+  "expected_scheme": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q065",
+  "type": "single",
+  "query": "Low premium insurance for crop loss from drought and pests",
+  "expected_scheme": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q066",
+  "type": "single",
+  "query": "Cheap short term farm loan with revolving credit limit for a cultivator",
+  "expected_scheme": "Kisan Credit Card (KCC)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q067",
+  "type": "single",
+  "query": "How can a farmer get a loan at 4 percent interest for seeds and fertiliser?",
+  "expected_scheme": "Kisan Credit Card (KCC)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q068",
+  "type": "single",
+  "query": "Pension for small farmers after age 60 with monthly contribution",
+  "expected_scheme": "PM Kisan Maandhan Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q069",
+  "type": "single",
+  "query": "I am a 35 year old marginal farmer, is there a pension scheme for farmers?",
+  "expected_scheme": "PM Kisan Maandhan Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q070",
+  "type": "single",
+  "query": "Where can I get my farm soil tested for free and get fertiliser advice?",
+  "expected_scheme": "Soil Health Card Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q071",
+  "type": "single",
+  "query": "Government card telling farmers soil nutrient status",
+  "expected_scheme": "Soil Health Card Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q072",
+  "type": "single",
+  "query": "Subsidy on drip and sprinkler irrigation for farmers",
+  "expected_scheme": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q073",
+  "type": "single",
+  "query": "Scheme to save water in farming, more crop per drop",
+  "expected_scheme": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q074",
+  "type": "single",
+  "query": "Support for farmers growing oilseeds and oil palm",
+  "expected_scheme": "National Mission on Edible Oils",
+  "name_bearing_strict": false,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q075",
+  "type": "single",
+  "query": "Government mission to reduce import of cooking oil by boosting domestic production",
+  "expected_scheme": "National Mission on Edible Oils",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q076",
+  "type": "single",
+  "query": "Loan with 3 percent interest subvention to build a cold storage on my farm",
+  "expected_scheme": "Agriculture Infrastructure Fund",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q077",
+  "type": "single",
+  "query": "Funding for FPOs and agri startups for post harvest infrastructure",
+  "expected_scheme": "Agriculture Infrastructure Fund",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q078",
+  "type": "single",
+  "query": "Subsidy for starting fish farming and buying fishing boats",
+  "expected_scheme": "Pradhan Mantri Matsya Sampada Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q079",
+  "type": "single",
+  "query": "I am a fisherman and want government support for cold chain and fish processing",
+  "expected_scheme": "Pradhan Mantri Matsya Sampada Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q080",
+  "type": "single",
+  "query": "Scheme to improve milk yield and conserve indigenous cow breeds",
+  "expected_scheme": "Rashtriya Gokul Mission",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q081",
+  "type": "single",
+  "query": "I run a small dairy and want help with breed improvement",
+  "expected_scheme": "Rashtriya Gokul Mission",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q082",
+  "type": "single",
+  "query": "Online platform to sell my crops to buyers across states",
+  "expected_scheme": "e-NAM (National Agriculture Market)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q083",
+  "type": "single",
+  "query": "How can a farmer get a better price by trading in a digital mandi?",
+  "expected_scheme": "e-NAM (National Agriculture Market)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q084",
+  "type": "single",
+  "query": "Where can I buy cheap generic medicines?",
+  "expected_scheme": "Pradhan Mantri Jan Aushadhi Pariyojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q085",
+  "type": "single",
+  "query": "Government shops selling medicines at lower prices than branded drugs",
+  "expected_scheme": "Pradhan Mantri Jan Aushadhi Pariyojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q086",
+  "type": "single",
+  "query": "Cash incentive for giving birth in a government hospital",
+  "expected_scheme": "Janani Suraksha Yojana (JSY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q087",
+  "type": "single",
+  "query": "Scheme to promote institutional delivery for poor pregnant women",
+  "expected_scheme": "Janani Suraksha Yojana (JSY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q088",
+  "type": "single",
+  "query": "Free antenatal check-up by doctors on the 9th of every month",
+  "expected_scheme": "Pradhan Mantri Surakshit Matritva Abhiyan",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q089",
+  "type": "single",
+  "query": "Free check-ups for pregnant women in second or third trimester at government centres",
+  "expected_scheme": "Pradhan Mantri Surakshit Matritva Abhiyan",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q090",
+  "type": "single",
+  "query": "Geriatric clinic services for senior citizens at district hospital",
+  "expected_scheme": "National Programme for Health Care of Elderly",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q091",
+  "type": "single",
+  "query": "Free healthcare programme for people above 60",
+  "expected_scheme": "National Programme for Health Care of Elderly",
+  "name_bearing_strict": false,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q092",
+  "type": "single",
+  "query": "Free screening of newborns and children for birth defects and developmental delays",
+  "expected_scheme": "Rashtriya Bal Swasthya Karyakram (RBSK)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q093",
+  "type": "single",
+  "query": "Treatment including surgery for children found with disabilities in school screening",
+  "expected_scheme": "Rashtriya Bal Swasthya Karyakram (RBSK)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q094",
+  "type": "single",
+  "query": "Free vaccination drive for children and pregnant women",
+  "expected_scheme": "Mission Indradhanush (Universal Immunisation)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q095",
+  "type": "single",
+  "query": "My baby is behind on vaccines, is there a government immunisation programme?",
+  "expected_scheme": "Mission Indradhanush (Universal Immunisation)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q096",
+  "type": "single",
+  "query": "Free primary health care and basic medicines near my village",
+  "expected_scheme": "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q097",
+  "type": "single",
+  "query": "Government health centre offering hypertension and diabetes screening",
+  "expected_scheme": "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q098",
+  "type": "single",
+  "query": "Financial help for a poor patient with a life threatening disease in a government hospital",
+  "expected_scheme": "Rashtriya Arogya Nidhi",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q099",
+  "type": "single",
+  "query": "One time medical assistance for BPL patient with cancer treatment",
+  "expected_scheme": "Rashtriya Arogya Nidhi",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q100",
+  "type": "single",
+  "query": "Monthly Rs 500 nutrition support for TB patients",
+  "expected_scheme": "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q101",
+  "type": "single",
+  "query": "My father has tuberculosis, is there any monetary support during treatment?",
+  "expected_scheme": "National Tuberculosis Elimination Programme - Nikshay Poshan Yojana",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q102",
+  "type": "single",
+  "query": "Interest subsidy of about 2.67 lakh on home loan for middle income group",
+  "expected_scheme": "Credit Linked Subsidy Scheme (CLSS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q103",
+  "type": "single",
+  "query": "Subsidy on home loan for people with income up to 18 lakh",
+  "expected_scheme": "Credit Linked Subsidy Scheme (CLSS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q104",
+  "type": "single",
+  "query": "Single website to apply for all government scholarships",
+  "expected_scheme": "National Scholarship Portal (NSP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q105",
+  "type": "single",
+  "query": "Where do students register to find central and state scholarships?",
+  "expected_scheme": "National Scholarship Portal (NSP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q106",
+  "type": "single",
+  "query": "Scholarship for Scheduled Caste students after Class 10 with family income up to 2.5 lakh",
+  "expected_scheme": "Post Matric Scholarship for SC Students",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q107",
+  "type": "single",
+  "query": "I am an SC student in college and need maintenance allowance and fee support",
+  "expected_scheme": "Post Matric Scholarship for SC Students",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q108",
+  "type": "single",
+  "query": "Scholarship for Muslim, Christian, Sikh or Buddhist students with 50 percent marks",
+  "expected_scheme": "Pre-Matric and Post-Matric Scholarship for Minorities",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q109",
+  "type": "single",
+  "query": "Minority community student needs help with admission and tuition fees",
+  "expected_scheme": "Pre-Matric and Post-Matric Scholarship for Minorities",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q110",
+  "type": "single",
+  "query": "Fellowship for PhD students at IITs and IISc with research grant",
+  "expected_scheme": "Prime Minister Research Fellowship (PMRF)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q111",
+  "type": "single",
+  "query": "Monthly fellowship for top science and technology researchers for five years",
+  "expected_scheme": "Prime Minister Research Fellowship (PMRF)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q112",
+  "type": "single",
+  "query": "Integrated programme for school education from pre-school to class 12",
+  "expected_scheme": "Samagra Shiksha Abhiyan",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q113",
+  "type": "single",
+  "query": "Government support for free books, uniforms and school infrastructure",
+  "expected_scheme": "Samagra Shiksha Abhiyan",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q114",
+  "type": "single",
+  "query": "Free cooked meal for children in government schools",
+  "expected_scheme": "PM POSHAN (Mid Day Meal)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q115",
+  "type": "single",
+  "query": "Mid day meal scheme",
+  "expected_scheme": "PM POSHAN (Mid Day Meal)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q116",
+  "type": "single",
+  "query": "Residential school for girls from disadvantaged groups in backward blocks",
+  "expected_scheme": "Kasturba Gandhi Balika Vidyalaya",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q117",
+  "type": "single",
+  "query": "I am a 12 year old girl from a poor SC family, any free hostel school?",
+  "expected_scheme": "Kasturba Gandhi Balika Vidyalaya",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q118",
+  "type": "single",
+  "query": "Collateral free education loan for admission to top ranked colleges",
+  "expected_scheme": "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q119",
+  "type": "single",
+  "query": "Interest subvention on student loans for family income up to 8 lakh",
+  "expected_scheme": "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q120",
+  "type": "single",
+  "query": "Campaign to improve child sex ratio and promote girls' education",
+  "expected_scheme": "Beti Bachao Beti Padhao",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q121",
+  "type": "single",
+  "query": "Government programme to save and educate the girl child",
+  "expected_scheme": "Beti Bachao Beti Padhao",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q122",
+  "type": "single",
+  "query": "Savings account for my 5 year old daughter with high interest and tax benefit",
+  "expected_scheme": "Sukanya Samriddhi Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q123",
+  "type": "single",
+  "query": "Post office savings scheme for girl child's education and marriage",
+  "expected_scheme": "Sukanya Samriddhi Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q124",
+  "type": "single",
+  "query": "Free short-term skill training with certificate for unemployed youth",
+  "expected_scheme": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q125",
+  "type": "single",
+  "query": "I dropped out of school at 16, is there free vocational training?",
+  "expected_scheme": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q126",
+  "type": "single",
+  "query": "100 days guaranteed wage work for rural households",
+  "expected_scheme": "Mahatma Gandhi NREGA",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q127",
+  "type": "single",
+  "query": "How do I get a job card for manual work in my village?",
+  "expected_scheme": "Mahatma Gandhi NREGA",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q128",
+  "type": "single",
+  "query": "Collateral free business loan for a small shop up to 10 lakh",
+  "expected_scheme": "Pradhan Mantri Mudra Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q129",
+  "type": "single",
+  "query": "Shishu, Kishor and Tarun loan categories for micro enterprises",
+  "expected_scheme": "Pradhan Mantri Mudra Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q130",
+  "type": "single",
+  "query": "Credit linked subsidy of 15 to 35 percent for starting a micro enterprise",
+  "expected_scheme": "Pradhan Mantri Employment Generation Programme (PMEGP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q131",
+  "type": "single",
+  "query": "Subsidy to set up a small manufacturing unit through KVIC",
+  "expected_scheme": "Pradhan Mantri Employment Generation Programme (PMEGP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q132",
+  "type": "single",
+  "query": "Grant for early stage startup for proof of concept",
+  "expected_scheme": "Startup India Seed Fund Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q133",
+  "type": "single",
+  "query": "DPIIT recognised startup needs seed funding up to 20 lakh",
+  "expected_scheme": "Startup India Seed Fund Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q134",
+  "type": "single",
+  "query": "Incentive for first time employee in formal sector registered with EPFO",
+  "expected_scheme": "Employees' Provident Fund - Employment Linked Incentive",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q135",
+  "type": "single",
+  "query": "Scheme giving employers and new workers incentive on first EPFO enrolment",
+  "expected_scheme": "Employees' Provident Fund - Employment Linked Incentive",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q136",
+  "type": "single",
+  "query": "Placement linked free training with boarding for rural youth",
+  "expected_scheme": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q137",
+  "type": "single",
+  "query": "Skilling programme for rural poor youth aged 15 to 35",
+  "expected_scheme": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q138",
+  "type": "single",
+  "query": "Stipend support for companies hiring apprentices",
+  "expected_scheme": "National Apprenticeship Promotion Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q139",
+  "type": "single",
+  "query": "How do I register for apprenticeship training in India?",
+  "expected_scheme": "National Apprenticeship Promotion Scheme",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q140",
+  "type": "single",
+  "query": "12 month internship in top companies with Rs 5000 monthly stipend",
+  "expected_scheme": "PM Internship Scheme",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q141",
+  "type": "single",
+  "query": "Government internship for 21 to 24 year olds with family income below 8 lakh",
+  "expected_scheme": "PM Internship Scheme",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q142",
+  "type": "single",
+  "query": "Zero balance bank account with RuPay card and accident insurance",
+  "expected_scheme": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q143",
+  "type": "single",
+  "query": "I have no bank account, how can I open one without minimum balance?",
+  "expected_scheme": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q144",
+  "type": "single",
+  "query": "Life insurance of Rs 2 lakh for Rs 436 a year",
+  "expected_scheme": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q145",
+  "type": "single",
+  "query": "Cheap term life cover for people aged 18 to 50 with a bank account",
+  "expected_scheme": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q146",
+  "type": "single",
+  "query": "Accident insurance of Rs 2 lakh for premium of Rs 20 per year",
+  "expected_scheme": "Pradhan Mantri Suraksha Bima Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q147",
+  "type": "single",
+  "query": "Very low cost accidental death and disability cover",
+  "expected_scheme": "Pradhan Mantri Suraksha Bima Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q148",
+  "type": "single",
+  "query": "Rs 3000 monthly pension for rickshaw pullers and domestic workers",
+  "expected_scheme": "Pradhan Mantri Shram Yogi Maandhan",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q149",
+  "type": "single",
+  "query": "Pension for unorganised workers earning up to 15000 a month",
+  "expected_scheme": "Pradhan Mantri Shram Yogi Maandhan",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q150",
+  "type": "single",
+  "query": "Monthly pension for BPL senior citizens above 60",
+  "expected_scheme": "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q151",
+  "type": "single",
+  "query": "My grandfather is 68 and below the poverty line, is there an old age pension?",
+  "expected_scheme": "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q152",
+  "type": "single",
+  "query": "Monthly pension for a widow from a BPL family",
+  "expected_scheme": "Indira Gandhi National Widow Pension Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q153",
+  "type": "single",
+  "query": "I am a 45 year old widow with no income, any central pension?",
+  "expected_scheme": "Indira Gandhi National Widow Pension Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q154",
+  "type": "single",
+  "query": "Pension for persons with 80 percent or more disability from poor households",
+  "expected_scheme": "Indira Gandhi National Disability Pension Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q155",
+  "type": "single",
+  "query": "Monthly pension for severely disabled BPL adults",
+  "expected_scheme": "Indira Gandhi National Disability Pension Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q156",
+  "type": "single",
+  "query": "National registration for unorganised workers with Rs 2 lakh accident insurance",
+  "expected_scheme": "e-Shram Card",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q157",
+  "type": "single",
+  "query": "Register as a gig or construction worker to get an e-Shram card",
+  "expected_scheme": "e-Shram Card",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q158",
+  "type": "single",
+  "query": "Post office deposit scheme for retirees with quarterly interest",
+  "expected_scheme": "Senior Citizens Savings Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q159",
+  "type": "single",
+  "query": "Safe savings scheme for people above 60 with tax benefit under 80C",
+  "expected_scheme": "Senior Citizens Savings Scheme",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q160",
+  "type": "single",
+  "query": "15 year tax free savings account at the post office",
+  "expected_scheme": "Public Provident Fund (PPF)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q161",
+  "type": "single",
+  "query": "Long term tax saving small savings scheme",
+  "expected_scheme": "Public Provident Fund (PPF)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q162",
+  "type": "single",
+  "query": "Voluntary retirement pension account with annuity and tax benefit",
+  "expected_scheme": "National Pension System (NPS)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q163",
+  "type": "single",
+  "query": "How do I open an NPS account online?",
+  "expected_scheme": "National Pension System (NPS)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q164",
+  "type": "single",
+  "query": "Free foodgrains of 5 kg per person every month for ration card holders",
+  "expected_scheme": "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q165",
+  "type": "single",
+  "query": "Subsidised wheat and rice for priority households under food security law",
+  "expected_scheme": "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q166",
+  "type": "single",
+  "query": "35 kg grain per month for the poorest of the poor households",
+  "expected_scheme": "Antyodaya Anna Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q167",
+  "type": "single",
+  "query": "Highest priority ration card category for extremely poor families",
+  "expected_scheme": "Antyodaya Anna Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q168",
+  "type": "single",
+  "query": "I am a migrant worker, can I collect ration in another state?",
+  "expected_scheme": "One Nation One Ration Card",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q169",
+  "type": "single",
+  "query": "Ration card portability across states",
+  "expected_scheme": "One Nation One Ration Card",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q170",
+  "type": "single",
+  "query": "Roads to connect unconnected villages",
+  "expected_scheme": "Pradhan Mantri Gram Sadak Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q171",
+  "type": "single",
+  "query": "Our habitation has no all weather road, which scheme builds it?",
+  "expected_scheme": "Pradhan Mantri Gram Sadak Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q172",
+  "type": "single",
+  "query": "Self help group loans and training for rural women",
+  "expected_scheme": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q173",
+  "type": "single",
+  "query": "Rural livelihoods mission to help women earn above one lakh a year",
+  "expected_scheme": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (Lakhpati Didi)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q174",
+  "type": "single",
+  "query": "One stop centre and helpline for women in distress",
+  "expected_scheme": "Mission Shakti",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q175",
+  "type": "single",
+  "query": "Government umbrella programme for women's safety and empowerment",
+  "expected_scheme": "Mission Shakti",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q176",
+  "type": "single",
+  "query": "Anganwadi nutrition support for children under 6 and pregnant women",
+  "expected_scheme": "Integrated Child Development Services (Poshan 2.0)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q177",
+  "type": "single",
+  "query": "Supplementary nutrition and pre-school education at the village centre",
+  "expected_scheme": "Integrated Child Development Services (Poshan 2.0)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q178",
+  "type": "single",
+  "query": "Support for children who lost both parents to COVID-19",
+  "expected_scheme": "PM CARES for Children",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q179",
+  "type": "single",
+  "query": "Scholarship and corpus at 18 for COVID orphans",
+  "expected_scheme": "PM CARES for Children",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q180",
+  "type": "single",
+  "query": "Shelter and counselling for destitute or abandoned women",
+  "expected_scheme": "Swadhar Greh",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q181",
+  "type": "single",
+  "query": "Where can a woman in distress get food, shelter and legal aid?",
+  "expected_scheme": "Swadhar Greh",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q182",
+  "type": "single",
+  "query": "How do I get a single national ID card for my disability?",
+  "expected_scheme": "Unique Disability ID (UDID)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q183",
+  "type": "single",
+  "query": "UDID card application for persons with disabilities",
+  "expected_scheme": "Unique Disability ID (UDID)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q184",
+  "type": "single",
+  "query": "Development of villages with majority Scheduled Caste population",
+  "expected_scheme": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q185",
+  "type": "single",
+  "query": "Skilling and income generation grants for SC communities",
+  "expected_scheme": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q186",
+  "type": "single",
+  "query": "Venture funding for SC entrepreneurs starting a business",
+  "expected_scheme": "Venture Capital Fund for Scheduled Castes",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q187",
+  "type": "single",
+  "query": "Concessional finance for Scheduled Caste startups through IFCI",
+  "expected_scheme": "Venture Capital Fund for Scheduled Castes",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q188",
+  "type": "single",
+  "query": "Free residential school for tribal children from class 6 to 12",
+  "expected_scheme": "Eklavya Model Residential Schools",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q189",
+  "type": "single",
+  "query": "My child belongs to a Scheduled Tribe and needs a good boarding school",
+  "expected_scheme": "Eklavya Model Residential Schools",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q190",
+  "type": "single",
+  "query": "Support for tribal forest produce value chains and enterprises",
+  "expected_scheme": "Pradhan Mantri Janjatiya Vikas Mission",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q191",
+  "type": "single",
+  "query": "Livelihood mission for tribal communities through TRIFED",
+  "expected_scheme": "Pradhan Mantri Janjatiya Vikas Mission",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q192",
+  "type": "single",
+  "query": "Support for minority students preparing for civil services prelims",
+  "expected_scheme": "Nai Udaan and Nai Roshni (Minority Schemes)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q193",
+  "type": "single",
+  "query": "Leadership training and assistance for minority women",
+  "expected_scheme": "Nai Udaan and Nai Roshni (Minority Schemes)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q194",
+  "type": "single",
+  "query": "Subsidy on solar water pump for farmers",
+  "expected_scheme": "PM-KUSUM",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q195",
+  "type": "single",
+  "query": "Farmers can earn by selling solar power from their land",
+  "expected_scheme": "PM-KUSUM",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q196",
+  "type": "single",
+  "query": "Free electricity connection for poor household without power",
+  "expected_scheme": "Saubhagya (Universal Household Electrification)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q197",
+  "type": "single",
+  "query": "Universal household electrification scheme",
+  "expected_scheme": "Saubhagya (Universal Household Electrification)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q198",
+  "type": "single",
+  "query": "Cheap LED bulbs from the government",
+  "expected_scheme": "UJALA LED Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q199",
+  "type": "single",
+  "query": "Affordable energy efficient bulbs scheme for households",
+  "expected_scheme": "UJALA LED Scheme",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q200",
+  "type": "single",
+  "query": "Rs 12,000 incentive to build a toilet at home in a village",
+  "expected_scheme": "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q201",
+  "type": "single",
+  "query": "Subsidy for constructing household latrine in rural areas",
+  "expected_scheme": "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q202",
+  "type": "single",
+  "query": "Tap water connection to every rural household",
+  "expected_scheme": "Jal Jeevan Mission",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q203",
+  "type": "single",
+  "query": "Our village has no piped water, which mission provides it?",
+  "expected_scheme": "Jal Jeevan Mission",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q204",
+  "type": "single",
+  "query": "How can I become a village level entrepreneur and run a digital service centre?",
+  "expected_scheme": "Digital India - Common Service Centres",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q205",
+  "type": "single",
+  "query": "Centres providing government e-services and banking in villages",
+  "expected_scheme": "Digital India - Common Service Centres",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q206",
+  "type": "single",
+  "query": "Maharashtra monthly Rs 1500 scheme for women aged 21 to 65",
+  "expected_scheme": "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q207",
+  "type": "single",
+  "query": "I live in Maharashtra and my family income is below 2.5 lakh, can I get monthly money as a woman?",
+  "expected_scheme": "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q208",
+  "type": "single",
+  "query": "Free bus travel for women in Telangana state buses",
+  "expected_scheme": "Mahalakshmi Scheme (Telangana)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q209",
+  "type": "single",
+  "query": "Telangana guarantee scheme for women",
+  "expected_scheme": "Mahalakshmi Scheme (Telangana)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q210",
+  "type": "single",
+  "query": "Per acre investment support for Telangana pattadar farmers each season",
+  "expected_scheme": "Rythu Bharosa (Telangana)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q211",
+  "type": "single",
+  "query": "Telangana farmer financial assistance per acre",
+  "expected_scheme": "Rythu Bharosa (Telangana)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q212",
+  "type": "single",
+  "query": "Odisha scheme for farmers' livelihood and cultivation support",
+  "expected_scheme": "KALIA Scheme (Odisha)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q213",
+  "type": "single",
+  "query": "Financial assistance to small and landless farmers in Odisha",
+  "expected_scheme": "KALIA Scheme (Odisha)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q214",
+  "type": "single",
+  "query": "Odisha scheme giving Rs 50,000 to women over five years",
+  "expected_scheme": "Subhadra Yojana (Odisha)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q215",
+  "type": "single",
+  "query": "Cash assistance for women aged 21 to 60 in Odisha",
+  "expected_scheme": "Subhadra Yojana (Odisha)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q216",
+  "type": "single",
+  "query": "West Bengal monthly basic income for women heads of households",
+  "expected_scheme": "Lakshmir Bhandar (West Bengal)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q217",
+  "type": "single",
+  "query": "Monthly money for women in Bengal with Swasthya Sathi card",
+  "expected_scheme": "Lakshmir Bhandar (West Bengal)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q218",
+  "type": "single",
+  "query": "West Bengal scholarship for unmarried girls aged 13 to 19 in school",
+  "expected_scheme": "Kanyashree Prakalpa (West Bengal)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q219",
+  "type": "single",
+  "query": "Bengal conditional cash transfer to keep girls in education",
+  "expected_scheme": "Kanyashree Prakalpa (West Bengal)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q220",
+  "type": "single",
+  "query": "Karnataka Rs 2000 per month for women heads of household",
+  "expected_scheme": "Gruha Lakshmi (Karnataka)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q221",
+  "type": "single",
+  "query": "Monthly assistance for woman head of family in Karnataka",
+  "expected_scheme": "Gruha Lakshmi (Karnataka)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q222",
+  "type": "single",
+  "query": "Karnataka free electricity up to 200 units",
+  "expected_scheme": "Gruha Jyothi (Karnataka)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q223",
+  "type": "single",
+  "query": "Free power for households in Karnataka",
+  "expected_scheme": "Gruha Jyothi (Karnataka)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q224",
+  "type": "single",
+  "query": "Madhya Pradesh monthly financial help for married women aged 21 to 60",
+  "expected_scheme": "Ladli Behna Yojana (Madhya Pradesh)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q225",
+  "type": "single",
+  "query": "MP scheme for women with family income below 2.5 lakh",
+  "expected_scheme": "Ladli Behna Yojana (Madhya Pradesh)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q226",
+  "type": "single",
+  "query": "Uttar Pradesh scheme giving staged cash benefits to girl child from birth to graduation",
+  "expected_scheme": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q227",
+  "type": "single",
+  "query": "UP financial support for daughters up to two children",
+  "expected_scheme": "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q228",
+  "type": "single",
+  "query": "Andhra Pradesh cash for mothers sending children to school",
+  "expected_scheme": "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q229",
+  "type": "single",
+  "query": "AP annual assistance to mothers with school going kids and attendance condition",
+  "expected_scheme": "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q230",
+  "type": "single",
+  "query": "Bihar incentive scheme for girls from birth to graduation",
+  "expected_scheme": "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q231",
+  "type": "single",
+  "query": "Cash incentives for girl students in Bihar",
+  "expected_scheme": "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q232",
+  "type": "single",
+  "query": "Rajasthan cashless health insurance via Jan Aadhaar",
+  "expected_scheme": "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q233",
+  "type": "single",
+  "query": "Health cover for families in Rajasthan",
+  "expected_scheme": "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q234",
+  "type": "single",
+  "query": "Delhi free bus travel for women with smart card",
+  "expected_scheme": "Free Bus Travel for Women (Delhi - Pink Saheli)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q235",
+  "type": "single",
+  "query": "DTC free ride for women in Delhi",
+  "expected_scheme": "Free Bus Travel for Women (Delhi - Pink Saheli)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q236",
+  "type": "single",
+  "query": "Delhi free pilgrimage trip for senior citizens",
+  "expected_scheme": "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q237",
+  "type": "single",
+  "query": "Free religious tour for elderly Delhi voters",
+  "expected_scheme": "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q238",
+  "type": "single",
+  "query": "Tamil Nadu free town bus travel for women",
+  "expected_scheme": "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q239",
+  "type": "single",
+  "query": "Free bus ride for women in Tamil Nadu",
+  "expected_scheme": "Free Bus Travel for Women (Tamil Nadu - Vidiyal Payanam)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q240",
+  "type": "single",
+  "query": "Tamil Nadu Rs 1000 per month for women heads of families",
+  "expected_scheme": "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q241",
+  "type": "single",
+  "query": "Monthly assistance for women in Tamil Nadu with ration card",
+  "expected_scheme": "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q242",
+  "type": "single",
+  "query": "Jharkhand monthly assistance for women aged 18 to 50",
+  "expected_scheme": "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q243",
+  "type": "single",
+  "query": "Jharkhand scheme giving cash to women",
+  "expected_scheme": "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q244",
+  "type": "single",
+  "query": "Madhya Pradesh savings and education support for girl child registered at anganwadi",
+  "expected_scheme": "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q245",
+  "type": "single",
+  "query": "MP scheme for daughters with staged payments up to graduation",
+  "expected_scheme": "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q246",
+  "type": "multi_relevant",
+  "query": "I am a poor small farmer, what government help can I get?",
+  "expected_scheme": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q247",
+  "type": "multi_relevant",
+  "query": "Schemes for pregnant women",
+  "expected_scheme": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q248",
+  "type": "multi_relevant",
+  "query": "Free or cheap medical help for a poor family",
+  "expected_scheme": "Ayushman Bharat PM-JAY",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q249",
+  "type": "multi_relevant",
+  "query": "Scholarships for girls from poor families",
+  "expected_scheme": "AICTE Pragati Scholarship for Girls",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q250",
+  "type": "multi_relevant",
+  "query": "I want to start a small business and need a loan",
+  "expected_scheme": "Pradhan Mantri Mudra Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q251",
+  "type": "multi_relevant",
+  "query": "Pension schemes for old age",
+  "expected_scheme": "Atal Pension Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q252",
+  "type": "multi_relevant",
+  "query": "I am unemployed youth looking for training or jobs",
+  "expected_scheme": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q253",
+  "type": "multi_relevant",
+  "query": "Help for building or buying a house",
+  "expected_scheme": "PMAY (Pradhan Mantri Awas Yojana) 2.0",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q254",
+  "type": "multi_relevant",
+  "query": "Insurance schemes for ordinary people at very low premium",
+  "expected_scheme": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q255",
+  "type": "multi_relevant",
+  "query": "Support for persons with disabilities",
+  "expected_scheme": "Assistance to Disabled Persons Scheme (ADIP)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q256",
+  "type": "multi_relevant",
+  "query": "Free monthly money for women in my state Maharashtra or Karnataka",
+  "expected_scheme": "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q257",
+  "type": "multi_relevant",
+  "query": "Solar energy subsidy",
+  "expected_scheme": "PM Surya Ghar Muft Bijli Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q258",
+  "type": "multi_relevant",
+  "query": "Scholarships for SC or minority students",
+  "expected_scheme": "Post Matric Scholarship for SC Students",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q259",
+  "type": "multi_relevant",
+  "query": "Food security and ration for poor",
+  "expected_scheme": "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q260",
+  "type": "multi_relevant",
+  "query": "Support for fishermen and dairy farmers",
+  "expected_scheme": "Pradhan Mantri Matsya Sampada Yojana",
+  "name_bearing_strict": false,
+  "name_bearing_loose": false
+ },
+ {
+  "id": "Q261",
+  "type": "out_of_scope",
+  "query": "Scheme to give free iPhones to college students",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q262",
+  "type": "out_of_scope",
+  "query": "Government subsidy for buying a luxury car",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q263",
+  "type": "out_of_scope",
+  "query": "How do I renew my passport?",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q264",
+  "type": "out_of_scope",
+  "query": "What is the capital of Australia?",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q265",
+  "type": "out_of_scope",
+  "query": "Visa application for the United States",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q266",
+  "type": "out_of_scope",
+  "query": "Free air tickets for all senior citizens abroad",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q267",
+  "type": "out_of_scope",
+  "query": "Subsidy to buy a private jet",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q268",
+  "type": "out_of_scope",
+  "query": "Best recipe for butter chicken",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q269",
+  "type": "out_of_scope",
+  "query": "Cryptocurrency investment scheme by the Indian government",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ },
+ {
+  "id": "Q270",
+  "type": "out_of_scope",
+  "query": "Scheme for free gold to brides nationwide",
+  "expected_scheme": null,
+  "name_bearing_strict": true,
+  "name_bearing_loose": true
+ }
+]

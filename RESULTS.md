@@ -157,6 +157,33 @@ by the current system. Hybrid actually achieves 220/245 Top-1 (89.80%) and
 242/245 Hit@3 (98.78%). The gap between the ceiling and the achieved result is
 the remaining fusion/reranking opportunity.
 
+### Query-style split (5 Dec 2026)
+
+The paper must not claim that the benchmark measures discovery on the strength
+of 260 queries that all name the scheme. It does not: many are descriptive.
+Queries are split mechanically into **name-containing** (the query has the
+scheme's acronym or every distinctive word of its label) and **name-free**
+(the rest). The rule and the per-query labels are in
+`scripts/query_style_eval.py` and `retrieval_query_style.json`.
+
+| Subset | Method | Top-1 | Hit@3 | MRR |
+| --- | --- | --- | --- | --- |
+| Name-free (198) | Dense | 74.24% | 90.40% | 0.827 |
+| | BM25 | 84.85% | 95.45% | 0.900 |
+| | **Hybrid** | **88.38%** | **98.48%** | **0.934** |
+| Name-containing (62) | Dense | 90.32% | 100.00% | 0.949 |
+| | BM25 | 93.55% | 98.39% | 0.964 |
+| | **Hybrid** | **93.55%** | **100.00%** | **0.965** |
+
+- Hybrid vs dense on the name-free subset: 38 wins, 10 losses, exact
+  McNemar p = 0.000062.
+- Hybrid vs BM25 on the name-free subset: +3.54 Top-1 (p = 0.281) and
+  +3.03 Hit@3 (7 wins, 1 loss, p = 0.070). **Suggestive, not established.**
+- On name-containing queries the hybrid advantage over BM25 disappears.
+
+The name-free subset is conservative: a query that mentions any distinctive
+word from the target's label is excluded from it.
+
 ## 5. Retrieval — Hinglish and Devanagari
 
 24 queries written in Romanised Hinglish or Devanagari:
@@ -241,6 +268,11 @@ cd backend
 npm test
 node run_eligibility_eval.js --verbose
 node run_eligibility_eval.js --dataset eligibility_test_cases_v3.json
+node scripts/offline_eligibility_eval.js eligibility_test_cases_v2.json
+node scripts/rule_harness.js
+node run_eval_v2.js lexical
+python scripts/query_style_eval.py
+python scripts/analysis_split_named_vs_descriptive.py
 node scripts/build-eligibility-audit.js
 node run_eval_v2.js retrieval
 node run_eval_v2.js hybrid
@@ -250,7 +282,8 @@ node run_eval_v2.js multilingual
 npm run quality:rag
 ```
 
-The retrieval/hybrid commands require MongoDB, ChromaDB, and the seeded corpus.
+`offline_eligibility_eval.js`, `rule_harness.js`, `lexical` and
+`query_style_eval.py` need no database, vector store or API key.
 
 ## 10. Honest limitations
 
@@ -263,3 +296,31 @@ The retrieval/hybrid commands require MongoDB, ChromaDB, and the seeded corpus.
 - Hybrid retrieval latency is environment-dependent.
 - Application checklists and reminders are derived/personal features, not
   official scheme data.
+
+## 11. Corrections applied on 5 Dec 2026
+
+**Empty rule sets returned `Eligible`.** `evaluate.js` returned `Eligible` for
+any unreviewed rule set with no conditions, which made ten schemes (including
+Antyodaya Anna Yojana and the food-security scheme) open to every profile.
+Equation (2) of the paper requires an empty condition set to abstain, so the
+evaluator now returns `Insufficient Information`. A regression test encodes the
+new expectation; `npm test` passes 28/28. The 133-case v2 benchmark is
+unchanged at 120/133 because it covers only the 49 curated rule sets, none of
+which is empty.
+
+**Rule-harness counts were not reproducible.** The earlier draft quoted 256
+leaves, 897 probes and 244 deletions, none of which could be regenerated from
+the repository. `scripts/rule_harness.js` now derives them from `rules.json`:
+247 conditions across 102 rule sets, 725 probes (missing attribute, satisfying
+value, violating value) with 0 unexpected states, and 246 single-attribute
+deletions. These are the numbers to quote.
+
+**Generated-answer ratings were not backed by a stored sheet.**
+`rag_manual_scoring_sheet.csv` is empty, so the reported weighted kappa and the
+4.7/5 averages cannot be checked. The paper no longer reports them as a
+measurement; it reports the automated checks and the coauthor review of failure
+cases, and states that an earlier round produced negative agreement.
+
+**Query-style split.** See Section 4.1. The claim that the benchmark measures
+only known-item retrieval was wrong: 198 of 260 in-scope queries contain no
+distinctive word from the target scheme's label.

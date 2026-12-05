@@ -1,5 +1,6 @@
 {
   "baseline": "BM25 over scheme_name + description + benefits + eligibility",
+  "benchmark": "retrieval_benchmark.json",
   "schemes": 112,
   "single_relevant": {
     "k3": {
@@ -34,5 +35,307 @@
       "f1_at_3": 62.65,
       "mrr": 0.8222
     }
-  }
+  },
+  "top1_failures": [
+    {
+      "id": "Q001",
+      "query": "I have a small farm and want yearly cash support deposited in my bank account",
+      "expected": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "got_top3": [
+        "Ladki Bahin Yojana (Mukhyamantri Majhi Ladki Bahin)",
+        "Pradhan Mantri Mudra Yojana",
+        "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)"
+      ]
+    },
+    {
+      "id": "Q007",
+      "query": "Health insurance giving Rs 5 lakh cover for hospital treatment for poor families",
+      "expected": "Ayushman Bharat PM-JAY",
+      "got_top3": [
+        "Chiranjeevi / Mukhyamantri Ayushman Arogya Yojana (Rajasthan)",
+        "Rashtriya Arogya Nidhi",
+        "Ayushman Bharat PM-JAY"
+      ]
+    },
+    {
+      "id": "Q008",
+      "query": "My 72 year old father needs a hospital operation and we have no insurance",
+      "expected": "Ayushman Bharat PM-JAY",
+      "got_top3": [
+        "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+        "Rashtriya Arogya Nidhi",
+        "Pradhan Mantri Suraksha Bima Yojana"
+      ]
+    },
+    {
+      "id": "Q009",
+      "query": "Cashless hospitalisation scheme from the central government",
+      "expected": "Ayushman Bharat PM-JAY",
+      "got_top3": [
+        "PM Rahat Scheme",
+        "Central Sector Scholarship Scheme (CSSS)",
+        "National Scholarship Portal (NSP)"
+      ]
+    },
+    {
+      "id": "Q010",
+      "query": "I want to put solar panels on my roof and get a government subsidy",
+      "expected": "PM Surya Ghar Muft Bijli Yojana",
+      "got_top3": [
+        "PM-KUSUM",
+        "PM Surya Ghar Muft Bijli Yojana",
+        "Credit Linked Subsidy Scheme (CLSS)"
+      ]
+    },
+    {
+      "id": "Q015",
+      "query": "Government loan for roadside vendors after COVID",
+      "expected": "PM SVANidhi",
+      "got_top3": [
+        "PM CARES for Children",
+        "PM SVANidhi",
+        "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+      ]
+    },
+    {
+      "id": "Q035",
+      "query": "I belong to a denotified tribe and want scholarship for higher studies",
+      "expected": "PM YASASVI Scholarship",
+      "got_top3": [
+        "Central Sector Scholarship Scheme (CSSS)",
+        "Eklavya Model Residential Schools",
+        "Pradhan Mantri Janjatiya Vikas Mission"
+      ]
+    },
+    {
+      "id": "Q046",
+      "query": "Free wheelchair or hearing aid for a person with 50 percent disability",
+      "expected": "Assistance to Disabled Persons Scheme (ADIP)",
+      "got_top3": [
+        "Unique Disability ID (UDID)",
+        "Indira Gandhi National Disability Pension Scheme",
+        "Assistance to Disabled Persons Scheme (ADIP)"
+      ]
+    },
+    {
+      "id": "Q049",
+      "query": "Free walking stick and spectacles for elderly people below poverty line",
+      "expected": "Rashtriya Vayoshri Yojana (RVY)",
+      "got_top3": [
+        "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+        "Rashtriya Vayoshri Yojana (RVY)",
+        "Rashtriya Arogya Nidhi"
+      ]
+    },
+    {
+      "id": "Q051",
+      "query": "My 75 year old grandmother needs a hearing aid and wheelchair, any free scheme?",
+      "expected": "Rashtriya Vayoshri Yojana (RVY)",
+      "got_top3": [
+        "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+        "Post Matric Scholarship for SC Students",
+        "Rashtriya Vayoshri Yojana (RVY)"
+      ]
+    },
+    {
+      "id": "Q053",
+      "query": "Group enterprise loans for people living in city slums",
+      "expected": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)",
+      "got_top3": [
+        "Stand-Up India Scheme",
+        "Credit Linked Subsidy Scheme (CLSS)",
+        "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission (DAY-NULM)"
+      ]
+    },
+    {
+      "id": "Q057",
+      "query": "Loan for first time entrepreneurs from SC ST or women category",
+      "expected": "Stand-Up India Scheme",
+      "got_top3": [
+        "Employees' Provident Fund - Employment Linked Incentive",
+        "Stand-Up India Scheme",
+        "Venture Capital Fund for Scheduled Castes"
+      ]
+    },
+    {
+      "id": "Q060",
+      "query": "Disabled entrepreneur seeking finance at 4 to 8 percent interest",
+      "expected": "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+      "got_top3": [
+        "Venture Capital Fund for Scheduled Castes",
+        "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+        "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)"
+      ]
+    },
+    {
+      "id": "Q067",
+      "query": "How can a farmer get a loan at 4 percent interest for seeds and fertiliser?",
+      "expected": "Kisan Credit Card (KCC)",
+      "got_top3": [
+        "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+        "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme",
+        "Kisan Credit Card (KCC)"
+      ]
+    },
+    {
+      "id": "Q076",
+      "query": "Loan with 3 percent interest subvention to build a cold storage on my farm",
+      "expected": "Agriculture Infrastructure Fund",
+      "got_top3": [
+        "PM-USHA / Education Loan Interest Subsidy (PM-Vidyalaxmi)",
+        "Agriculture Infrastructure Fund",
+        "National Handicapped Finance and Development Corporation (NHFDC) Loan Scheme"
+      ]
+    },
+    {
+      "id": "Q086",
+      "query": "Cash incentive for giving birth in a government hospital",
+      "expected": "Janani Suraksha Yojana (JSY)",
+      "got_top3": [
+        "Mukhyamantri Kanya Utthan Yojana (Bihar)",
+        "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+        "Janani Suraksha Yojana (JSY)"
+      ]
+    },
+    {
+      "id": "Q091",
+      "query": "Free healthcare programme for people above 60",
+      "expected": "National Programme for Health Care of Elderly",
+      "got_top3": [
+        "Rashtriya Vayoshri Yojana (RVY)",
+        "Pradhan Mantri Employment Generation Programme (PMEGP)",
+        "National Programme for Health Care of Elderly"
+      ]
+    },
+    {
+      "id": "Q097",
+      "query": "Government health centre offering hypertension and diabetes screening",
+      "expected": "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+      "got_top3": [
+        "Rashtriya Bal Swasthya Karyakram (RBSK)",
+        "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)",
+        "Indira Gandhi National Widow Pension Scheme"
+      ]
+    },
+    {
+      "id": "Q117",
+      "query": "I am a 12 year old girl from a poor SC family, any free hostel school?",
+      "expected": "Kasturba Gandhi Balika Vidyalaya",
+      "got_top3": [
+        "Samagra Shiksha Abhiyan",
+        "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)",
+        "National Means-cum-Merit Scholarship (NMMS)"
+      ]
+    },
+    {
+      "id": "Q121",
+      "query": "Government programme to save and educate the girl child",
+      "expected": "Beti Bachao Beti Padhao",
+      "got_top3": [
+        "Mukhyamantri Ladli Laxmi (Madhya Pradesh)",
+        "Beti Bachao Beti Padhao",
+        "Mukhyamantri Kanya Sumangala Yojana (Uttar Pradesh)"
+      ]
+    },
+    {
+      "id": "Q122",
+      "query": "Savings account for my 5 year old daughter with high interest and tax benefit",
+      "expected": "Sukanya Samriddhi Yojana",
+      "got_top3": [
+        "Public Provident Fund (PPF)",
+        "Senior Citizens Savings Scheme",
+        "Sukanya Samriddhi Yojana"
+      ]
+    },
+    {
+      "id": "Q150",
+      "query": "Monthly pension for BPL senior citizens above 60",
+      "expected": "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+      "got_top3": [
+        "Rashtriya Vayoshri Yojana (RVY)",
+        "National Programme for Health Care of Elderly",
+        "National Social Assistance Programme - Indira Gandhi National Old Age Pension"
+      ]
+    },
+    {
+      "id": "Q155",
+      "query": "Monthly pension for severely disabled BPL adults",
+      "expected": "Indira Gandhi National Disability Pension Scheme",
+      "got_top3": [
+        "Indira Gandhi National Widow Pension Scheme",
+        "National Social Assistance Programme - Indira Gandhi National Old Age Pension",
+        "Atal Pension Yojana"
+      ]
+    },
+    {
+      "id": "Q163",
+      "query": "How do I open an NPS account online?",
+      "expected": "National Pension System (NPS)",
+      "got_top3": [
+        "e-NAM (National Agriculture Market)",
+        "Pradhan Mantri Jan Aushadhi Pariyojana",
+        "Ayushman Bharat Health and Wellness Centres (Ayushman Arogya Mandir)"
+      ]
+    },
+    {
+      "id": "Q167",
+      "query": "Highest priority ration card category for extremely poor families",
+      "expected": "Antyodaya Anna Yojana",
+      "got_top3": [
+        "Pradhan Mantri Garib Kalyan Anna Yojana / National Food Security Act",
+        "One Nation One Ration Card",
+        "Kalaignar Magalir Urimai Thogai (Tamil Nadu)"
+      ]
+    },
+    {
+      "id": "Q183",
+      "query": "UDID card application for persons with disabilities",
+      "expected": "Unique Disability ID (UDID)",
+      "got_top3": [
+        "Assistance to Disabled Persons Scheme (ADIP)",
+        "Unique Disability ID (UDID)",
+        "Indira Gandhi National Disability Pension Scheme"
+      ]
+    },
+    {
+      "id": "Q189",
+      "query": "My child belongs to a Scheduled Tribe and needs a good boarding school",
+      "expected": "Eklavya Model Residential Schools",
+      "got_top3": [
+        "Amma Vodi / Thalliki Vandanam (Andhra Pradesh)",
+        "Eklavya Model Residential Schools",
+        "Pradhan Mantri Janjatiya Vikas Mission"
+      ]
+    },
+    {
+      "id": "Q196",
+      "query": "Free electricity connection for poor household without power",
+      "expected": "Saubhagya (Universal Household Electrification)",
+      "got_top3": [
+        "Jal Jeevan Mission",
+        "Saubhagya (Universal Household Electrification)",
+        "PM Ujjwala Yojana"
+      ]
+    },
+    {
+      "id": "Q201",
+      "query": "Subsidy for constructing household latrine in rural areas",
+      "expected": "Swachh Bharat Mission - Gramin (Toilet Incentive)",
+      "got_top3": [
+        "Jal Jeevan Mission",
+        "Credit Linked Subsidy Scheme (CLSS)",
+        "Mahatma Gandhi NREGA"
+      ]
+    },
+    {
+      "id": "Q237",
+      "query": "Free religious tour for elderly Delhi voters",
+      "expected": "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+      "got_top3": [
+        "Free Bus Travel for Women (Delhi - Pink Saheli)",
+        "Mukhyamantri Tirth Yatra Yojana (Delhi)",
+        "National Programme for Health Care of Elderly"
+      ]
+    }
+  ]
 }

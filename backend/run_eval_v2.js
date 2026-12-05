@@ -105,6 +105,7 @@ async function runLexical({ benchmark = 'retrieval_benchmark.json', prefix = 'le
     top1_failures: single.filter((r) => r.ranked[0] !== r.expected_scheme).map((r) => ({ id: r.id, query: r.query, expected: r.expected_scheme, got_top3: r.ranked.slice(0, 3) })),
   };
   write(`${prefix}_metrics.json`, m);
+  write(`${prefix}_results_raw.json`, rows);
   console.log(JSON.stringify(m, null, 2));
 }
 

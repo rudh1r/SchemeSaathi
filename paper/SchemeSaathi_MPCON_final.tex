@@ -1,0 +1,586 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsmath,amssymb}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+
+\begin{document}
+
+\title{From Descriptions to Entitlements:\\ Hybrid Retrieval and Conservative Three-Valued Eligibility for Welfare Scheme Discovery}
+
+\author{\IEEEauthorblockN{Rudhir Kumar Singh}
+\IEEEauthorblockA{\textit{Dept. of Computer Science and Information Technology} \\
+\textit{Dronacharya Group of Institutions}\\
+Greater Noida, India \\
+businessrudhir25@gmail.com}
+\and
+\IEEEauthorblockN{Nitu Rani}
+\IEEEauthorblockA{\textit{Dept. of Computer Science and Information Technology} \\
+\textit{Dronacharya Group of Institutions}\\
+Greater Noida, India \\
+niturani2848@gmail.com}
+\and
+\IEEEauthorblockN{Shalin Manjul}
+\IEEEauthorblockA{\textit{Dept. of Computer Science and Information Technology} \\
+\textit{Dronacharya Group of Institutions}\\
+Greater Noida, India \\
+shalinmanjul31@gmail.com}
+\and
+\IEEEauthorblockN{Vansh Pratap Singh}
+\IEEEauthorblockA{\textit{Dept. of Computer Science and Information Technology} \\
+\textit{Dronacharya Group of Institutions}\\
+Greater Noida, India \\
+pratapvansh484@gmail.com}
+}
+
+\maketitle
+
+\begin{abstract}
+Citizens seeking public assistance describe their circumstances, not the names
+of schemes. We evaluate a retrieve--check--explain pipeline over 112 welfare
+schemes and 260 English queries, and show that the value of hybrid retrieval
+depends on query style. On the 198 queries that contain no distinctive word
+from the target scheme's label, weighted reciprocal-rank fusion of dense and
+lexical rankings reaches 88.38\% Top-1 and 98.48\% Hit@3, against 74.24\% and
+90.40\% for dense retrieval (+14.14 points Top-1, 38 wins to 10 losses,
+$p=6.2\times10^{-5}$) and 84.85\% and 95.45\% for BM25. On the 62 queries that
+do contain the scheme's name, the advantage over lexical retrieval disappears,
+so fusion helps most where the user does not already know the programme. A
+deterministic three-valued eligibility engine decides 103 of 133 labelled cases
+with no observed false-\textit{Eligible} result, and all 13 of its disagreements
+are abstentions rather than wrong verdicts. We prove that this error
+direction is structural: because an unknown condition is never coerced to
+satisfied, incomplete or unextracted facts can produce abstention but never
+\textit{Eligible}. The guarantee is conditional on rule fidelity, and a code
+audit found ten schemes that had been answering \textit{Eligible} to every
+profile; they now abstain, and the benchmark is unchanged at 90.23\%. The
+residual risk is not in retrieval or generation but in how conditions are
+encoded.
+\end{abstract}
+
+\begin{IEEEkeywords}
+welfare scheme discovery, hybrid retrieval, reciprocal-rank fusion,
+three-valued reasoning, abstention, retrieval-augmented generation
+\end{IEEEkeywords}
+
+\section{Introduction}
+
+Citizens often search for public assistance by describing income, education,
+occupation, family composition, disability or location. Catalogues such as
+myScheme and the National Portal of India provide programme information and, in
+myScheme, eligibility-based search and a conversational assistant
+\cite{myfaq}. Three things can go wrong: the relevant scheme may not
+be retrieved; a person may be judged eligible although a condition is violated
+or unknown; or the generated explanation may state something the evidence does
+not support.
+
+Retrieval-augmented generation (RAG) conditions a language model on retrieved
+text \cite{rag}, but good retrieval does not by itself make an answer correct,
+and a single end-to-end score hides which stage failed. We therefore let a
+deterministic engine, not the language model, assign eligibility, and evaluate
+the stages separately before examining how they behave together.
+
+Two observations motivate our questions: benchmark queries often paste a scheme
+name into a sentence, which flatters lexical retrieval and says little about a
+citizen who does not know the programme; and abstention is easy to describe but
+can hide a wrong rule as easily as it prevents a wrong answer.
+
+We ask: \textbf{RQ1}, how does hybrid ranking compare with dense and lexical
+baselines, and does the answer depend on whether the query names the scheme?
+\textbf{RQ2}, how does a three-valued rule engine trade decisions against
+abstentions, and is its error direction structural? \textbf{RQ3}, which
+failures appear only when the stages are combined or deployed?
+
+This is an applied study of one working prototype; we claim no new retrieval or
+generation algorithm. We contribute:
+\begin{itemize}
+\item a retrieve--check--explain pipeline in which an unknown condition can
+never produce \textit{Eligible}, with a proof that the resulting errors are
+one-sided (Theorem~\ref{thm:onesided});
+\item a query-style analysis showing that hybrid retrieval pays off on queries
+that do not name the scheme, with paired tests against two lexical baselines;
+\item a reproducible audit of the rule layer, including a defect that made ten
+schemes answer \textit{Eligible} to every profile.
+\end{itemize}
+
+\section{Related Work}
+
+myScheme reports more than 4,700 listed schemes, content in 15 languages and a
+Hindi--English chatbot \cite{myfaq}. A study with 15 low-income participants
+compared the form-based myScheme app with a voice-first RAG prototype on
+usability and preference \cite{hci}; it addresses interaction outcomes, which
+our technical evaluation does not. SchemeSaathi's 112-record corpus is far
+smaller than myScheme's catalogue; we obtained no matched comparison and make
+no superiority claim.
+
+Dense passage retrieval matches queries and passages through learned
+representations \cite{dpr}, whereas BM25 retains the strength of exact terms
+such as scheme names and acronyms \cite{bm25}. RRF combines rankings without
+calibrating their scores \cite{rrf}. RAGAs and ARES assess retrieval and answer
+properties separately \cite{ragas,ares}. MIRACL and IndicRAGSuite provide large
+multilingual judgements \cite{miracl,indic}; our 24-query diagnostic is not
+comparable to either.
+
+On a tax-law reasoning dataset, machine-reading baselines performed poorly while
+a hand-built symbolic program solved the task \cite{sara}. Work on
+public-benefits policy suggests that language models can help turn policy into
+code but that complex logic still needs human oversight \cite{rac}. Selective
+classification trades the share of inputs answered against the error on those
+answered \cite{selective}; we apply that view to eligibility and separate
+missing from wrong information.
+
+\section{System Design}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\footnotesize,>={Stealth[length=2mm]},
+ b/.style={draw,rounded corners=1.5pt,align=center,minimum height=6mm,inner sep=2pt}]
+\node[b,minimum width=62mm] (q) {User query and normalized profile $U$};
+\node[b,below left=4mm and -27mm of q,minimum width=28mm] (d) {Dense ranking\\(vector index)};
+\node[b,below right=4mm and -27mm of q,minimum width=28mm] (l) {BM25 with aliases\\and query expansion};
+\node[b,below=13mm of q,minimum width=62mm] (f) {Reciprocal-rank fusion: candidate schemes};
+\node[b,below=4mm of f,minimum width=62mm] (e) {Deterministic rules $E(U,s)$\\Eligible / Ineligible / Insufficient Information};
+\node[b,below=4mm of e,minimum width=62mm] (g) {Language model explains the result\\using retrieved records};
+\draw[->] (q.south -| d) -- (d.north);
+\draw[->] (q.south -| l) -- (l.north);
+\draw[->] (d.south) -- (d.south |- f.north);
+\draw[->] (l.south) -- (l.south |- f.north);
+\draw[->] (f) -- (e);
+\draw[->] (e) -- (g);
+\end{tikzpicture}
+\caption{SchemeSaathi pipeline. The language model does not assign the
+eligibility class.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Corpus and implementation}
+The prototype has a React/Vite frontend, an Express backend on Node.js,
+MongoDB, a corpus of 112 scheme records, precomputed all-MiniLM-L6-v2
+embeddings (English-only) in a ChromaDB index, and a Groq-hosted gpt-oss-20b
+model that explains results at temperature 0.2 with at most 900 output tokens
+(Fig.~\ref{fig:arch}). Source dates and jurisdiction labels are incomplete for
+the corpus snapshot. Rule records are of three kinds: 49 hand-curated and
+reviewed, 53 derived automatically from source text and unreviewed, and 10 with
+no conditions.
+
+\subsection{Hybrid retrieval}
+For query $q$, dense retrieval returns a ranked list $D(q)$ and lexical
+retrieval a list $B(q)$. A scheme $s$ is scored by
+\begin{equation}
+\operatorname{RRF}(s\mid q)=\sum_{r\in\{D,B\}}\frac{w_r}{c+\operatorname{rank}_r(s\mid q)},
+\label{eq:rrf}
+\end{equation}
+where $c=60$ is a rank-smoothing constant \cite{rrf}, the weights are
+$w_D=0.6$ and $w_B=1.4$, each list holds 25 candidates, and a scheme absent
+from a list receives no term from it. Lexical scoring is BM25 ($k_1=1.5$,
+$b=0.75$) over names, descriptions, benefits, eligibility and application text,
+with a bonus for query terms found in the scheme name. The runtime lexical
+branch adds query expansion and curated aliases for selected Hinglish and
+Devanagari expressions. The weights are set in configuration; we cannot
+document how they were chosen, so the hybrid figures are an upper bound on an
+untuned deployment. The embedding model is English-only.
+
+\subsection{Three-valued eligibility}
+Let $\Phi_s$ be the set of mandatory conditions encoded for scheme $s$, and let
+each $\phi\in\Phi_s$ evaluate on profile $U$ to \textit{sat}, \textit{viol} or
+\textit{unk}. Then
+\begin{equation}
+E(U,s)=
+\begin{cases}
+\text{Insufficient Info.}, & \Phi_s=\emptyset,\\
+\text{Ineligible}, & \exists\phi\in\Phi_s:\phi(U)=\textit{viol},\\
+\text{Eligible}, & \forall\phi\in\Phi_s:\phi(U)=\textit{sat},\\
+\text{Insufficient Info.}, & \text{otherwise}.
+\end{cases}
+\label{eq:e}
+\end{equation}
+$E$ is implemented by deterministic rules. \textit{Eligible} means only that
+every \emph{encoded} mandatory condition holds; it is not an official
+determination, and a condition missing from the rule record cannot be protected
+by (\ref{eq:e}). The first branch matters: a scheme with no encoded conditions
+abstains rather than returning \textit{Eligible}, which is the behaviour
+reported in Section~\ref{sec:audit}.
+
+\begin{theorem}[One-sided eligibility error]\label{thm:onesided}
+Assume every $\phi\in\Phi_s$ correctly encodes the corresponding policy
+condition, and every $\phi(U)$ is computed from facts correctly read from $U$.
+Then (i) $E(U,s)=\text{Eligible}$ implies the applicant satisfies every
+mandatory condition of $s$; (ii) if a fact required by some $\phi$ is absent
+from $U$, then $E(U,s)\neq\text{Eligible}$; and (iii) every attainable error is
+an abstention, that is, a transition to \textit{Insufficient Information},
+never a false \textit{Eligible} or a false \textit{Ineligible}.
+\end{theorem}
+\noindent\emph{Proof.} (i) By (\ref{eq:e}), \textit{Eligible} requires
+$\phi(U)=\textit{sat}$ for all $\phi\in\Phi_s$; under correct encoding and
+extraction, \textit{sat} means the policy condition holds. (ii) An absent fact
+gives $\phi(U)=\textit{unk}\neq\textit{sat}$, so the last branch applies; there
+is no default-to-satisfied rule. (iii) A false \textit{Ineligible} would require
+some $\phi(U)=\textit{viol}$ that is wrong, which correct extraction excludes,
+and a false \textit{Eligible} is excluded by (i). \hfill$\square$
+
+The theorem is a property of the engine, not of the system: it holds only if
+the rules are right. Section~\ref{sec:audit} measures that precondition, and it
+is where the residual risk lies.
+
+\subsection{Explanation and partial rule checks}
+Retrieved records and assessments are passed to a language model for
+explanation. ADIP shows why partial checks are disclosed: the scheme sets
+monthly income tiers for full and partial assistance and also requires
+citizenship, Aadhaar, a disability certificate of at least 40\% and no
+same-purpose assistance in three years \cite{adippdf}. The prototype
+checks income and disability only, so it states the tier and lists the rest as
+unverified---the intended behaviour of (\ref{eq:e}) under partial encoding.
+
+\section{Evaluation Method}
+
+\subsection{Benchmarks}
+All four evaluation sets were created within the project. Queries were generated
+with AI assistance and were not collected from users. Eligibility labels have no
+independent adjudication or agreement statistic. Eligibility accuracy uses
+fixture version v2; a later v3 incorporates documented changes made with
+knowledge of expected labels and is used only for regression. The sets are: 270
+English retrieval queries (245 single-, 15 multi-relevant, 10 out-of-scope); 24
+Hindi/code-mixed queries (20 Latin script, 4 Devanagari); 133 eligibility cases
+over 49 schemes (52 eligible, 64 ineligible, 17 insufficient); and 88 RAG
+prompts spanning eligibility, benefits, documents, process, discovery,
+incomplete, state, out-of-scope, multilingual and adversarial categories.
+
+\subsection{Query style}
+A claim that a retrieval benchmark measures discovery requires saying what the
+queries contain. We classify each in-scope query mechanically: a query is
+\emph{name-containing} if it contains the target scheme's full label, a
+parenthesised acronym, or any single distinctive token of at least five
+characters, where distinctive tokens are alphabetic words of the label and its
+expansion excluding a fixed list of generic programme and category words; it is
+\emph{name-free} otherwise. The classifier is one released script, and the
+per-query labels are stored with the benchmark, so the split can be re-derived
+without judgement calls. The name-free set is conservative: a query that
+mentions any distinctive word of the label is excluded even if the user
+plainly does not know the scheme.
+
+\subsection{Baselines, metrics and tests}
+Retrieval compares dense search; a BM25 baseline over names, descriptions,
+benefits and eligibility text; the runtime BM25 branch with aliases and
+expansion; and the hybrid. We report Top-1 accuracy, Hit@3 and mean reciprocal
+rank (MRR) over the 260 in-scope queries, with exact McNemar tests on paired
+per-query outcomes and Wilson 95\% intervals. The tests are exploratory and
+unadjusted. Eligibility is reported as three-class accuracy, per-class
+precision, recall and F1, \emph{coverage} (share of cases receiving
+\textit{Eligible} or \textit{Ineligible}) and agreement on decided cases.
+
+\subsection{Integration and robustness checks}
+(i) A rule harness probes each encoded condition with a satisfying value, a
+violating value and a missing attribute, and deletes one attribute at a time
+from each rule set. (ii) An offline replay of the 133 v3 profiles mimics the
+chat route with lexical retrieval only: the query is the profile narrative plus
+a generic question that does not name the scheme; BM25 with aliases returns
+eight candidates, the engine assesses them, and they are reranked by status
+before the top three are kept. (iii) Several production replays used synthetic
+profiles and recorded HTTP status, latency and target assessment. (iv) The 88
+archived answers received automated checks and a coauthor review of selected
+failures. (v) A simulated follow-up experiment hides one to three mandatory
+attributes of correctly decided cases and counts the questions a policy needs
+before the engine decides.
+
+\section{Results}
+
+\subsection{Retrieval (RQ1)}
+\begin{table}[t]
+\centering
+\caption{English retrieval by query style, 260 in-scope queries. Name-free
+queries contain no distinctive word from the target's label. Brackets: Wilson
+95\% intervals.}
+\label{tab:split}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Style / Method & Top-1 (\%) & Hit@3 (\%) & MRR \\
+\midrule
+\multicolumn{1}{@{}l}{\emph{Name-free} ($n=198$)} & & & \\
+\quad Dense  & 74.24 [67.7, 79.8] & 90.40 [85.5, 93.8] & 0.827 \\
+\quad BM25   & 84.85 [79.2, 89.2] & 95.45 [91.6, 97.6] & 0.900 \\
+\quad Hybrid & \textbf{88.38} [83.2, 92.1] & \textbf{98.48} [95.6, 99.5] & \textbf{0.934} \\
+\addlinespace
+\multicolumn{1}{@{}l}{\emph{Name-containing} ($n=62$)} & & & \\
+\quad Dense  & 90.32 [80.5, 95.5] & 100.00 [94.2, 100.0] & 0.949 \\
+\quad BM25   & \textbf{93.55} [84.6, 97.5] & 98.39 [91.4, 99.7] & 0.964 \\
+\quad Hybrid & \textbf{93.55} [84.6, 97.5] & \textbf{100.00} [94.2, 100.0] & \textbf{0.965} \\
+\addlinespace
+\multicolumn{1}{@{}l}{\emph{All in-scope} ($n=260$)} & & & \\
+\quad Dense  & 78.08 [72.7, 82.7] & 92.69 [88.9, 95.3] & 0.856 \\
+\quad BM25   & 86.92 [82.3, 90.5] & 96.15 [93.1, 97.9] & 0.915 \\
+\quad Hybrid & \textbf{89.62} [85.3, 92.8] & \textbf{98.85} [96.7, 99.6] & \textbf{0.941} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:split} reports the three systems overall and by query style.
+Overall, lexical ranking is a strong baseline. Hybrid reaches 89.62\% Top-1 and
+98.85\% Hit@3 against 78.08\% and 92.69\% for dense and 86.92\% and 96.15\% for
+BM25. Against dense, hybrid had 43 Top-1 wins to 13 losses ($p=0.000073$);
+against BM25 the Top-1 difference is not established ($p=0.311$) and the Hit@3
+difference is 2.69 points ($p=0.039$). Read alone, this replicates the familiar
+result that a lexical baseline is hard to beat on a small corpus.
+
+The split is the substantive finding. On the 198 name-free queries---the form a
+citizen uses when the programme is unknown to them---hybrid improves Top-1 by
+14.14 points over dense (38 wins, 10 losses, $p=0.000062$) and Hit@3 by 8.08
+points. Against BM25 the same subset gives +3.53 Top-1 ($p=0.281$) and +3.03
+Hit@3 (7 wins, 1 loss, $p=0.070$); with so few discordant pairs we read the BM25
+gap as suggestive rather than established. On the 62 name-containing queries
+the picture inverts: dense is competitive, and hybrid and BM25 are identical on
+Top-1. Fusion therefore earns its cost precisely where the input does not
+contain the answer.
+
+Two limits apply. The name-free queries are authored against a known target and
+are not free-text user logs, so the result establishes a difference between
+query styles, not open-ended discovery. The fusion weights and candidate depth
+were fixed in configuration and cannot be documented, so the hybrid figures may
+be optimistic.
+
+On the 24 Hindi and code-mixed queries, dense retrieval reaches 41.67\% Top-1
+and 14/24 Hit@3, plain BM25 50.00\% and 16/24, and the bridged BM25 75.00\% and
+22/24 (Devanagari 1/4 to 4/4); hybrid adds nothing over the bridged baseline.
+The bridge appends selected English equivalents as a curated lookup rather than
+a translation model, and the set is too small to support a general multilingual
+claim.
+
+\subsection{Eligibility (RQ2)}
+The engine matched 120/133 labels (90.23\%; 95\% interval 84.0--94.2\%;
+Table~\ref{tab:elig}). Majority-class prediction gives 48.12\% accuracy and
+always abstaining 12.78\%. Coverage
+was 103/133 (77.44\%), and all 103 decided cases matched their labels (Wilson
+lower bound 96.4\%). All 13 mismatches were abstentions: 10 labelled
+\textit{Eligible} and 3 labelled \textit{Ineligible}. The cost of caution falls
+on eligible cases, about one in five of which received no affirmative answer.
+No false \textit{Eligible} occurred, consistent with
+Theorem~\ref{thm:onesided} but not a safety guarantee, because a rule may be
+wrongly encoded.
+
+\begin{table}[t]
+\centering
+\caption{Eligibility on 133 v2 cases. Columns are predicted classes.}
+\label{tab:elig}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Label ($n$) & E & I & U & Prec. & Rec. & F1 \\
+\midrule
+Eligible (52) & 42 & 0 & 10 & 100.00 & 80.77 & 89.36 \\
+Ineligible (64) & 0 & 61 & 3 & 100.00 & 95.31 & 97.60 \\
+Insufficient (17) & 0 & 0 & 17 & 56.67 & 100.00 & 72.34 \\
+\midrule
+\multicolumn{4}{@{}l}{Macro average} & 85.56 & 92.03 & 86.43 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Rule-layer audit}\label{sec:audit}
+The 133 cases cover exactly the 49 curated rule sets; the other 63 records have
+auto-derived rules (53) or none (10) and are not benchmarked. A code audit found
+that the ten empty rule sets, including Antyodaya Anna Yojana and the
+food-security scheme, were being returned as \textit{Eligible} to every
+profile. Under (\ref{eq:e}) an empty set must abstain, so the evaluator was
+corrected to return \textit{Insufficient Information}, a regression test now
+encodes that expectation, and all ten abstain. The published 133-case
+benchmark is unchanged at 120/133, because it contains no empty rule set.
+
+The rule harness generates three probes per condition: a satisfying value, a
+violating value and a missing attribute. Across the 247 conditions of the 102
+rule sets that have conditions, 725 probes returned the expected state and none
+failed; 246 single-attribute deletions from individual rule sets also behaved
+as specified. These show that the implementation is consistent with its encoded
+rules; they cannot show that the rules match policy.
+
+\subsection{Follow-up questions}
+Hiding one to three mandatory attributes of correctly decided cases, a policy
+that asks first about the attribute that most often disqualifies needed on
+average 1.12, 1.78 and 2.38 questions for one, two and three hidden attributes,
+against 1, 1.49 and 1.95 for an oracle. Every simulated session ended in the
+benchmark label when answers were truthful. If a fifth of attributes are
+answered ``don't know'', 79\%, 73\% and 65\% of sessions still reach a decision.
+Answers come from the benchmark profiles, so this is a simulation, not a user
+study.
+
+\subsection{Combined and deployed behaviour (RQ3)}
+In the offline replay on v3 profiles with lexical retrieval only, the eligible
+target was in the top three for 43 of 52 profiles before status reranking and
+47 of 52 after it; the 47 were already in the eight-candidate pool, so the
+reranker orders them rather than recovering them. When the query also named the
+scheme, the target was in the top three for all 133 profiles, so the 9-profile
+gap measures the cost of dropping the name. The replay uses revised fixtures
+and is not held out.
+
+In the archived 88-answer run, all six Hindi and Hinglish prompts retrieved no
+relevant scheme and all six answers stated that no information was available,
+consistent with the English-only embedder. In a sequential production replay
+using synthetic profiles, 101 of 110 attempted requests returned HTTP~200 with
+whole-request medians of 8.43~s; queries appended the expected scheme name and
+the vector service was unavailable, so retrieval used the lexical fallback and
+the 101/101 presence of the named target says nothing about open-ended
+retrieval. An assessment was returned for 99 of the 101 responses and matched
+the project label for 97. Rate limits and provider errors interrupted the
+remaining requests; no provider outage was forced.
+
+\subsection{Generated answers}
+Of the 88 archived answers, 59 contained citation markers and 27 included an
+official URL. The flagged numeric mentions traced to the query or to stored
+scheme text, so they were not fabricated, but this reconstruction is weaker than
+checking the passages supplied at generation time, which were not archived.
+External checks against official pages found differences in thresholds,
+beneficiary categories and dates, and several links had migrated. In one answer
+the model disclosed retrieved records after refusing a request for system
+instructions. Four coauthors read all 88 answers and agreed on the failure cases
+in Table~\ref{tab:fail}; an earlier rating round produced negative inter-rater
+agreement, so we do not report these readings as a measurement of groundedness.
+
+With retrieval, profile and generation settings fixed, we varied only whether
+computed assessments were placed in the prompt. Across seven single-run pairs
+the direction was concordant: with assessments, the PM-KISAN answer noted that
+taxpayer status remained unresolved, whereas the ablated version invited
+application and introduced an unsupported land threshold; ADIP and RVY pairs
+also contained unsupported detail. Seven pairs cannot estimate an effect.
+
+\subsection{Latency}
+Rule evaluation takes 0.038~ms on average (0.102~ms P95) across the 133 cases,
+dense retrieval 30.7~ms and hybrid retrieval 374.3~ms (598~ms P95) over 270
+queries, and a complete response 9.59~s (14.60~s P95) over 88 requests. Stage
+traces were not recorded for live requests, so we do not apportion the
+remainder between network and generation; the deterministic stages are
+evidently not the cost.
+
+\section{Failure Analysis and Design Lessons}
+
+\begin{table}[t]
+\centering
+\caption{Observed failures and status. ``Local'' means covered by a local
+regression test; production verification is not claimed.}
+\label{tab:fail}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{0.60\columnwidth}p{0.34\columnwidth}@{}}
+\toprule
+Observation & Status / design requirement \\
+\midrule
+Monthly income led to a false ADIP approval & Local; extract amount with its period \\
+Annual ceiling applied to monthly income & Local; store units in rules \\
+DAY-NULM Eligible without a poverty check & Local; now abstains \\
+No encoded conditions returned Eligible & Fixed; empty sets abstain \\
+Hindi and Hinglish retrieved no scheme & Open; multilingual embedder \\
+Injection refused, then records disclosed & Open; check refusal output \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:fail} shows that the main risks were not captured by component
+accuracy. First, a rule is only as good as its encoding: the three-valued
+definition in (\ref{eq:e}) cannot protect against a wrong unit or an omitted
+condition, and the empty-rule defect is the limiting case. Second, a correct
+verdict can be followed by an incorrect explanation, as the ADIP tiers show.
+Third, deployment can silently change the evaluated system, as the lexical
+fallback and unavailable vector service did. An abstention policy must therefore
+be paired with a rule-provenance audit: Theorem~\ref{thm:onesided} is worth
+exactly as much as the correspondence between $\Phi_s$ and the published scheme.
+
+\section{Limitations and Ethics}
+
+\textbf{Construct validity.} Queries and labels are project-authored,
+AI-assisted and target known schemes; there is no independent held-out set, user
+study or multi-turn evaluation, and the name-free split is a property of the
+text, not of user intent. \textbf{Internal validity.} Fixtures were revised
+during development, the ablation is single-run and production replays are
+incomplete. \textbf{Answer validity.} No independent rating exists and the
+generation-time passages were not archived. \textbf{Reproducibility.} Scripts,
+fixtures, per-query rankings and the rule harness are released with the paper;
+the environment lock is incomplete. \textbf{Temporal validity.} Scheme rules
+change; the ADIP materials run only through March 2026 \cite{adippdf}.
+
+Income, disability, caste and family details are sensitive. Deployment would
+require data minimization, clear retention practice, access protection,
+fairness assessment and links to current official sources. SchemeSaathi is a
+discovery prototype, not an eligibility authority.
+
+\section{Conclusion and Future Work}
+
+Separating retrieval, eligibility and explanation made the prototype's
+strengths and failures visible. Hybrid ranking clearly exceeded dense retrieval
+on queries that do not name the scheme, while its advantage over lexical
+baselines on the same subset is small and only suggestive; on name-bearing
+queries it disappears. The rule engine's disagreements were all abstentions, a
+direction that follows from the three-valued definition rather than from luck,
+while the audit found the defect the definition alone could not prevent.
+Priorities are an independently authored open-ended benchmark with adjudicated
+labels, independent answer raters, unit-aware rules with per-condition
+provenance, and studies with intended users, including Hindi speakers.
+
+\section*{Acknowledgment}
+The authors used OpenAI GPT-6.2 Astra and Anthropic Claude Sonnet 5.5 in
+preparing this manuscript. AI tools assisted with query generation, analysis
+scripts, drafting and revising text, tables and the figure. The authors
+reviewed the manuscript and are responsible for its content.
+
+{\footnotesize
+\setlength{\itemsep}{0pt}
+\begin{thebibliography}{99}
+\bibitem{myfaq} National e-Governance Division, ``myScheme: Frequently asked
+questions.'' [Online]. Available: \url{https://www.myscheme.gov.in/faqs}.
+Accessed Dec. 2026.
+\bibitem{rag} P. Lewis \emph{et al.}, ``Retrieval-augmented generation for
+knowledge-intensive NLP tasks,'' in \emph{Adv. Neural Inf. Process. Syst.},
+vol. 33, 2020, pp. 9459--9474.
+\bibitem{hci} C. C. R \emph{et al.}, ``First impressions from comparing
+form-based and conversational interfaces for public service access in India,''
+in \emph{Proc. 4th Workshop Bridging Human-Computer Interaction and Natural
+Language Processing}, 2025, pp. 60--71.
+\bibitem{dpr} V. Karpukhin \emph{et al.}, ``Dense passage retrieval for
+open-domain question answering,'' in \emph{Proc. EMNLP}, 2020,
+pp. 6769--6781.
+\bibitem{bm25} S. Robertson and H. Zaragoza, ``The probabilistic relevance
+framework: BM25 and beyond,'' \emph{Found. Trends Inf. Retr.}, vol. 3, no. 4,
+pp. 333--389, 2009.
+\bibitem{rrf} G. V. Cormack, C. L. A. Clarke, and S. B\"{u}ttcher,
+``Reciprocal rank fusion outperforms Condorcet and individual rank learning
+methods,'' in \emph{Proc. 32nd Int. ACM SIGIR Conf.}, 2009, pp. 758--759.
+\bibitem{ragas} S. Es, J. James, L. Espinosa Anke, and S. Schockaert,
+``RAGAs: Automated evaluation of retrieval augmented generation,'' in
+\emph{Proc. EACL: System Demonstrations}, 2024, pp. 150--158.
+\bibitem{ares} J. Saad-Falcon, O. Khattab, C. Potts, and M. Zaharia, ``ARES:
+An automated evaluation framework for retrieval-augmented generation
+systems,'' in \emph{Proc. NAACL-HLT}, 2024, pp. 338--354.
+\bibitem{miracl} X. Zhang \emph{et al.}, ``MIRACL: A multilingual retrieval
+dataset covering 18 diverse languages,'' \emph{Trans. Assoc. Comput.
+Linguistics}, vol. 11, pp. 1114--1131, 2023.
+\bibitem{indic} P. Prasanjith, P. B. More, A. Kunchukuttan, and R. Dabre,
+``IndicRAGSuite: Large-scale datasets and a benchmark for Indian language RAG
+systems,'' 2025, arXiv:2506.01615.
+\bibitem{sara} N. Holzenberger, A. Blair-Stanek, and B. Van Durme, ``A dataset
+for statutory reasoning in tax law entailment and question answering,'' 2020,
+arXiv:2005.05257.
+\bibitem{rac} A. Kennan, L. Singh, A. G. Guevara, M. Ahmed, and J. Goodman,
+``AI-powered rules as code: Experiments with public benefits policy,'' Digital
+Government Hub, 2025. [Online]. Available:
+\url{https://digitalgovernmenthub.org/publications/ai-powered-rules-as-code-experiments-with-public-benefits-policy/}.
+Accessed Dec. 2026.
+\bibitem{selective} Y. Geifman and R. El-Yaniv, ``Selective classification for
+deep neural networks,'' in \emph{Adv. Neural Inf. Process. Syst.}, vol. 30,
+2017.
+\bibitem{adippdf} Department of Empowerment of Persons with Disabilities,
+``Scheme of assistance to persons with disabilities for purchase/fitting of
+aids/appliances (ADIP),'' revised scheme, 2024. [Online]. Available:
+\url{https://adip.depwd.gov.in/files/ADIP_English.pdf}. Accessed Dec. 2026.
+\end{thebibliography}}
+
+\end{document}

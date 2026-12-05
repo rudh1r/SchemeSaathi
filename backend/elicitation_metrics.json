@@ -1,0 +1,1893 @@
+{
+  "meta": {
+    "generated_at": "2026-11-24T06:29:57.307Z",
+    "dataset": "eligibility_test_cases_v2.json",
+    "seed": 7,
+    "reps": 30,
+    "folds": 5,
+    "source_cases": 103,
+    "excluded_undecided_sessions_skipped": 1487,
+    "note": "Hidden values are the benchmark profile values; attributes absent from the benchmark profile are treated as unanswerable."
+  },
+  "baseline": {
+    "rules_source": "attachRules (service.js)",
+    "cases": 133,
+    "evaluated": 133,
+    "skipped": 0,
+    "correct": 120,
+    "accuracy_pct": 90.23,
+    "abstentions": 13,
+    "false_eligible": 0,
+    "false_ineligible": 0
+  },
+  "results": [
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0,
+      "policy": "rule_order",
+      "sessions": 2022,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 1.05,
+      "mean_questions_ci95": [
+        1.02,
+        1.1
+      ],
+      "mean_questions_ineligible": 1.13,
+      "mean_questions_eligible": 1,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0,
+      "policy": "random",
+      "sessions": 2022,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 1.14,
+      "mean_questions_ci95": [
+        1.09,
+        1.19
+      ],
+      "mean_questions_ineligible": 1.3,
+      "mean_questions_eligible": 1.03,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.09,
+        "ci95": [
+          0.03,
+          0.14
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.17,
+        "ci95": [
+          0.03,
+          0.3
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0,
+      "policy": "violation_prior",
+      "sessions": 2022,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 1.12,
+      "mean_questions_ci95": [
+        1.04,
+        1.21
+      ],
+      "mean_questions_ineligible": 1.24,
+      "mean_questions_eligible": 1.04,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.07,
+        "ci95": [
+          -0.02,
+          0.17
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.11,
+        "ci95": [
+          -0.1,
+          0.33
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.1,
+      "policy": "rule_order",
+      "sessions": 2022,
+      "resolution_rate_pct": 89.61,
+      "resolution_rate_ci95": [
+        88.46,
+        90.83
+      ],
+      "mean_questions": 1.07,
+      "mean_questions_ci95": [
+        1.04,
+        1.11
+      ],
+      "mean_questions_ineligible": 1.17,
+      "mean_questions_eligible": 1,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.1,
+      "policy": "random",
+      "sessions": 2022,
+      "resolution_rate_pct": 89.61,
+      "resolution_rate_ci95": [
+        88.33,
+        90.92
+      ],
+      "mean_questions": 1.14,
+      "mean_questions_ci95": [
+        1.09,
+        1.19
+      ],
+      "mean_questions_ineligible": 1.3,
+      "mean_questions_eligible": 1.03,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.07,
+        "ci95": [
+          0.03,
+          0.12
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.14,
+        "ci95": [
+          0.03,
+          0.25
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.1,
+      "policy": "violation_prior",
+      "sessions": 2022,
+      "resolution_rate_pct": 89.61,
+      "resolution_rate_ci95": [
+        88.42,
+        90.87
+      ],
+      "mean_questions": 1.13,
+      "mean_questions_ci95": [
+        1.05,
+        1.21
+      ],
+      "mean_questions_ineligible": 1.27,
+      "mean_questions_eligible": 1.04,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.06,
+        "ci95": [
+          -0.02,
+          0.15
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.1,
+        "ci95": [
+          -0.09,
+          0.33
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.2,
+      "policy": "rule_order",
+      "sessions": 2022,
+      "resolution_rate_pct": 79.18,
+      "resolution_rate_ci95": [
+        77.43,
+        80.93
+      ],
+      "mean_questions": 1.09,
+      "mean_questions_ci95": [
+        1.06,
+        1.14
+      ],
+      "mean_questions_ineligible": 1.22,
+      "mean_questions_eligible": 1.01,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.2,
+      "policy": "random",
+      "sessions": 2022,
+      "resolution_rate_pct": 79.18,
+      "resolution_rate_ci95": [
+        77.44,
+        80.92
+      ],
+      "mean_questions": 1.16,
+      "mean_questions_ci95": [
+        1.1,
+        1.23
+      ],
+      "mean_questions_ineligible": 1.35,
+      "mean_questions_eligible": 1.05,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.07,
+        "ci95": [
+          0.03,
+          0.11
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.13,
+        "ci95": [
+          0.02,
+          0.24
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.2,
+      "policy": "violation_prior",
+      "sessions": 2022,
+      "resolution_rate_pct": 79.18,
+      "resolution_rate_ci95": [
+        77.66,
+        80.89
+      ],
+      "mean_questions": 1.14,
+      "mean_questions_ci95": [
+        1.07,
+        1.24
+      ],
+      "mean_questions_ineligible": 1.3,
+      "mean_questions_eligible": 1.05,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.05,
+        "ci95": [
+          -0.01,
+          0.14
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.08,
+        "ci95": [
+          -0.07,
+          0.25
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.3,
+      "policy": "rule_order",
+      "sessions": 2022,
+      "resolution_rate_pct": 68.69,
+      "resolution_rate_ci95": [
+        67.07,
+        70.33
+      ],
+      "mean_questions": 1.12,
+      "mean_questions_ci95": [
+        1.07,
+        1.17
+      ],
+      "mean_questions_ineligible": 1.27,
+      "mean_questions_eligible": 1.02,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.3,
+      "policy": "random",
+      "sessions": 2022,
+      "resolution_rate_pct": 68.69,
+      "resolution_rate_ci95": [
+        67.04,
+        70.46
+      ],
+      "mean_questions": 1.17,
+      "mean_questions_ci95": [
+        1.11,
+        1.23
+      ],
+      "mean_questions_ineligible": 1.35,
+      "mean_questions_eligible": 1.05,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.05,
+        "ci95": [
+          0.02,
+          0.08
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.08,
+        "ci95": [
+          0.01,
+          0.15
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 1,
+      "dont_know_rate": 0.3,
+      "policy": "violation_prior",
+      "sessions": 2022,
+      "resolution_rate_pct": 68.69,
+      "resolution_rate_ci95": [
+        67.18,
+        70.39
+      ],
+      "mean_questions": 1.17,
+      "mean_questions_ci95": [
+        1.09,
+        1.26
+      ],
+      "mean_questions_ineligible": 1.35,
+      "mean_questions_eligible": 1.05,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.05,
+        "ci95": [
+          -0.01,
+          0.11
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.08,
+        "ci95": [
+          -0.06,
+          0.24
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0,
+      "policy": "rule_order",
+      "sessions": 2426,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 1.81,
+      "mean_questions_ci95": [
+        1.72,
+        1.92
+      ],
+      "mean_questions_ineligible": 1.67,
+      "mean_questions_eligible": 1.97,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1.49
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0,
+      "policy": "random",
+      "sessions": 2426,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 1.87,
+      "mean_questions_ci95": [
+        1.8,
+        1.95
+      ],
+      "mean_questions_ineligible": 1.76,
+      "mean_questions_eligible": 2,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1.49,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.06,
+        "ci95": [
+          -0.02,
+          0.15
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.09,
+        "ci95": [
+          -0.07,
+          0.25
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0,
+      "policy": "violation_prior",
+      "sessions": 2426,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 1.78,
+      "mean_questions_ci95": [
+        1.66,
+        1.92
+      ],
+      "mean_questions_ineligible": 1.59,
+      "mean_questions_eligible": 2,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1.49,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.03,
+        "ci95": [
+          -0.19,
+          0.14
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.08,
+        "ci95": [
+          -0.42,
+          0.24
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.1,
+      "policy": "rule_order",
+      "sessions": 2426,
+      "resolution_rate_pct": 86.69,
+      "resolution_rate_ci95": [
+        85.05,
+        88.42
+      ],
+      "mean_questions": 1.86,
+      "mean_questions_ci95": [
+        1.77,
+        1.95
+      ],
+      "mean_questions_ineligible": 1.75,
+      "mean_questions_eligible": 1.97,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.1,
+      "policy": "random",
+      "sessions": 2426,
+      "resolution_rate_pct": 86.48,
+      "resolution_rate_ci95": [
+        84.61,
+        88.36
+      ],
+      "mean_questions": 1.91,
+      "mean_questions_ci95": [
+        1.84,
+        1.98
+      ],
+      "mean_questions_ineligible": 1.83,
+      "mean_questions_eligible": 2,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.05,
+        "ci95": [
+          -0.02,
+          0.13
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.08,
+        "ci95": [
+          -0.05,
+          0.21
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.1,
+      "policy": "violation_prior",
+      "sessions": 2426,
+      "resolution_rate_pct": 86.4,
+      "resolution_rate_ci95": [
+        84.47,
+        88.27
+      ],
+      "mean_questions": 1.84,
+      "mean_questions_ci95": [
+        1.73,
+        1.97
+      ],
+      "mean_questions_ineligible": 1.7,
+      "mean_questions_eligible": 2.01,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.01,
+        "ci95": [
+          -0.17,
+          0.14
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.05,
+        "ci95": [
+          -0.34,
+          0.24
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.2,
+      "policy": "rule_order",
+      "sessions": 2426,
+      "resolution_rate_pct": 72.55,
+      "resolution_rate_ci95": [
+        70,
+        74.89
+      ],
+      "mean_questions": 1.91,
+      "mean_questions_ci95": [
+        1.82,
+        2.01
+      ],
+      "mean_questions_ineligible": 1.85,
+      "mean_questions_eligible": 1.98,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.2,
+      "policy": "random",
+      "sessions": 2426,
+      "resolution_rate_pct": 71.6,
+      "resolution_rate_ci95": [
+        69.34,
+        73.88
+      ],
+      "mean_questions": 1.98,
+      "mean_questions_ci95": [
+        1.89,
+        2.06
+      ],
+      "mean_questions_ineligible": 1.95,
+      "mean_questions_eligible": 2.01,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.07,
+        "ci95": [
+          -0.01,
+          0.14
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.11,
+        "ci95": [
+          -0.03,
+          0.24
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.2,
+      "policy": "violation_prior",
+      "sessions": 2426,
+      "resolution_rate_pct": 72.09,
+      "resolution_rate_ci95": [
+        69.76,
+        74.34
+      ],
+      "mean_questions": 1.9,
+      "mean_questions_ci95": [
+        1.8,
+        2.03
+      ],
+      "mean_questions_ineligible": 1.8,
+      "mean_questions_eligible": 2.01,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.01,
+        "ci95": [
+          -0.16,
+          0.13
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.04,
+        "ci95": [
+          -0.32,
+          0.22
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.3,
+      "policy": "rule_order",
+      "sessions": 2426,
+      "resolution_rate_pct": 61.79,
+      "resolution_rate_ci95": [
+        59.09,
+        64.27
+      ],
+      "mean_questions": 1.97,
+      "mean_questions_ci95": [
+        1.88,
+        2.08
+      ],
+      "mean_questions_ineligible": 1.95,
+      "mean_questions_eligible": 1.99,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.3,
+      "policy": "random",
+      "sessions": 2426,
+      "resolution_rate_pct": 62.53,
+      "resolution_rate_ci95": [
+        59.67,
+        65.37
+      ],
+      "mean_questions": 2.01,
+      "mean_questions_ci95": [
+        1.91,
+        2.12
+      ],
+      "mean_questions_ineligible": 2,
+      "mean_questions_eligible": 2.01,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": 0.04,
+        "ci95": [
+          -0.02,
+          0.1
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": 0.05,
+        "ci95": [
+          -0.07,
+          0.17
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 2,
+      "dont_know_rate": 0.3,
+      "policy": "violation_prior",
+      "sessions": 2426,
+      "resolution_rate_pct": 62.65,
+      "resolution_rate_ci95": [
+        60.07,
+        65.29
+      ],
+      "mean_questions": 1.94,
+      "mean_questions_ci95": [
+        1.83,
+        2.08
+      ],
+      "mean_questions_ineligible": 1.88,
+      "mean_questions_eligible": 2.01,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.03,
+        "ci95": [
+          -0.17,
+          0.09
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.07,
+        "ci95": [
+          -0.32,
+          0.15
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0,
+      "policy": "rule_order",
+      "sessions": 1565,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 2.66,
+      "mean_questions_ci95": [
+        2.44,
+        2.89
+      ],
+      "mean_questions_ineligible": 2.43,
+      "mean_questions_eligible": 2.96,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1.95
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0,
+      "policy": "random",
+      "sessions": 1565,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 2.64,
+      "mean_questions_ci95": [
+        2.46,
+        2.8
+      ],
+      "mean_questions_ineligible": 2.33,
+      "mean_questions_eligible": 3.02,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1.95,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.02,
+        "ci95": [
+          -0.22,
+          0.14
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.1,
+        "ci95": [
+          -0.43,
+          0.21
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0,
+      "policy": "violation_prior",
+      "sessions": 1565,
+      "resolution_rate_pct": 100,
+      "resolution_rate_ci95": [
+        100,
+        100
+      ],
+      "mean_questions": 2.38,
+      "mean_questions_ci95": [
+        2.16,
+        2.58
+      ],
+      "mean_questions_ineligible": 1.85,
+      "mean_questions_eligible": 3.04,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "oracle_mean_questions": 1.95,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.29,
+        "ci95": [
+          -0.61,
+          0
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.58,
+        "ci95": [
+          -1.12,
+          -0.01
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.1,
+      "policy": "rule_order",
+      "sessions": 1565,
+      "resolution_rate_pct": 84.09,
+      "resolution_rate_ci95": [
+        81.94,
+        86.22
+      ],
+      "mean_questions": 2.73,
+      "mean_questions_ci95": [
+        2.52,
+        2.95
+      ],
+      "mean_questions_ineligible": 2.53,
+      "mean_questions_eligible": 2.97,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.1,
+      "policy": "random",
+      "sessions": 1565,
+      "resolution_rate_pct": 84.09,
+      "resolution_rate_ci95": [
+        82.12,
+        86.22
+      ],
+      "mean_questions": 2.67,
+      "mean_questions_ci95": [
+        2.52,
+        2.84
+      ],
+      "mean_questions_ineligible": 2.39,
+      "mean_questions_eligible": 3.03,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.05,
+        "ci95": [
+          -0.24,
+          0.11
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.14,
+        "ci95": [
+          -0.45,
+          0.17
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.1,
+      "policy": "violation_prior",
+      "sessions": 1565,
+      "resolution_rate_pct": 84.28,
+      "resolution_rate_ci95": [
+        82.35,
+        86.23
+      ],
+      "mean_questions": 2.47,
+      "mean_questions_ci95": [
+        2.27,
+        2.66
+      ],
+      "mean_questions_ineligible": 2.01,
+      "mean_questions_eligible": 3.05,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.26,
+        "ci95": [
+          -0.57,
+          0.01
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.53,
+        "ci95": [
+          -1.03,
+          -0.08
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.2,
+      "policy": "rule_order",
+      "sessions": 1565,
+      "resolution_rate_pct": 65.18,
+      "resolution_rate_ci95": [
+        61.35,
+        69.05
+      ],
+      "mean_questions": 2.82,
+      "mean_questions_ci95": [
+        2.63,
+        3.03
+      ],
+      "mean_questions_ineligible": 2.68,
+      "mean_questions_eligible": 3,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.2,
+      "policy": "random",
+      "sessions": 1565,
+      "resolution_rate_pct": 65.69,
+      "resolution_rate_ci95": [
+        61.74,
+        69.57
+      ],
+      "mean_questions": 2.77,
+      "mean_questions_ci95": [
+        2.63,
+        2.92
+      ],
+      "mean_questions_ineligible": 2.55,
+      "mean_questions_eligible": 3.04,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.05,
+        "ci95": [
+          -0.21,
+          0.09
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.12,
+        "ci95": [
+          -0.38,
+          0.12
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.2,
+      "policy": "violation_prior",
+      "sessions": 1565,
+      "resolution_rate_pct": 66.65,
+      "resolution_rate_ci95": [
+        62.73,
+        70.73
+      ],
+      "mean_questions": 2.58,
+      "mean_questions_ci95": [
+        2.39,
+        2.77
+      ],
+      "mean_questions_ineligible": 2.2,
+      "mean_questions_eligible": 3.06,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.24,
+        "ci95": [
+          -0.51,
+          -0.01
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.48,
+        "ci95": [
+          -0.94,
+          -0.01
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.3,
+      "policy": "rule_order",
+      "sessions": 1565,
+      "resolution_rate_pct": 55.72,
+      "resolution_rate_ci95": [
+        51.17,
+        60.72
+      ],
+      "mean_questions": 2.86,
+      "mean_questions_ci95": [
+        2.69,
+        3.07
+      ],
+      "mean_questions_ineligible": 2.75,
+      "mean_questions_eligible": 3,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.3,
+      "policy": "random",
+      "sessions": 1565,
+      "resolution_rate_pct": 55.14,
+      "resolution_rate_ci95": [
+        50.53,
+        59.83
+      ],
+      "mean_questions": 2.82,
+      "mean_questions_ci95": [
+        2.66,
+        2.99
+      ],
+      "mean_questions_ineligible": 2.65,
+      "mean_questions_eligible": 3.04,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.04,
+        "ci95": [
+          -0.19,
+          0.1
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.11,
+        "ci95": [
+          -0.34,
+          0.13
+        ]
+      }
+    },
+    {
+      "hidden_attributes": 3,
+      "dont_know_rate": 0.3,
+      "policy": "violation_prior",
+      "sessions": 1565,
+      "resolution_rate_pct": 55.85,
+      "resolution_rate_ci95": [
+        51.86,
+        59.76
+      ],
+      "mean_questions": 2.68,
+      "mean_questions_ci95": [
+        2.53,
+        2.83
+      ],
+      "mean_questions_ineligible": 2.37,
+      "mean_questions_eligible": 3.07,
+      "mismatches_vs_ground_truth": 0,
+      "false_eligible": 0,
+      "false_ineligible": 0,
+      "paired_diff_vs_rule_order_all": {
+        "mean": -0.18,
+        "ci95": [
+          -0.39,
+          0.02
+        ]
+      },
+      "paired_diff_vs_rule_order_ineligible": {
+        "mean": -0.38,
+        "ci95": [
+          -0.77,
+          -0.04
+        ]
+      }
+    }
+  ],
+  "noisy_answers": [
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0,
+      "policy": "rule_order",
+      "sessions": 2022,
+      "mean_questions": 1.05,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0,
+      "policy": "random",
+      "sessions": 2022,
+      "mean_questions": 1.13,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0,
+      "policy": "violation_prior",
+      "sessions": 2022,
+      "mean_questions": 1.12,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0,
+      "policy": "rule_order+confirm",
+      "sessions": 2022,
+      "mean_questions": 1.44,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0,
+      "policy": "violation_prior+confirm",
+      "sessions": 2022,
+      "mean_questions": 1.51,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.05,
+      "policy": "rule_order",
+      "sessions": 2022,
+      "mean_questions": 1.06,
+      "wrong_decision_rate_pct": 1.78,
+      "wrong_decision_ci95": [
+        1.32,
+        2.3
+      ],
+      "false_eligible_sessions": 14,
+      "false_ineligible_sessions": 22,
+      "false_eligible_rate_among_ineligible_pct": 1.78,
+      "false_ineligible_rate_among_eligible_pct": 1.78,
+      "abstained_pct": 1.34
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.05,
+      "policy": "random",
+      "sessions": 2022,
+      "mean_questions": 1.14,
+      "wrong_decision_rate_pct": 1.78,
+      "wrong_decision_ci95": [
+        1.26,
+        2.32
+      ],
+      "false_eligible_sessions": 14,
+      "false_ineligible_sessions": 22,
+      "false_eligible_rate_among_ineligible_pct": 1.78,
+      "false_ineligible_rate_among_eligible_pct": 1.78,
+      "abstained_pct": 1.34
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.05,
+      "policy": "violation_prior",
+      "sessions": 2022,
+      "mean_questions": 1.13,
+      "wrong_decision_rate_pct": 1.78,
+      "wrong_decision_ci95": [
+        1.27,
+        2.34
+      ],
+      "false_eligible_sessions": 14,
+      "false_ineligible_sessions": 22,
+      "false_eligible_rate_among_ineligible_pct": 1.78,
+      "false_ineligible_rate_among_eligible_pct": 1.78,
+      "abstained_pct": 1.34
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.05,
+      "policy": "rule_order+confirm",
+      "sessions": 2022,
+      "mean_questions": 1.48,
+      "wrong_decision_rate_pct": 0.84,
+      "wrong_decision_ci95": [
+        0.43,
+        1.3
+      ],
+      "false_eligible_sessions": 16,
+      "false_ineligible_sessions": 1,
+      "false_eligible_rate_among_ineligible_pct": 2.04,
+      "false_ineligible_rate_among_eligible_pct": 0.08,
+      "abstained_pct": 1.34
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.05,
+      "policy": "violation_prior+confirm",
+      "sessions": 2022,
+      "mean_questions": 1.54,
+      "wrong_decision_rate_pct": 0.84,
+      "wrong_decision_ci95": [
+        0.43,
+        1.31
+      ],
+      "false_eligible_sessions": 16,
+      "false_ineligible_sessions": 1,
+      "false_eligible_rate_among_ineligible_pct": 2.04,
+      "false_ineligible_rate_among_eligible_pct": 0.08,
+      "abstained_pct": 1.34
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.1,
+      "policy": "rule_order",
+      "sessions": 2022,
+      "mean_questions": 1.06,
+      "wrong_decision_rate_pct": 4.2,
+      "wrong_decision_ci95": [
+        3.13,
+        5.45
+      ],
+      "false_eligible_sessions": 19,
+      "false_ineligible_sessions": 66,
+      "false_eligible_rate_among_ineligible_pct": 2.42,
+      "false_ineligible_rate_among_eligible_pct": 5.34,
+      "abstained_pct": 1.43
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.1,
+      "policy": "random",
+      "sessions": 2022,
+      "mean_questions": 1.14,
+      "wrong_decision_rate_pct": 4.2,
+      "wrong_decision_ci95": [
+        3.1,
+        5.42
+      ],
+      "false_eligible_sessions": 19,
+      "false_ineligible_sessions": 66,
+      "false_eligible_rate_among_ineligible_pct": 2.42,
+      "false_ineligible_rate_among_eligible_pct": 5.34,
+      "abstained_pct": 1.43
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.1,
+      "policy": "violation_prior",
+      "sessions": 2022,
+      "mean_questions": 1.13,
+      "wrong_decision_rate_pct": 4.2,
+      "wrong_decision_ci95": [
+        3.07,
+        5.46
+      ],
+      "false_eligible_sessions": 19,
+      "false_ineligible_sessions": 66,
+      "false_eligible_rate_among_ineligible_pct": 2.42,
+      "false_ineligible_rate_among_eligible_pct": 5.34,
+      "abstained_pct": 1.43
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.1,
+      "policy": "rule_order+confirm",
+      "sessions": 2022,
+      "mean_questions": 1.54,
+      "wrong_decision_rate_pct": 1.53,
+      "wrong_decision_ci95": [
+        0.83,
+        2.3
+      ],
+      "false_eligible_sessions": 21,
+      "false_ineligible_sessions": 10,
+      "false_eligible_rate_among_ineligible_pct": 2.68,
+      "false_ineligible_rate_among_eligible_pct": 0.81,
+      "abstained_pct": 1.63
+    },
+    {
+      "hidden_attributes": 1,
+      "misreport_probability": 0.1,
+      "policy": "violation_prior+confirm",
+      "sessions": 2022,
+      "mean_questions": 1.6,
+      "wrong_decision_rate_pct": 1.53,
+      "wrong_decision_ci95": [
+        0.86,
+        2.31
+      ],
+      "false_eligible_sessions": 21,
+      "false_ineligible_sessions": 10,
+      "false_eligible_rate_among_ineligible_pct": 2.68,
+      "false_ineligible_rate_among_eligible_pct": 0.81,
+      "abstained_pct": 1.63
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0,
+      "policy": "rule_order",
+      "sessions": 2426,
+      "mean_questions": 1.81,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0,
+      "policy": "random",
+      "sessions": 2426,
+      "mean_questions": 1.88,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0,
+      "policy": "violation_prior",
+      "sessions": 2426,
+      "mean_questions": 1.78,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0,
+      "policy": "rule_order+confirm",
+      "sessions": 2426,
+      "mean_questions": 2.37,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0,
+      "policy": "violation_prior+confirm",
+      "sessions": 2426,
+      "mean_questions": 2.35,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.05,
+      "policy": "rule_order",
+      "sessions": 2426,
+      "mean_questions": 1.81,
+      "wrong_decision_rate_pct": 2.72,
+      "wrong_decision_ci95": [
+        2.05,
+        3.4
+      ],
+      "false_eligible_sessions": 15,
+      "false_ineligible_sessions": 51,
+      "false_eligible_rate_among_ineligible_pct": 1.17,
+      "false_ineligible_rate_among_eligible_pct": 4.47,
+      "abstained_pct": 0.95
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.05,
+      "policy": "random",
+      "sessions": 2426,
+      "mean_questions": 1.87,
+      "wrong_decision_rate_pct": 2.8,
+      "wrong_decision_ci95": [
+        2.12,
+        3.52
+      ],
+      "false_eligible_sessions": 19,
+      "false_ineligible_sessions": 49,
+      "false_eligible_rate_among_ineligible_pct": 1.48,
+      "false_ineligible_rate_among_eligible_pct": 4.3,
+      "abstained_pct": 0.87
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.05,
+      "policy": "violation_prior",
+      "sessions": 2426,
+      "mean_questions": 1.79,
+      "wrong_decision_rate_pct": 2.51,
+      "wrong_decision_ci95": [
+        1.8,
+        3.25
+      ],
+      "false_eligible_sessions": 17,
+      "false_ineligible_sessions": 44,
+      "false_eligible_rate_among_ineligible_pct": 1.32,
+      "false_ineligible_rate_among_eligible_pct": 3.86,
+      "abstained_pct": 0.82
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.05,
+      "policy": "rule_order+confirm",
+      "sessions": 2426,
+      "mean_questions": 2.46,
+      "wrong_decision_rate_pct": 0.7,
+      "wrong_decision_ci95": [
+        0.41,
+        1.02
+      ],
+      "false_eligible_sessions": 16,
+      "false_ineligible_sessions": 1,
+      "false_eligible_rate_among_ineligible_pct": 1.24,
+      "false_ineligible_rate_among_eligible_pct": 0.09,
+      "abstained_pct": 0.99
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.05,
+      "policy": "violation_prior+confirm",
+      "sessions": 2426,
+      "mean_questions": 2.43,
+      "wrong_decision_rate_pct": 0.74,
+      "wrong_decision_ci95": [
+        0.32,
+        1.24
+      ],
+      "false_eligible_sessions": 18,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 1.4,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0.87
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.1,
+      "policy": "rule_order",
+      "sessions": 2426,
+      "mean_questions": 1.81,
+      "wrong_decision_rate_pct": 5.77,
+      "wrong_decision_ci95": [
+        4.64,
+        6.95
+      ],
+      "false_eligible_sessions": 42,
+      "false_ineligible_sessions": 98,
+      "false_eligible_rate_among_ineligible_pct": 3.27,
+      "false_ineligible_rate_among_eligible_pct": 8.6,
+      "abstained_pct": 1.57
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.1,
+      "policy": "random",
+      "sessions": 2426,
+      "mean_questions": 1.85,
+      "wrong_decision_rate_pct": 5.15,
+      "wrong_decision_ci95": [
+        4.21,
+        6.05
+      ],
+      "false_eligible_sessions": 31,
+      "false_ineligible_sessions": 94,
+      "false_eligible_rate_among_ineligible_pct": 2.41,
+      "false_ineligible_rate_among_eligible_pct": 8.25,
+      "abstained_pct": 1.36
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.1,
+      "policy": "violation_prior",
+      "sessions": 2426,
+      "mean_questions": 1.79,
+      "wrong_decision_rate_pct": 5.61,
+      "wrong_decision_ci95": [
+        4.44,
+        6.71
+      ],
+      "false_eligible_sessions": 39,
+      "false_ineligible_sessions": 97,
+      "false_eligible_rate_among_ineligible_pct": 3.03,
+      "false_ineligible_rate_among_eligible_pct": 8.51,
+      "abstained_pct": 1.77
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.1,
+      "policy": "rule_order+confirm",
+      "sessions": 2426,
+      "mean_questions": 2.54,
+      "wrong_decision_rate_pct": 2.35,
+      "wrong_decision_ci95": [
+        1.51,
+        3.29
+      ],
+      "false_eligible_sessions": 44,
+      "false_ineligible_sessions": 13,
+      "false_eligible_rate_among_ineligible_pct": 3.42,
+      "false_ineligible_rate_among_eligible_pct": 1.14,
+      "abstained_pct": 1.73
+    },
+    {
+      "hidden_attributes": 2,
+      "misreport_probability": 0.1,
+      "policy": "violation_prior+confirm",
+      "sessions": 2426,
+      "mean_questions": 2.51,
+      "wrong_decision_rate_pct": 2.43,
+      "wrong_decision_ci95": [
+        1.51,
+        3.39
+      ],
+      "false_eligible_sessions": 45,
+      "false_ineligible_sessions": 14,
+      "false_eligible_rate_among_ineligible_pct": 3.5,
+      "false_ineligible_rate_among_eligible_pct": 1.23,
+      "abstained_pct": 2.02
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0,
+      "policy": "rule_order",
+      "sessions": 1565,
+      "mean_questions": 2.66,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0,
+      "policy": "random",
+      "sessions": 1565,
+      "mean_questions": 2.58,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0,
+      "policy": "violation_prior",
+      "sessions": 1565,
+      "mean_questions": 2.38,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0,
+      "policy": "rule_order+confirm",
+      "sessions": 1565,
+      "mean_questions": 3.26,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0,
+      "policy": "violation_prior+confirm",
+      "sessions": 1565,
+      "mean_questions": 2.97,
+      "wrong_decision_rate_pct": 0,
+      "wrong_decision_ci95": [
+        0,
+        0
+      ],
+      "false_eligible_sessions": 0,
+      "false_ineligible_sessions": 0,
+      "false_eligible_rate_among_ineligible_pct": 0,
+      "false_ineligible_rate_among_eligible_pct": 0,
+      "abstained_pct": 0
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.05,
+      "policy": "rule_order",
+      "sessions": 1565,
+      "mean_questions": 2.63,
+      "wrong_decision_rate_pct": 3.64,
+      "wrong_decision_ci95": [
+        2.72,
+        4.69
+      ],
+      "false_eligible_sessions": 10,
+      "false_ineligible_sessions": 47,
+      "false_eligible_rate_among_ineligible_pct": 1.14,
+      "false_ineligible_rate_among_eligible_pct": 6.81,
+      "abstained_pct": 1.28
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.05,
+      "policy": "random",
+      "sessions": 1565,
+      "mean_questions": 2.58,
+      "wrong_decision_rate_pct": 3.26,
+      "wrong_decision_ci95": [
+        2.4,
+        4.14
+      ],
+      "false_eligible_sessions": 6,
+      "false_ineligible_sessions": 45,
+      "false_eligible_rate_among_ineligible_pct": 0.69,
+      "false_ineligible_rate_among_eligible_pct": 6.52,
+      "abstained_pct": 1.15
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.05,
+      "policy": "violation_prior",
+      "sessions": 1565,
+      "mean_questions": 2.37,
+      "wrong_decision_rate_pct": 3.58,
+      "wrong_decision_ci95": [
+        2.47,
+        5.07
+      ],
+      "false_eligible_sessions": 8,
+      "false_ineligible_sessions": 48,
+      "false_eligible_rate_among_ineligible_pct": 0.91,
+      "false_ineligible_rate_among_eligible_pct": 6.96,
+      "abstained_pct": 1.02
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.05,
+      "policy": "rule_order+confirm",
+      "sessions": 1565,
+      "mean_questions": 3.39,
+      "wrong_decision_rate_pct": 1.15,
+      "wrong_decision_ci95": [
+        0.5,
+        1.84
+      ],
+      "false_eligible_sessions": 12,
+      "false_ineligible_sessions": 6,
+      "false_eligible_rate_among_ineligible_pct": 1.37,
+      "false_ineligible_rate_among_eligible_pct": 0.87,
+      "abstained_pct": 1.34
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.05,
+      "policy": "violation_prior+confirm",
+      "sessions": 1565,
+      "mean_questions": 3.11,
+      "wrong_decision_rate_pct": 0.83,
+      "wrong_decision_ci95": [
+        0.26,
+        1.49
+      ],
+      "false_eligible_sessions": 8,
+      "false_ineligible_sessions": 5,
+      "false_eligible_rate_among_ineligible_pct": 0.91,
+      "false_ineligible_rate_among_eligible_pct": 0.72,
+      "abstained_pct": 1.28
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.1,
+      "policy": "rule_order",
+      "sessions": 1565,
+      "mean_questions": 2.57,
+      "wrong_decision_rate_pct": 8.56,
+      "wrong_decision_ci95": [
+        6.07,
+        10.95
+      ],
+      "false_eligible_sessions": 26,
+      "false_ineligible_sessions": 108,
+      "false_eligible_rate_among_ineligible_pct": 2.97,
+      "false_ineligible_rate_among_eligible_pct": 15.65,
+      "abstained_pct": 1.73
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.1,
+      "policy": "random",
+      "sessions": 1565,
+      "mean_questions": 2.54,
+      "wrong_decision_rate_pct": 8.12,
+      "wrong_decision_ci95": [
+        5.86,
+        10.58
+      ],
+      "false_eligible_sessions": 26,
+      "false_ineligible_sessions": 101,
+      "false_eligible_rate_among_ineligible_pct": 2.97,
+      "false_ineligible_rate_among_eligible_pct": 14.64,
+      "abstained_pct": 1.85
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.1,
+      "policy": "violation_prior",
+      "sessions": 1565,
+      "mean_questions": 2.34,
+      "wrong_decision_rate_pct": 7.92,
+      "wrong_decision_ci95": [
+        5.9,
+        10.05
+      ],
+      "false_eligible_sessions": 21,
+      "false_ineligible_sessions": 103,
+      "false_eligible_rate_among_ineligible_pct": 2.4,
+      "false_ineligible_rate_among_eligible_pct": 14.93,
+      "abstained_pct": 2.11
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.1,
+      "policy": "rule_order+confirm",
+      "sessions": 1565,
+      "mean_questions": 3.54,
+      "wrong_decision_rate_pct": 3.07,
+      "wrong_decision_ci95": [
+        1.56,
+        4.5
+      ],
+      "false_eligible_sessions": 33,
+      "false_ineligible_sessions": 15,
+      "false_eligible_rate_among_ineligible_pct": 3.77,
+      "false_ineligible_rate_among_eligible_pct": 2.17,
+      "abstained_pct": 2.24
+    },
+    {
+      "hidden_attributes": 3,
+      "misreport_probability": 0.1,
+      "policy": "violation_prior+confirm",
+      "sessions": 1565,
+      "mean_questions": 3.26,
+      "wrong_decision_rate_pct": 2.43,
+      "wrong_decision_ci95": [
+        1.38,
+        3.69
+      ],
+      "false_eligible_sessions": 28,
+      "false_ineligible_sessions": 10,
+      "false_eligible_rate_among_ineligible_pct": 3.2,
+      "false_ineligible_rate_among_eligible_pct": 1.45,
+      "abstained_pct": 2.75
+    }
+  ]
+}

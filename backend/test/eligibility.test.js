@@ -163,6 +163,7 @@ test('unreviewed scheme without encoded conditions abstains', () => {
   assert.equal(result.unresolved[0].attr, 'rules');
   assert.match(result.summary, /cannot be determined/i);
   assert.equal(result.reviewed, false);
+  assert.equal(result.unresolved.length, 1);
 });
 
 test('every snapshot scheme with no encoded conditions abstains', () => {
